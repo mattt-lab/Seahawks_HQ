@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 12,
-    "lastUpdated": "2026-11-29T02:35:07.353Z"
+    "lastUpdated": "2026-11-29T21:19:29.758Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-11-29T02:35:05.002Z",
+    "asOf": "2026-11-29T21:19:29.025Z",
     "entries": [
       {
         "teamId": "25",
@@ -99,9 +99,9 @@
       "indoor": false
     },
     "weather": {
-      "tempF": 65,
-      "precipPercent": 9,
-      "windMph": 12,
+      "tempF": 64,
+      "precipPercent": 4,
+      "windMph": 13,
       "condition": "Partly cloudy",
       "forecastFor": "2026-11-29T13:00"
     },
@@ -111,10 +111,10 @@
       "spread": 1.5,
       "spreadTeam": "SEA",
       "details": "SEA -1.5",
-      "overUnder": 41.5,
+      "overUnder": 40.5,
       "moneyline": {
-        "sea": -122,
-        "opp": 103
+        "sea": -115,
+        "opp": -102
       }
     },
     "seriesHistory": {
@@ -138,11 +138,20 @@
     "injuries": {
       "sea": [
         {
-          "athleteId": "3115312",
-          "name": "Jarran Reed",
-          "position": "DT",
+          "athleteId": "4432734",
+          "name": "Jalen Milroe",
+          "position": "QB",
           "status": "Out",
-          "bodyPart": "Toe",
+          "bodyPart": "Coach's Decision",
+          "side": "Not Specified",
+          "returnDate": "2026-12-07"
+        },
+        {
+          "athleteId": "4887558",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "status": "Out",
+          "bodyPart": "Coach's Decision",
           "side": "Not Specified",
           "returnDate": "2026-12-07"
         },
@@ -156,6 +165,15 @@
           "returnDate": "2026-12-07"
         },
         {
+          "athleteId": "3115312",
+          "name": "Jarran Reed",
+          "position": "DT",
+          "status": "Out",
+          "bodyPart": "Toe",
+          "side": "Not Specified",
+          "returnDate": "2026-12-07"
+        },
+        {
           "athleteId": "4245171",
           "name": "Abraham Lucas",
           "position": "OT",
@@ -163,36 +181,9 @@
           "bodyPart": "Ankle",
           "side": "Not Specified",
           "returnDate": "2026-12-07"
-        },
-        {
-          "athleteId": "4429835",
-          "name": "George Holani",
-          "position": "RB",
-          "status": "Injured Reserve",
-          "bodyPart": "Knee - MCL",
-          "side": "Not Specified",
-          "returnDate": "2026-12-25"
-        },
-        {
-          "athleteId": "4678006",
-          "name": "Elijah Arroyo",
-          "position": "TE",
-          "status": "Injured Reserve",
-          "bodyPart": "Shoulder",
-          "side": "Not Specified",
-          "returnDate": "2027-02-15"
         }
       ],
       "opponent": [
-        {
-          "athleteId": "3916903",
-          "name": "Dre Greenlaw",
-          "position": "LB",
-          "status": "Questionable",
-          "bodyPart": "Neck",
-          "side": "Not Specified",
-          "returnDate": "2026-11-29"
-        },
         {
           "athleteId": "4431466",
           "name": "Jordan Watkins",
@@ -203,13 +194,31 @@
           "returnDate": "2026-12-06"
         },
         {
-          "athleteId": "16737",
-          "name": "Mike Evans",
-          "position": "WR",
-          "status": "Questionable",
-          "bodyPart": "Achilles",
-          "side": "Right",
-          "returnDate": "2026-11-29"
+          "athleteId": "4685523",
+          "name": "Ephesians Prysock",
+          "position": "CB",
+          "status": "Out",
+          "bodyPart": "Coach's Decision",
+          "side": "Not Specified",
+          "returnDate": "2026-12-06"
+        },
+        {
+          "athleteId": "4039029",
+          "name": "Khalid Kareem",
+          "position": "DE",
+          "status": "Out",
+          "bodyPart": "Coach's Decision",
+          "side": "Not Specified",
+          "returnDate": "2026-12-06"
+        },
+        {
+          "athleteId": "4691556",
+          "name": "Enrique Cruz Jr.",
+          "position": "OT",
+          "status": "Out",
+          "bodyPart": "Coach's Decision",
+          "side": "Not Specified",
+          "returnDate": "2026-12-06"
         },
         {
           "athleteId": "4361741",
@@ -219,15 +228,6 @@
           "bodyPart": "Ankle",
           "side": "Not Specified",
           "returnDate": "2026-12-06"
-        },
-        {
-          "athleteId": "3916075",
-          "name": "Colton McKivitz",
-          "position": "OT",
-          "status": "Injured Reserve",
-          "bodyPart": "Ankle",
-          "side": "Left",
-          "returnDate": "2027-02-15"
         }
       ]
     },
@@ -241,15 +241,15 @@
     },
     "whatToWatch": [
       {
-        "text": "Road warriors with a chip: 6-4, winners of two straight, and Vegas has Seattle as a 1.5-point favorite in Santa Clara — oddsmakers are buying the Hawks even away from the 12s.",
+        "text": "Seattle rolls into Santa Clara at 6-4 with two straight wins and — road game or not — a 1.5-point favorite. Vegas believes. Time to prove it.",
         "blurbSource": "llm"
       },
       {
-        "text": "This defense is the real deal: 17.5 points allowed per game and 2.7 sacks a night, against a 49ers group giving up 20.6 and getting home just 1.7 times. That edge in the trenches is where this game gets won.",
+        "text": "The defense is the identity: 17.5 points allowed per game and 2.7 sacks a night, both better than San Francisco's 20.6 and 1.7. With the total set at just 40.5, every stop and every strip-sack could decide this one.",
         "blurbSource": "llm"
       },
       {
-        "text": "Depth gets tested — Seattle's down five, including Jarran Reed, Quenton Nelson and Abraham Lucas, while SF is missing three of their own in Dre Greenlaw and Jordan Watkins. With a 41.5 total, expect a grinder where every possession matters.",
+        "text": "Both sides are thinned out, five players ruled out apiece — Seattle without Jalen Milroe, Emanuel Wilson and Quenton Nelson, the Niners missing Jordan Watkins and Ephesians Prysock. Depth wins road games in November.",
         "blurbSource": "llm"
       }
     ],
@@ -329,10 +329,10 @@
         "overUnder": 42.5
       },
       {
-        "capturedAt": "2026-11-29T02:35:07.353Z",
+        "capturedAt": "2026-11-29T21:19:29.758Z",
         "spread": 1.5,
         "spreadTeam": "SEA",
-        "overUnder": 41.5
+        "overUnder": 40.5
       }
     ]
   },
@@ -658,7 +658,7 @@
       "seaScore": null,
       "oppScore": null,
       "opponentRecord": {
-        "wins": 6,
+        "wins": 7,
         "losses": 3,
         "ties": 1
       }
@@ -763,7 +763,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-11-29T02:35:07.353Z",
+    "asOf": "2026-11-29T21:19:29.758Z",
     "groups": [
       {
         "position": "offense",
@@ -784,7 +784,7 @@
             "jersey": "75",
             "age": 25,
             "experience": 4,
-            "starter": true
+            "starter": false
           },
           {
             "id": "4426385",
@@ -856,7 +856,7 @@
             "jersey": "74",
             "age": 29,
             "experience": 7,
-            "starter": true
+            "starter": false
           },
           {
             "id": "4035693",
@@ -901,7 +901,7 @@
             "jersey": "72",
             "age": 28,
             "experience": 5,
-            "starter": false
+            "starter": true
           },
           {
             "id": "4427843",
@@ -928,7 +928,7 @@
             "jersey": "53",
             "age": 30,
             "experience": 9,
-            "starter": false
+            "starter": true
           },
           {
             "id": "4370807",
@@ -1534,7 +1534,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-11-29T02:35:07.353Z",
+      "asOf": "2026-11-29T21:19:29.758Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -1671,8 +1671,8 @@
         {
           "group": "3WR 1TE",
           "slot": "LG",
-          "starterId": "4693346",
-          "starterName": "Grey Zabel"
+          "starterId": "3129308",
+          "starterName": "Quenton Nelson"
         },
         {
           "group": "3WR 1TE",
@@ -1683,14 +1683,14 @@
         {
           "group": "3WR 1TE",
           "slot": "RG",
-          "starterId": "4429211",
-          "starterName": "Anthony Bradford"
+          "starterId": "4693346",
+          "starterName": "Grey Zabel"
         },
         {
           "group": "3WR 1TE",
           "slot": "RT",
-          "starterId": "3914630",
-          "starterName": "Josh Jones"
+          "starterId": "4245171",
+          "starterName": "Abraham Lucas"
         },
         {
           "group": "3WR 1TE",
@@ -1719,6 +1719,45 @@
       ]
     },
     "recentChanges": [
+      {
+        "group": "3WR 1TE",
+        "slot": "LG",
+        "previousStarter": {
+          "id": "4693346",
+          "name": "Grey Zabel"
+        },
+        "currentStarter": {
+          "id": "3129308",
+          "name": "Quenton Nelson"
+        },
+        "detectedAt": "2026-11-29T21:19:29.758Z"
+      },
+      {
+        "group": "3WR 1TE",
+        "slot": "RG",
+        "previousStarter": {
+          "id": "4429211",
+          "name": "Anthony Bradford"
+        },
+        "currentStarter": {
+          "id": "4693346",
+          "name": "Grey Zabel"
+        },
+        "detectedAt": "2026-11-29T21:19:29.758Z"
+      },
+      {
+        "group": "3WR 1TE",
+        "slot": "RT",
+        "previousStarter": {
+          "id": "3914630",
+          "name": "Josh Jones"
+        },
+        "currentStarter": {
+          "id": "4245171",
+          "name": "Abraham Lucas"
+        },
+        "detectedAt": "2026-11-29T21:19:29.758Z"
+      },
       {
         "group": "3WR 1TE",
         "slot": "LG",
@@ -1939,50 +1978,11 @@
           "name": "Anthony Bradford"
         },
         "detectedAt": "2026-10-24T23:37:49.739Z"
-      },
-      {
-        "group": "3WR 1TE",
-        "slot": "RB",
-        "previousStarter": {
-          "id": "4685512",
-          "name": "Jadarian Price"
-        },
-        "currentStarter": {
-          "id": "4887558",
-          "name": "Emanuel Wilson"
-        },
-        "detectedAt": "2026-10-04T00:00:17.759Z"
-      },
-      {
-        "group": "3WR 1TE",
-        "slot": "RG",
-        "previousStarter": {
-          "id": "4429211",
-          "name": "Anthony Bradford"
-        },
-        "currentStarter": {
-          "id": "4362135",
-          "name": "Christian Haynes"
-        },
-        "detectedAt": "2026-09-23T23:55:19.311Z"
-      },
-      {
-        "group": "3WR 1TE",
-        "slot": "RB",
-        "previousStarter": {
-          "id": "4426385",
-          "name": "Zach Charbonnet"
-        },
-        "currentStarter": {
-          "id": "4685512",
-          "name": "Jadarian Price"
-        },
-        "detectedAt": "2026-08-31T19:31:00.545Z"
       }
     ]
   },
   "injuries": {
-    "asOf": "2026-11-29T02:35:07.825Z",
+    "asOf": "2026-11-29T21:19:30.205Z",
     "source": "sleeper",
     "report": [
       {
@@ -2018,6 +2018,14 @@
         "notes": null
       },
       {
+        "playerId": "11435",
+        "name": "Emanuel Wilson",
+        "position": "RB",
+        "status": "Out",
+        "bodyPart": "Coach's Decision",
+        "notes": null
+      },
+      {
         "playerId": "11661",
         "name": "Terrion Arnold",
         "position": "DB",
@@ -2034,6 +2042,14 @@
         "notes": "Sprain"
       },
       {
+        "playerId": "12510",
+        "name": "Jalen Milroe",
+        "position": "QB",
+        "status": "Out",
+        "bodyPart": "Coach's Decision",
+        "notes": null
+      },
+      {
         "playerId": "12521",
         "name": "Elijah Arroyo",
         "position": "TE",
@@ -2047,6 +2063,14 @@
         "position": "RB",
         "status": "IR",
         "bodyPart": "Undisclosed",
+        "notes": null
+      },
+      {
+        "playerId": "12686",
+        "name": "Chase Lundt",
+        "position": "OL",
+        "status": "Out",
+        "bodyPart": "Coach's Decision",
         "notes": null
       },
       {
@@ -2092,7 +2116,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-11-29T02:35:08.725Z",
+    "asOf": "2026-11-29T21:19:30.988Z",
     "sgoEventId": "1ACxFrJOrpEmAvOMQySL",
     "espnEventId": "401873091",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2104,7 +2128,7 @@
         "betTypeID": "ou",
         "marketName": "Christian McCaffrey Rushing Yards",
         "side": "opponent",
-        "line": "54.5",
+        "line": "51.5",
         "openLine": "53.5",
         "bookmaker": "fanduel",
         "overOdds": "-113",
@@ -2119,7 +2143,7 @@
         "betTypeID": "ou",
         "marketName": "Christian McCaffrey Receiving Yards",
         "side": "opponent",
-        "line": "31.5",
+        "line": "28.5",
         "openLine": "31.5",
         "bookmaker": "fanduel",
         "overOdds": "-113",
@@ -2149,7 +2173,7 @@
         "betTypeID": "ou",
         "marketName": "Jaxon Smith-Njigba Receiving Yards",
         "side": "sea",
-        "line": "97.5",
+        "line": "96.5",
         "openLine": "88.5",
         "bookmaker": "fanduel",
         "overOdds": "-113",
@@ -2182,7 +2206,7 @@
         "line": "49.5",
         "openLine": "40.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
+        "overOdds": "-114",
         "underOdds": "-118",
         "insight": "Darnold's 40.5 first-quarter passing yards is a pick'em at +100 both ways with no line movement off the open, and with him on Seattle's injury report in a 46.5-total road game at San Francisco, there's no actual trend data here to tell you which side is live.",
         "blurbSource": "llm"
@@ -2194,7 +2218,7 @@
         "betTypeID": "ou",
         "marketName": "AJ Barner Receiving Yards",
         "side": "sea",
-        "line": "21.5",
+        "line": "18.5",
         "openLine": "26.5",
         "bookmaker": "fanduel",
         "overOdds": "-113",
@@ -2209,11 +2233,11 @@
         "betTypeID": "ou",
         "marketName": "Christian McCaffrey 1st Half Receiving Yards",
         "side": "opponent",
-        "line": "14.5",
+        "line": "12.5",
         "openLine": "13.5",
         "bookmaker": "draftkings",
-        "overOdds": "-114",
-        "underOdds": "-113",
+        "overOdds": "-117",
+        "underOdds": "-110",
         "insight": "McCaffrey's 1st-half receiving yards line sits at 13.5 with even money both ways and no movement off the open, and we don't have any actual usage or target trends here — so there's no real edge to point to either direction.",
         "blurbSource": "llm"
       },
@@ -2224,11 +2248,11 @@
         "betTypeID": "ou",
         "marketName": "Christian McCaffrey 1st Quarter Receiving Yards",
         "side": "opponent",
-        "line": "3.5",
+        "line": "2.5",
         "openLine": "3.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-120",
+        "underOdds": "-110",
         "insight": "McCaffrey's 1st-quarter receiving yards line sits at 3.5 with even money (+100) both ways and no movement from the open, and since there's no actual trend data here on his early-game target share, there's nothing concrete to lean on either direction.",
         "blurbSource": "llm"
       },
@@ -2239,11 +2263,11 @@
         "betTypeID": "ou",
         "marketName": "Cooper Kupp 1st Half Receiving Yards",
         "side": "sea",
-        "line": "7.5",
+        "line": "8.5",
         "openLine": "7.5",
         "bookmaker": "draftkings",
-        "overOdds": "-121",
-        "underOdds": "-107",
+        "overOdds": "-120",
+        "underOdds": "-108",
         "insight": "Kupp's 1st-half receiving yards line sits at 7.5 with even money both ways and no movement from the open, and with no actual game-log trend data here — plus Sam Darnold on the injury list in a low-total road game at SF — there's nothing concrete to lean on either direction.",
         "blurbSource": "llm"
       },
@@ -2257,8 +2281,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+116",
-        "underOdds": "-154",
+        "overOdds": "+114",
+        "underOdds": "-152",
         "insight": "It's a true coin flip at +100 both ways on whether Deebo gets even one receiving yard in the opening quarter, and with no trend data here on his first-quarter usage, there's nothing in these numbers pointing you either direction.",
         "blurbSource": "llm"
       },
@@ -2272,8 +2296,8 @@
         "line": "6.5",
         "openLine": "8.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-110",
+        "underOdds": "-120",
         "insight": "Kittle's 1st-quarter receiving yards line sits at 8.5 with even money both ways and no movement off the open — and with no Kittle trend data here, there's nothing concrete pointing either direction.",
         "blurbSource": "llm"
       },
@@ -2314,7 +2338,7 @@
         "betTypeID": "ou",
         "marketName": "Keenan Allen Receiving Yards",
         "side": "opponent",
-        "line": "23.5",
+        "line": "25.5",
         "openLine": "28.5",
         "bookmaker": "fanduel",
         "overOdds": "-113",
@@ -2344,11 +2368,11 @@
         "betTypeID": "ou",
         "marketName": "Kyle Juszczyk Receiving Yards",
         "side": "opponent",
-        "line": "0.5",
+        "line": "1.5",
         "openLine": "4.5",
         "bookmaker": "fanduel",
-        "overOdds": "-120",
-        "underOdds": "-106",
+        "overOdds": "-106",
+        "underOdds": "-120",
         "insight": "Juszczyk's receiving yards line sits at 4.5 with even money both ways and no movement from the open, and without any trend data on his actual targets or usage there's nothing here to call an edge either direction.",
         "blurbSource": "llm"
       },
@@ -2359,7 +2383,7 @@
         "betTypeID": "ou",
         "marketName": "Rashid Shaheed 1st Half Receiving Yards",
         "side": "sea",
-        "line": "6.5",
+        "line": "7.5",
         "openLine": "4.5",
         "bookmaker": "draftkings",
         "overOdds": "-114",
@@ -2374,7 +2398,7 @@
         "betTypeID": "ou",
         "marketName": "Zach Charbonnet 1st Half Receiving Yards",
         "side": "sea",
-        "line": "0.5",
+        "line": "2.5",
         "openLine": "4.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -2389,11 +2413,11 @@
         "betTypeID": "ou",
         "marketName": "Christian McCaffrey 1st Half Rushing Yards",
         "side": "opponent",
-        "line": "27.5",
+        "line": "26.5",
         "openLine": "22.5",
         "bookmaker": "draftkings",
-        "overOdds": "-114",
-        "underOdds": "-114",
+        "overOdds": "-115",
+        "underOdds": "-113",
         "insight": "McCaffrey's 1st-half rushing line sits at 22.5 with even money both ways and no movement off the open, and we don't have any actual usage or trend data here — so there's no real edge to point to either direction.",
         "blurbSource": "llm"
       },
@@ -2404,7 +2428,7 @@
         "betTypeID": "ou",
         "marketName": "Jadarian Price Rushing Yards",
         "side": "sea",
-        "line": "26.5",
+        "line": "25.5",
         "openLine": "27.5",
         "bookmaker": "fanduel",
         "overOdds": "-113",
@@ -2419,10 +2443,10 @@
         "betTypeID": "ou",
         "marketName": "Kaelon Black 1st Half Rushing Yards",
         "side": "opponent",
-        "line": "8.5",
+        "line": "9.5",
         "openLine": "12.5",
         "bookmaker": "sportsgameodds",
-        "overOdds": "+155",
+        "overOdds": "+135",
         "underOdds": "+100",
         "insight": "Kaelon Black's 1st-half rushing line sits unmoved at 12.5 with coin-flip juice both ways (+100/+100), and with no trend or usage data here — just a road trip to a 49ers team allowing 20.6 points per game while Seattle plays without five guys — there's no real edge to point to either direction.",
         "blurbSource": "llm"
@@ -2464,11 +2488,11 @@
         "betTypeID": "ou",
         "marketName": "Zach Charbonnet 1st Half Rushing Yards",
         "side": "sea",
-        "line": "26.5",
+        "line": "24.5",
         "openLine": "26.5",
         "bookmaker": "draftkings",
-        "overOdds": "-110",
-        "underOdds": "-118",
+        "overOdds": "-118",
+        "underOdds": "-110",
         "insight": "Charbonnet's 1st-half rushing line sits unmoved at 26.5 with even money both ways, and with Seattle a 3-point road dog in a 46.5-total game, there's no player trend data here to tell you which side of that number is the right one.",
         "blurbSource": "llm"
       },
@@ -2479,11 +2503,11 @@
         "betTypeID": "ou",
         "marketName": "Zach Charbonnet 1st Quarter Rushing Yards",
         "side": "sea",
-        "line": "12.5",
+        "line": "11.5",
         "openLine": "11.5",
         "bookmaker": "fanduel",
-        "overOdds": "-120",
-        "underOdds": "-110",
+        "overOdds": "-118",
+        "underOdds": "-112",
         "insight": "Charbonnet's 11.5 first-quarter rushing yards is a coin-flip price (+100 both ways) on the road against a 49ers defense allowing 20.6 points per game, but with no rushing trend data provided here, there's nothing concrete to lean on either way.",
         "blurbSource": "llm"
       },
@@ -2494,7 +2518,7 @@
         "betTypeID": "ou",
         "marketName": "Zach Charbonnet Rushing Yards",
         "side": "sea",
-        "line": "55.5",
+        "line": "51.5",
         "openLine": "55.5",
         "bookmaker": "fanduel",
         "overOdds": "-113",
@@ -2557,8 +2581,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "sportsgameodds",
-        "overOdds": "+131",
-        "underOdds": "-148",
+        "overOdds": "+138",
+        "underOdds": "-158",
         "insight": "It's a coin-flip price (+100 both ways) on whether Kaelon Black records a single receiving yard in a road game at San Francisco, and with no usage or target data provided here, there's nothing in these numbers to tell you which side is right.",
         "blurbSource": "llm"
       },
@@ -2569,7 +2593,7 @@
         "betTypeID": "ou",
         "marketName": "Rashid Shaheed Receiving Yards",
         "side": "sea",
-        "line": "17.5",
+        "line": "16.5",
         "openLine": "17.5",
         "bookmaker": "fanduel",
         "overOdds": "-113",
@@ -2584,7 +2608,7 @@
         "betTypeID": "ou",
         "marketName": "Zach Charbonnet Receiving Yards",
         "side": "sea",
-        "line": "8.5",
+        "line": "7.5",
         "openLine": "12.5",
         "bookmaker": "fanduel",
         "overOdds": "-113",
@@ -2602,8 +2626,8 @@
         "line": "8.5",
         "openLine": "8.5",
         "bookmaker": "fanduel",
-        "overOdds": "-113",
-        "underOdds": "-113",
+        "overOdds": "-106",
+        "underOdds": "-120",
         "insight": "Deebo's rushing line sits at 8.5 with even money both ways and no movement from the open, and without any actual carry or usage trends in front of us there's no real edge to point to here — it's a coin flip on paper.",
         "blurbSource": "llm"
       },
@@ -2629,10 +2653,10 @@
         "betTypeID": "ou",
         "marketName": "Sam Darnold 1st Half Passing Yards",
         "side": "sea",
-        "line": "111.5",
+        "line": "114.5",
         "openLine": "98.5",
         "bookmaker": "draftkings",
-        "overOdds": "-115",
+        "overOdds": "-114",
         "underOdds": "-113",
         "insight": "Darnold's 98.5 first-half passing yards hasn't moved off its open and both sides sit at +100, so the book sees this as a true coin flip — and with Darnold himself on the injury report heading into San Francisco, there's no trend data here to tell you which way it leans.",
         "blurbSource": "llm"
@@ -2647,8 +2671,8 @@
         "line": "8.5",
         "openLine": "10.5",
         "bookmaker": "draftkings",
-        "overOdds": "-121",
-        "underOdds": "-107",
+        "overOdds": "-106",
+        "underOdds": "-122",
         "insight": "Barner's 1st-half receiving yards line sits at 10.5 with even money both ways and no movement from the open, and with Seattle on the road as 3-point dogs in a 46.5-total game — plus Sam Darnold on the injury list — there's no player trend data here to tell you which side actually has value.",
         "blurbSource": "llm"
       },
@@ -2662,8 +2686,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+100",
-        "underOdds": "-132",
+        "overOdds": "+120",
+        "underOdds": "-160",
         "insight": "It's a coin-flip line (+100 both ways, unmoved from 0.5) on whether Barner catches a single first-quarter pass in Seattle's road game at San Francisco — and with no trend data here on his actual target share, there's nothing to call an edge either way.",
         "blurbSource": "llm"
       },
@@ -2677,8 +2701,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+138",
-        "underOdds": "-186",
+        "overOdds": "+136",
+        "underOdds": "-182",
         "insight": "Kupp over 0.5 first-quarter receiving yards is a coin flip at +100 both ways, and with no target or usage trend data here — plus Seattle on the road in a tight SF -3 game with Darnold among five players out — there's nothing solid to lean on either way.",
         "blurbSource": "llm"
       },
@@ -2692,7 +2716,7 @@
         "line": "14.5",
         "openLine": "12.5",
         "bookmaker": "betmgm",
-        "overOdds": "+165",
+        "overOdds": "+150",
         "underOdds": null,
         "insight": "Deebo's 1st-half receiving yards line sits at 12.5 with even money both ways and no movement off the open, and without any recent target or yardage trends in front of me, there's no real edge to point you toward here.",
         "blurbSource": "llm"
@@ -2704,11 +2728,11 @@
         "betTypeID": "ou",
         "marketName": "George Kittle 1st Half Receiving Yards",
         "side": "opponent",
-        "line": "19.5",
+        "line": "20.5",
         "openLine": "24.5",
         "bookmaker": "draftkings",
-        "overOdds": "-114",
-        "underOdds": "-114",
+        "overOdds": "-113",
+        "underOdds": "-115",
         "insight": "Kittle's 1st-half receiving yards line sits at 24.5 with even money both ways and no movement from the open, and without any actual game-log trend here there's nothing to point you one direction — just know Seattle's defense has been stingy (17.5 points allowed per game) in a low-ish 46.5-total road spot.",
         "blurbSource": "llm"
       },
@@ -2719,7 +2743,7 @@
         "betTypeID": "ou",
         "marketName": "Jadarian Price 1st Half Receiving Yards",
         "side": "sea",
-        "line": "1.5",
+        "line": "2.5",
         "openLine": "0.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -2752,8 +2776,8 @@
         "line": "50.5",
         "openLine": "40.5",
         "bookmaker": "draftkings",
-        "overOdds": "-116",
-        "underOdds": "-112",
+        "overOdds": "-112",
+        "underOdds": "-116",
         "insight": "Jaxon Smith-Njigba's 1st-half receiving yards line sits at 40.5 with even money both ways and no movement from the open, and with Sam Darnold among Seattle's five players out in this road game at San Francisco, there's no trend data here to tell you which side that favors.",
         "blurbSource": "llm"
       },
@@ -2797,7 +2821,7 @@
         "line": "14.5",
         "openLine": "12.5",
         "bookmaker": "betmgm",
-        "overOdds": "+125",
+        "overOdds": "+120",
         "underOdds": null,
         "insight": "Allen's 1st-half receiving yards line sits at 12.5 with even money both ways and no movement from the open, and without any actual target or yardage trends here there's no real edge to point to on the under against San Francisco.",
         "blurbSource": "llm"
@@ -2812,8 +2836,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+104",
-        "underOdds": "-138",
+        "overOdds": "-104",
+        "underOdds": "-128",
         "insight": "It's a true coin flip at +100 both ways on Allen gaining any 1st-quarter yards in San Francisco, and with no trend data here on his early-game usage, there's nothing in these numbers pointing you one direction.",
         "blurbSource": "llm"
       },
@@ -2842,7 +2866,7 @@
         "line": "24.5",
         "openLine": "23.5",
         "bookmaker": "betmgm",
-        "overOdds": "-115",
+        "overOdds": "-105",
         "underOdds": null,
         "insight": "Evans' 1st-half receiving yards sits at 23.5 with even money both ways and no line movement from open, and without any actual game-log or usage trend here, there's nothing to point you either direction on a road trip to San Francisco.",
         "blurbSource": "llm"
@@ -2857,8 +2881,8 @@
         "line": "6.5",
         "openLine": "7.5",
         "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
+        "overOdds": "-112",
+        "underOdds": "-118",
         "insight": "Evans' 7.5 first-quarter receiving yards is a coin-flip line at +100 both ways and hasn't budged from its open, and without any actual first-quarter target or yardage trends here, there's nothing to point you either direction.",
         "blurbSource": "llm"
       },
@@ -2872,8 +2896,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+154",
-        "underOdds": "-210",
+        "overOdds": "+168",
+        "underOdds": "-230",
         "insight": "Pick 'em at +100 both ways on whether Shaheed catches a pass for yardage in the first quarter at San Francisco, and with no trend data here on his early-game target share — plus Sam Darnold among Seattle's five players out — there's nothing in these numbers pointing one direction.",
         "blurbSource": "llm"
       },
@@ -2899,11 +2923,11 @@
         "betTypeID": "ou",
         "marketName": "Christian McCaffrey 1st Quarter Rushing Yards",
         "side": "opponent",
-        "line": "13.5",
+        "line": "12.5",
         "openLine": "9.5",
         "bookmaker": "fanduel",
-        "overOdds": "-118",
-        "underOdds": "-112",
+        "overOdds": "-120",
+        "underOdds": "-110",
         "insight": "McCaffrey's 1st-quarter rushing line sits at 9.5 with even money both ways and no movement off the open, and with no actual trend data here on his early-game carries, there's nothing to point you either direction.",
         "blurbSource": "llm"
       },
@@ -2914,11 +2938,11 @@
         "betTypeID": "ou",
         "marketName": "Jadarian Price 1st Half Rushing Yards",
         "side": "sea",
-        "line": "10.5",
+        "line": "11.5",
         "openLine": "12.5",
         "bookmaker": "draftkings",
-        "overOdds": "-113",
-        "underOdds": "-115",
+        "overOdds": "-121",
+        "underOdds": "-107",
         "insight": "Price's 1st-half rushing line sits untouched at 12.5 with even money both ways, and with no trend data on his usage here — in a road game at SF where Seattle's missing Darnold and fellow back George Holani — there's nothing concrete to lean on either side.",
         "blurbSource": "llm"
       },
@@ -2932,8 +2956,8 @@
         "line": "3.5",
         "openLine": "5.5",
         "bookmaker": "fanduel",
-        "overOdds": "-132",
-        "underOdds": "+100",
+        "overOdds": "-125",
+        "underOdds": "-106",
         "insight": "Coin-flip pricing at +100 both ways on a 5.5-yard first-quarter rushing line that hasn't moved from its open, and with no Jadarian Price usage or trend data here — plus Seattle's backfield health in flux with Holani out — there's nothing concrete to lean on either way in this road spot at San Francisco.",
         "blurbSource": "llm"
       },
@@ -2947,7 +2971,7 @@
         "line": "3.5",
         "openLine": "5.5",
         "bookmaker": "sportsgameodds",
-        "overOdds": "+110",
+        "overOdds": "+100",
         "underOdds": "+100",
         "insight": "Kaelon Black's 1st-quarter rushing line sits unmoved at 5.5 with even money both ways on the road against a 3-point favorite San Francisco — and with no actual trend data here on his early-game carries, there's nothing to point you either direction.",
         "blurbSource": "llm"
@@ -2974,11 +2998,11 @@
         "betTypeID": "ou",
         "marketName": "AJ Barner 2nd Quarter Receiving Yards",
         "side": "sea",
-        "line": "2.5",
+        "line": "0.5",
         "openLine": "3.5",
         "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
+        "overOdds": "-112",
+        "underOdds": "-118",
         "insight": "Barner's 2nd-quarter line dropped from 3.5 to 2.5 at FanDuel (-120 over), but with no actual target or usage trend data here — and Sam Darnold on the injury report — there's nothing concrete to lean on either way.",
         "blurbSource": "llm"
       },
@@ -2992,8 +3016,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+104",
-        "underOdds": "-138",
+        "overOdds": "+122",
+        "underOdds": "-166",
         "insight": "This is a coin-flip single-quarter prop with no Barner trend data to lean on — the -130 under just reflects how easy it is to get shut out in one quarter on the road at SF.",
         "blurbSource": "llm"
       },
@@ -3004,11 +3028,11 @@
         "betTypeID": "ou",
         "marketName": "Christian McCaffrey 2nd Quarter Receiving Yards",
         "side": "opponent",
-        "line": "6.5",
+        "line": "5.5",
         "openLine": "5.5",
         "bookmaker": "fanduel",
-        "overOdds": "-108",
-        "underOdds": "-122",
+        "overOdds": "-114",
+        "underOdds": "-114",
         "insight": "McCaffrey's 2nd-quarter receiving yards line sits at 5.5 (over -120, under -110) and hasn't moved from its open, and with no actual trend data here on his quarter-by-quarter usage, there's nothing concrete to lean on either way.",
         "blurbSource": "llm"
       },
@@ -3022,8 +3046,8 @@
         "line": "3.5",
         "openLine": "2.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-114",
+        "underOdds": "-114",
         "insight": "McCaffrey's 3rd-quarter receiving yards line sits at 2.5 and hasn't moved from its open, with juice basically split (-118 over, -112 under) — and with no actual trend data here on his third-quarter usage, there's nothing to point you either way.",
         "blurbSource": "llm"
       },
@@ -3034,11 +3058,11 @@
         "betTypeID": "ou",
         "marketName": "George Kittle 2nd Quarter Receiving Yards",
         "side": "opponent",
-        "line": "9.5",
+        "line": "8.5",
         "openLine": "10.5",
         "bookmaker": "fanduel",
-        "overOdds": "-110",
-        "underOdds": "-120",
+        "overOdds": "-120",
+        "underOdds": "-110",
         "insight": "Kittle's 2nd-quarter receiving yards line has dipped from 10.5 to 9.5 with the over at -120, but there's no actual trend data here on how he's performed in second quarters, so treat this as a coin flip rather than an edge.",
         "blurbSource": "llm"
       },
@@ -3052,7 +3076,7 @@
         "line": "6.5",
         "openLine": "7.5",
         "bookmaker": "fanduel",
-        "overOdds": "-114",
+        "overOdds": "-112",
         "underOdds": "-118",
         "insight": "Kittle's 3rd-quarter receiving yards line has dropped from 7.5 to 6.5 with near-even juice (-118 over, -112 under), but there's no actual trend data here on how he's performed in third quarters, so there's nothing concrete to lean on either way.",
         "blurbSource": "llm"
@@ -3064,11 +3088,11 @@
         "betTypeID": "ou",
         "marketName": "Jaxon Smith-Njigba 2nd Quarter Receiving Yards",
         "side": "sea",
-        "line": "22.5",
+        "line": "21.5",
         "openLine": "21.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-118",
+        "underOdds": "-112",
         "insight": "Jaxon Smith-Njigba's 2nd-quarter receiving yards line sits at 21.5 (-112 over / -118 under) and hasn't moved from its open at FanDuel, so with Seattle in San Francisco as 3-point dogs in a 46.5-total game — and Sam Darnold on the injury report — there's no actual single-quarter trend data here to lean on either way.",
         "blurbSource": "llm"
       },
@@ -3079,11 +3103,11 @@
         "betTypeID": "ou",
         "marketName": "Jaxon Smith-Njigba 3rd Quarter Receiving Yards",
         "side": "sea",
-        "line": "16.5",
+        "line": "15.5",
         "openLine": "16.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-118",
+        "underOdds": "-112",
         "insight": "Smith-Njigba's 3rd-quarter yards line hasn't budged from 16.5 and the juice is even at -114 both ways, and with no actual quarter-by-quarter numbers here — plus Sam Darnold on the injury report — there's no real trend to point you either direction on this one.",
         "blurbSource": "llm"
       },
@@ -3127,8 +3151,8 @@
         "line": "10.5",
         "openLine": "10.5",
         "bookmaker": "fanduel",
-        "overOdds": "-118",
-        "underOdds": "-112",
+        "overOdds": "-108",
+        "underOdds": "-122",
         "insight": "McCaffrey's 2nd-quarter rushing line sits at 10.5 with the price tilted slightly to the under (-118 vs -112), and the line hasn't budged from open — but with no actual trend data here on his quarter-by-quarter workload, there's nothing concrete to point you either way.",
         "blurbSource": "llm"
       },
@@ -3142,8 +3166,8 @@
         "line": "10.5",
         "openLine": "11.5",
         "bookmaker": "fanduel",
-        "overOdds": "-122",
-        "underOdds": "-108",
+        "overOdds": "-114",
+        "underOdds": "-114",
         "insight": "McCaffrey's 3rd-quarter rushing line sits at 11.5 with no movement off the open (-112 over / -118 under), and there's no actual game-log or trend data here to tell you which side that's leaning — just a tight single-quarter number in a 46.5-total road game against SF.",
         "blurbSource": "llm"
       },
@@ -3154,11 +3178,11 @@
         "betTypeID": "ou",
         "marketName": "Jadarian Price 2nd Quarter Rushing Yards",
         "side": "sea",
-        "line": "5.5",
+        "line": "4.5",
         "openLine": "5.5",
         "bookmaker": "fanduel",
-        "overOdds": "-106",
-        "underOdds": "-125",
+        "overOdds": "-130",
+        "underOdds": "-102",
         "insight": "Jadarian Price's 2nd-quarter rushing yards line sits at 5.5 with even-ish juice (-114 both ways) and hasn't moved from its open, and with no actual trend data on his usage here, there's nothing concrete to lean on — just a coin-flip number in a road game at San Francisco.",
         "blurbSource": "llm"
       },
@@ -3169,11 +3193,11 @@
         "betTypeID": "ou",
         "marketName": "Jadarian Price 3rd Quarter Rushing Yards",
         "side": "sea",
-        "line": "4.5",
+        "line": "3.5",
         "openLine": "5.5",
         "bookmaker": "fanduel",
-        "overOdds": "-106",
-        "underOdds": "-125",
+        "overOdds": "-130",
+        "underOdds": "-102",
         "insight": "The line's dropped from 5.5 to 4.5 with the under juiced to -125, which hints the book expects less third-quarter work for Price in Seattle's road game at San Francisco — but there's no actual usage or trend data here on him, so I can't tell you whether that's a real edge.",
         "blurbSource": "llm"
       },
@@ -3187,8 +3211,8 @@
         "line": "3.5",
         "openLine": "4.5",
         "bookmaker": "fanduel",
-        "overOdds": "-102",
-        "underOdds": "-125",
+        "overOdds": "+108",
+        "underOdds": "-138",
         "insight": "Horton's line sits at a tiny 4.5 with even juice both ways (-114/-114) and hasn't moved since open, and with no actual target or usage data here, there's nothing to call an edge in Seattle's road trip to San Francisco.",
         "blurbSource": "llm"
       },
@@ -3202,8 +3226,8 @@
         "line": "60.5",
         "openLine": "60.5",
         "bookmaker": "fanduel",
-        "overOdds": "-118",
-        "underOdds": "-112",
+        "overOdds": "-114",
+        "underOdds": "-114",
         "insight": "Darnold's 2nd-quarter passing yards sit at 60.5 with the line unmoved from open and juice even at -114 both ways, and in a low-total road game (42.5) against a 49ers defense allowing 20.6 points per game — but without any actual trend data on his quarter-by-quarter splits, there's nothing here to honestly call an edge.",
         "blurbSource": "llm"
       },
@@ -3214,7 +3238,7 @@
         "betTypeID": "ou",
         "marketName": "Sam Darnold 3rd Quarter Passing Yards",
         "side": "sea",
-        "line": "47.5",
+        "line": "46.5",
         "openLine": "48.5",
         "bookmaker": "fanduel",
         "overOdds": "-114",
@@ -3232,8 +3256,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "-102",
-        "underOdds": "-130",
+        "overOdds": "-104",
+        "underOdds": "-128",
         "insight": "Kupp needing just one yard in the second quarter at San Francisco is priced at -138 to the under, but with no receiving trend data here — and Darnold among four-plus Seattle injury questions — there's nothing in these numbers to tell you which side is actually right.",
         "blurbSource": "llm"
       },
@@ -3247,8 +3271,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+138",
-        "underOdds": "-186",
+        "overOdds": "+136",
+        "underOdds": "-182",
         "insight": "Honest take: this is just a coin-flip on whether Kupp catches a single pass in one quarter in Seattle's road game at SF, and with no Kupp usage or target trend data here, there's nothing in these numbers to tell you whether the +136 over or -182 under is the better side.",
         "blurbSource": "llm"
       },
@@ -3262,8 +3286,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "-118",
-        "underOdds": "-112",
+        "overOdds": "-114",
+        "underOdds": "-114",
         "insight": "It's a coin-flip price (-114 both ways) on whether Deebo clears a half-yard in one specific quarter, and with no trend data here on his second-quarter usage, there's nothing to point you either direction.",
         "blurbSource": "llm"
       },
@@ -3277,8 +3301,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+112",
-        "underOdds": "-148",
+        "overOdds": "+114",
+        "underOdds": "-152",
         "insight": "A single-quarter prop with no line movement (0.5 both ways) and no Deebo trend data provided here, so there's nothing concrete to lean on — just know the under is the chalk side at -146 against a Seattle defense allowing 17.5 per game.",
         "blurbSource": "llm"
       },
@@ -3289,11 +3313,11 @@
         "betTypeID": "ou",
         "marketName": "Keenan Allen 2nd Quarter Receiving Yards",
         "side": "opponent",
-        "line": "2.5",
+        "line": "3.5",
         "openLine": "4.5",
         "bookmaker": "fanduel",
-        "overOdds": "-118",
-        "underOdds": "-112",
+        "overOdds": "-112",
+        "underOdds": "-118",
         "insight": "The line dropped from 4.5 to 2.5 with even juice both ways at FanDuel, which tells you the books have sharpened up on a tiny 2nd-quarter number in a low-total (42.5) road game — but there's no actual Keenan Allen trend data here to tell you which side that move favors.",
         "blurbSource": "llm"
       },
@@ -3307,8 +3331,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+102",
-        "underOdds": "-136",
+        "overOdds": "-102",
+        "underOdds": "-130",
         "insight": "This is a one-quarter prop with no Keenan Allen trend data to lean on — just a coin-flip-ish line (+102 over, -136 under) in a low-total road game against San Francisco, so there's no real edge to point to here.",
         "blurbSource": "llm"
       },
@@ -3322,8 +3346,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+118",
-        "underOdds": "-158",
+        "overOdds": "+130",
+        "underOdds": "-174",
         "insight": "Honest take: this is just a bet on whether Shaheed catches a single pass in one specific quarter on the road at SF, and with no trend data here on his second-quarter usage — plus Darnold on the injury report — there's nothing in these numbers to tell you if +128 on the over is actually worth it.",
         "blurbSource": "llm"
       },
@@ -3337,8 +3361,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+162",
-        "underOdds": "-220",
+        "overOdds": "+174",
+        "underOdds": "-240",
         "insight": "Betting Shaheed for any 3rd-quarter catch yardage at +164 is a coin-flip on a single 15-minute window — and with no trend data here on his quarter-by-quarter usage, there's nothing concrete to lean on either way.",
         "blurbSource": "llm"
       },
@@ -3349,7 +3373,7 @@
         "betTypeID": "ou",
         "marketName": "Zach Charbonnet 2nd Quarter Rushing Yards",
         "side": "sea",
-        "line": "10.5",
+        "line": "9.5",
         "openLine": "10.5",
         "bookmaker": "fanduel",
         "overOdds": "-114",
@@ -3364,7 +3388,7 @@
         "betTypeID": "ou",
         "marketName": "Zach Charbonnet 3rd Quarter Rushing Yards",
         "side": "sea",
-        "line": "12.5",
+        "line": "11.5",
         "openLine": "12.5",
         "bookmaker": "fanduel",
         "overOdds": "-112",
@@ -3424,11 +3448,11 @@
         "betTypeID": "ou",
         "marketName": "Mac Jones Rushing Yards",
         "side": "opponent",
-        "line": "7.5",
+        "line": "6.5",
         "openLine": "8.5",
         "bookmaker": "draftkings",
-        "overOdds": "-105",
-        "underOdds": "-120",
+        "overOdds": "-112",
+        "underOdds": "-112",
         "insight": "Line's moved down from 8.5 to 7.5 with the under at -104 on the road in a tight one (SEA -1.5, 42.5 total) against a Seattle defense giving up 17.5 a game and 2.7 sacks — but there's no actual Mac Jones rushing data here, so there's no real trend to lean on either way.",
         "blurbSource": "llm"
       },
@@ -3439,11 +3463,11 @@
         "betTypeID": "ou",
         "marketName": "Mac Jones 1st Half Passing Yards",
         "side": "opponent",
-        "line": "102.5",
+        "line": "103.5",
         "openLine": "111.5",
         "bookmaker": "draftkings",
-        "overOdds": "-113",
-        "underOdds": "-115",
+        "overOdds": "-114",
+        "underOdds": "-114",
         "insight": "The line dropped from 111.5 to 104.5 with Jones on the road in a low-total (42.5) game against a 49ers defense allowing 20.6 points per game — but there's no actual Mac Jones passing trend data here, so this is just line movement, not an edge.",
         "blurbSource": "llm"
       },
@@ -3457,8 +3481,8 @@
         "line": "41.5",
         "openLine": "47.5",
         "bookmaker": "draftkings",
-        "overOdds": "-115",
-        "underOdds": "-113",
+        "overOdds": "-113",
+        "underOdds": "-114",
         "insight": "The line's dropped from 47.5 to 44.5 with juice basically even, and in a low-total road game (42.5) against a defense allowing 17.5 points per game — but there's no actual Mac Jones first-quarter passing data here, so this is a read on the line move and matchup, not a trend.",
         "blurbSource": "llm"
       },
@@ -3472,8 +3496,8 @@
         "line": "1.5",
         "openLine": "2.5",
         "bookmaker": "draftkings",
-        "overOdds": "-125",
-        "underOdds": "-104",
+        "overOdds": "-113",
+        "underOdds": "-115",
         "insight": "Mac Jones' 1st-half rushing yards sits at 2.5 with even money both ways (+100/-... well, +100/+100), unmoved from open — and with no rushing trend data here for him, there's nothing on this line to actually size up beyond the coin-flip pricing.",
         "blurbSource": "llm"
       },
@@ -3487,8 +3511,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "draftkings",
-        "overOdds": "+204",
-        "underOdds": "-271",
+        "overOdds": "+215",
+        "underOdds": "-287",
         "insight": "Honest take: this is just a quarterback-scramble coin flip priced at -270 to the under, and with no rushing trend data provided on Mac Jones here, there's no real angle to point you toward either side.",
         "blurbSource": "llm"
       },
@@ -3499,11 +3523,11 @@
         "betTypeID": "ou",
         "marketName": "Mac Jones 2nd Quarter Passing Yards",
         "side": "opponent",
-        "line": "55.5",
+        "line": "54.5",
         "openLine": "56.5",
         "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
+        "overOdds": "-118",
+        "underOdds": "-112",
         "insight": "Mac Jones' 56.5 second-quarter passing yards hasn't budged from the open and the juice is nearly even (-112/-118), and with no actual trend data on his quarter-by-quarter output here, there's nothing to point you either way — just know it's a road game against a 49ers defense allowing 20.6 points per game.",
         "blurbSource": "llm"
       },
@@ -3514,11 +3538,11 @@
         "betTypeID": "ou",
         "marketName": "Mac Jones 3rd Quarter Passing Yards",
         "side": "opponent",
-        "line": "43.5",
+        "line": "42.5",
         "openLine": "45.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-118",
+        "underOdds": "-112",
         "insight": "Line hasn't budged off 45.5 with juice split -114/-114, and with no Mac Jones third-quarter passing trends in hand — just a low 42.5 total on the road against a 49ers defense allowing 20.6 a game — there's no real edge to point you toward here.",
         "blurbSource": "llm"
       },
@@ -3657,63 +3681,63 @@
     ]
   },
   "news": {
-    "asOf": "2026-11-29T02:35:08.079Z",
+    "asOf": "2026-11-29T21:19:30.490Z",
     "items": [
       {
-        "title": "Seahawks vs. 49ers: NFL Week 12 TV coverage map and FOX commentators",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-game-information/180916/seahawks-vs-49ers-nfl-week-12-tv-coverage-map-fox-commentators",
+        "title": "Seahawks vs. 49ers, NFL Week 12 live discussion and game thread",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/180927/seahawks-vs-49ers-nfl-week-12-live-discussion-game-thread",
         "source": "Field Gulls",
-        "publishedAt": "2026-11-28T22:56:50.000Z",
-        "description": "The Seattle Seahawks are back from their bye and will have a mostly national spotlight for their Week 12 rematch with the San Francisco 49ers. It was an agonizing 32-29 loss for the Seahawks back in Week 5, and they’re looking to exact revenge and pick up a third win at Levi’s Stadium in this […]"
+        "publishedAt": "2026-11-29T20:45:00.000Z",
+        "description": "The Seattle Seahawks have had great memories at Levi’s Stadium in 2026. They won the NFC West over the San Francisco 49ers in Week 18 of last season, which propelled them toward winning the Super Bowl at the same venue just a month later. That was then, this is now. And the Seahawks need to […]"
       },
       {
-        "title": "Seahawks turn to practice squad for backfield depth against 49ers",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-news/180905/seattle-seahawks-turn-to-practice-squad-for-depth-rb-special-teams-sf-49ers-week-12",
+        "title": "Seahawks RB Emanuel Wilson a healthy scratch vs 49ers",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-news/180952/seahawks-rb-emanuel-wilson-a-healthy-scratch-vs-49ers",
         "source": "Field Gulls",
-        "publishedAt": "2026-11-28T21:25:22.000Z",
-        "description": "If the Seattle Seahawks want to stay in the hunt for the NFC West title, they will need a victory on Sunday in Week 12 against the San Francisco 49ers. At the moment, the Niners are comfortably atop the division, well in front of both the Seahawks and the Los Angeles Rams, with a favorable […]"
+        "publishedAt": "2026-11-29T20:00:50.000Z",
+        "description": "The Seattle Seahawks are set to take on the NFC West leading San Francisco 49ers in Week 12, looking to keep pace in a playoff race that has the Hawks on the outside looking in as they come out of their bye week. For the Seahawks it’s the first time the team has played at […]"
       },
       {
-        "title": "Seahawks Elevate Velus Jones Jr. For Week 12 Game vs. 49ers",
-        "link": "https://www.seahawks.com/news/seahawks-elevate-velus-jones-jr-for-week-12-game-vs-49ers",
+        "title": "Seahawks at 49ers Week 12 Inactives",
+        "link": "https://www.seahawks.com/news/seahawks-at-49ers-week-12-inactives",
         "source": "Seahawks.com",
-        "publishedAt": "2026-11-28T21:02:00.000Z",
-        "description": "The Seahawks added running back and special teams depth by elevating Velus Jones Jr. from the practice squad ahead of their Week 12 game in Santa Clara."
+        "publishedAt": "2026-11-29T19:55:14.000Z",
+        "description": "Looking at the inactive lists for the Seahawks and 49ers ahead of their Week 12 game at Levi’s Stadium."
       },
       {
-        "title": "Predicting the second half of the 2026 Seattle Seahawks season",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/180902/nfl-discussion-predicting-second-half-2026-seattle-seahawks-season",
+        "title": "Seahawks fan chat: NFL Week 12 Sunday early games, Raiders vs. Browns live discussion",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/180923/seahawks-fan-chat-nfl-week-12-sunday-early-games-raiders-vs-browns-live-discussion",
         "source": "Field Gulls",
-        "publishedAt": "2026-11-28T20:43:32.000Z",
-        "description": "The Seattle Seahawks return from their bye week in need of a sprint finish to get to the postseason. Realistically, the NFC West is out of reach, but don’t totally give up hope until the San Francisco 49ers have clinched. If the Seahawks beat the 49ers on Sunday, that keeps them in the division chase […]"
+        "publishedAt": "2026-11-29T17:35:00.000Z",
+        "description": "With so many games happening from Wednesday-Friday of Thanksgiving week, the Sunday slate looks comparatively sparse. Only six 10 am PT games to look forward to, and none of them is particularly all that appealing. I could argue that the Baltimore Ravens at Houston Texans is the biggest game of them all, as the loser’s […]"
       },
       {
-        "title": "Behind Enemy Lines: Seahawks vs. 49ers Week 12 preview",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/180859/behind-enemy-lines-seahawks-vs-49ers-week-12-nfl-preview",
-        "source": "Field Gulls",
-        "publishedAt": "2026-11-28T17:00:00.000Z",
-        "description": "The Seattle Seahawks season is approaching a critical point. A win against the San Francisco 49ers would keep the Seahawks alive in the NFC West race, but a loss would make the division title an extremely difficult proposition and leave the Wild Card as their primary route to the postseason. Even that path is becoming […]"
+        "title": "How To Watch, Listen And Follow Seahawks at 49ers In Week 12 On Sunday, November 29",
+        "link": "https://www.seahawks.com/news/how-to-watch-listen-and-follow-seahawks-at-49ers-in-week-12-on-sunday-november-29",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-11-29T16:00:00.000Z",
+        "description": "Time, TV, radio, live stream, and everything else you need to know to follow the Week 12 action vs. the San Francisco 49ers at Levi's Stadium."
       },
       {
-        "title": "Seahawks Reacts survey results: Fans confident Seahawks will best 49ers",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/180873/seahawks-survey-results-fans-confident-seahawks-will-best-49ers",
+        "title": "NFL Week 12 score prediction: Seahawks vs 49ers, Round 2",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/180773/nfl-week-12-score-prediction-seahawks-vs-49ers-round-2",
         "source": "Field Gulls",
-        "publishedAt": "2026-11-28T16:00:00.000Z",
-        "description": "The Seattle Seahawks can move themselves into the NFC playoff picture by beating their divisional rival, the San Francisco 49ers, on Sunday. If you ask a Seahawks fan, they’ll probably say that Seattle will win that game, at least according to our Seahawks Reacts survey results. When asked if the Seahawks would beat the 49ers […]"
+        "publishedAt": "2026-11-29T15:00:00.000Z",
+        "description": "Round two of Seattle Seahawks versus 49ers is upon us, and it looks like Sam Darnold will be starting for the Seahawks, and Mac Jones will be starting for the 49ers. Will the Seahawks be able to give the 49ers their second loss of the season? Let’s see what the numbers say. Seahawks advanced stats […]"
       },
       {
-        "title": "NFL predictions: What’s going to happen in Seahawks vs. 49ers",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-betting-odds-spreads-picks/180717/nfl-predictions-whats-going-to-happen-seahawks-vs-49ers",
+        "title": "Seahawks News: Seahawks and Niners eager to tussle this afternoon",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-news/180933/seahawks-news-seahawks-and-niners-eager-to-tussle-this-afternoon",
         "source": "Field Gulls",
-        "publishedAt": "2026-11-28T15:00:00.000Z",
-        "description": "The Seahawks are looking to keep the winning trend going in Levi’s Stadium with the second matchup this season versus the 49ers! Per FanDuel Sportsbook, the Seahawks are 1.5-point favorites to win the matchup at the time of writing this, with Mac Jones starting for the 49ers and the Seahawks coming off a bye week […]"
+        "publishedAt": "2026-11-29T14:00:00.000Z",
+        "description": "It’s the biggest game of the year for our Seattle Seahawks. That is my opinion and I do not think it is a hot take whatsoever. We all (most of us) know it to be true. Despite all the ups and downs of a 6 and 4 ‘Hawks team that has us frustrated, how excited […]"
       },
       {
-        "title": "Seahawks News: 49ers set to roll out backup QB versus Seahawks",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-news/180893/seahawks-news-49ers-set-to-roll-out-backup-qb-versus-seahawks",
+        "title": "How to watch Seahawks vs. 49ers, NFL Week 12: TV network, live stream, kickoff time",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-game-information/180930/how-to-watch-seahawks-vs-49ers-nfl-week-12-tv-network-live-stream-kickoff-time",
         "source": "Field Gulls",
-        "publishedAt": "2026-11-28T14:19:16.000Z",
-        "description": "In Today’s Links: will the Seattle Seahawks finally get things going this season?; injury updates pertaining to tomorrow’s road game against the San Francisco 49ers, key matchups, a look at our squad’s 2027 salary cap situation, game previews, and a little bit more. An admittedly not-fully-healed Sam Darnold looks determined to start amidst a rough […]"
+        "publishedAt": "2026-11-29T13:00:00.000Z",
+        "description": "The Seattle Seahawks (6-4) are back in action against a familiar foe, one who’s looking for sweet revenge by dealing them a huge blow to their postseason chances. It’s been an outstanding season for the San Francisco 49ers (9-1), who have a stranglehold of the NFC West division. They beat the Seahawks back in Week […]"
       }
     ]
   }
