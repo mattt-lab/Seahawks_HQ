@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 12,
-    "lastUpdated": "2026-12-01T03:53:36.240Z"
+    "lastUpdated": "2026-12-01T10:08:16.318Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-01T03:53:35.888Z",
+    "asOf": "2026-12-01T10:08:16.296Z",
     "entries": [
       {
         "teamId": "25",
@@ -394,7 +394,7 @@
         "overUnder": 40.5
       },
       {
-        "capturedAt": "2026-12-01T03:53:36.240Z",
+        "capturedAt": "2026-12-01T10:08:16.318Z",
         "spread": 1.5,
         "spreadTeam": "SEA",
         "overUnder": 40.5
@@ -798,7 +798,7 @@
       "seaScore": null,
       "oppScore": null,
       "opponentRecord": {
-        "wins": 5,
+        "wins": 6,
         "losses": 5,
         "ties": 0
       }
@@ -828,7 +828,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-01T03:53:36.240Z",
+    "asOf": "2026-12-01T10:08:16.317Z",
     "groups": [
       {
         "position": "offense",
@@ -1590,7 +1590,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-01T03:53:36.240Z",
+      "asOf": "2026-12-01T10:08:16.318Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -2038,7 +2038,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-01T03:53:36.738Z",
+    "asOf": "2026-12-01T10:08:16.659Z",
     "source": "sleeper",
     "report": [
       {
@@ -2204,7 +2204,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-01T03:53:37.628Z",
+    "asOf": "2026-12-01T10:08:17.460Z",
     "sgoEventId": "1ACxFrJOrpEmAvOMQySL",
     "espnEventId": "401873091",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2339,7 +2339,7 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-01T03:53:36.980Z",
+    "asOf": "2026-12-01T10:08:16.914Z",
     "items": [
       {
         "title": "Seahawks TE AJ Barner Nominated For 2026 Art Rooney Sportsmanship Award",
@@ -2356,11 +2356,25 @@
         "description": "Seahawks coach Mike Macdonald confirmed that Sam Darnold will remain the team’s starting quarterback and outlined that decision in his Monday press conference."
       },
       {
+        "title": "Former Seahawks receiver claimed by Vikings",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-news/181124/former-seahawks-receiver-cody-white-claimed-vikings-nfl-news",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-01T00:34:45.000Z",
+        "description": "One of the Seattle Seahawks’ key special teams contributors and reserve wide receivers from last season has found another new team. Or, more accurately, a new team has found him. Cody White, who was released by the Seahawks at the end of the 2026 season after losing out to Montorie Foster Jr, was claimed off […]"
+      },
+      {
         "title": "12 Numbers Of Note From The Seahawks' Week 12 Loss To The 49ers",
         "link": "https://www.seahawks.com/news/12-numbers-of-note-from-the-seahawks-week-12-loss-to-the-49ers-x2294",
         "source": "Seahawks.com",
         "publishedAt": "2026-12-01T00:16:45.000Z",
         "description": "Twelve numbers that help tell the story of the Seahawks’ 20-17 loss to the 49ers."
+      },
+      {
+        "title": "Mike Macdonald makes his Sam Darnold decision for Seahawks vs. Cowboys",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-news/181117/mike-macdonald-makes-sam-darnold-drew-lock-decision-seahawks-vs-cowboys",
+        "source": "Field Gulls",
+        "publishedAt": "2026-11-30T23:35:23.000Z",
+        "description": "In the span of nine months, the Seattle Seahawks have gone from Super Bowl champions with Sam Darnold at quarterback to legitimate questions over whether or not Darnold should remain the starter. Seahawks head coach Mike Macdonald has been pressed on whether or not he’ll reinsert Drew Lock into the starting lineup for Week 13 […]"
       },
       {
         "title": "Snap reactions: Tory Horton plays season-low 5 snaps in Seahawks loss to 49ers",
@@ -2382,20 +2396,6 @@
         "source": "Seahawks.com",
         "publishedAt": "2026-11-30T20:59:23.000Z",
         "description": "Seahawks coach Mike Macdonald addressed his team’s Week 12 loss and what might and might not change during his weekly appearance on Seattle Sports 710AM."
-      },
-      {
-        "title": "Next Gen Stat Of The Week: Third-Down Pressures Crucial In Seahawks' Week 12 Loss",
-        "link": "https://www.seahawks.com/news/next-gen-stat-of-the-week-third-down-pressure-crucial-in-seahawks-week-12-loss",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-11-30T20:20:50.000Z",
-        "description": "The 49ers ability to pressure and sack Sam Darnold was a big factor in Seattle’s Week 12 loss, particularly on third down."
-      },
-      {
-        "title": "Seahawks coach Mike Macdonald emphatically says he’s not firing Brian Fleury",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-news/181099/seahawks-coach-mike-macdonald-emphatically-not-firing-brian-fleury-nfl-news",
-        "source": "Field Gulls",
-        "publishedAt": "2026-11-30T19:18:03.000Z",
-        "description": "In a pretty intense appearance on Seattle Sports 710 with Brock Huard and Mike Salk, Seattle Seahawks head coach Mike Macdonald was very much still steamed following Sunday’s loss to the San Francisco 49ers. While a quarterback change hasn’t been ruled out, it doesn’t sound like the same applies to offensive coordinator Brian Fleury. Mike […]"
       }
     ]
   }
