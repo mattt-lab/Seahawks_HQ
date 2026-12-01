@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 12,
-    "lastUpdated": "2026-11-30T02:54:33.344Z"
+    "lastUpdated": "2026-12-01T03:53:36.240Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-11-30T02:54:32.887Z",
+    "asOf": "2026-12-01T03:53:35.888Z",
     "entries": [
       {
         "teamId": "25",
@@ -98,13 +98,7 @@
       "surface": null,
       "indoor": false
     },
-    "weather": {
-      "tempF": 66,
-      "precipPercent": 4,
-      "windMph": 11,
-      "condition": "Partly cloudy",
-      "forecastFor": "2026-11-29T13:00"
-    },
+    "weather": null,
     "broadcast": null,
     "odds": {
       "provider": "DraftKings",
@@ -127,11 +121,11 @@
     "defense": {
       "sea": {
         "avgPointsAgainst": 17.727272,
-        "sacksPerGame": 2.700000047683716
+        "sacksPerGame": 2.5450000762939453
       },
       "opponent": {
         "avgPointsAgainst": 20.272728,
-        "sacksPerGame": 1.7000000476837158
+        "sacksPerGame": 2.364000082015991
       }
     },
     "gameStory": {
@@ -197,33 +191,6 @@
     "injuries": {
       "sea": [
         {
-          "athleteId": "4259606",
-          "name": "Chris Stoll",
-          "position": "LS",
-          "status": "Questionable",
-          "bodyPart": "Neck",
-          "side": "Not Specified",
-          "returnDate": "2026-12-07"
-        },
-        {
-          "athleteId": "4432734",
-          "name": "Jalen Milroe",
-          "position": "QB",
-          "status": "Out",
-          "bodyPart": "Coach's Decision",
-          "side": "Not Specified",
-          "returnDate": "2026-12-07"
-        },
-        {
-          "athleteId": "4887558",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "status": "Out",
-          "bodyPart": "Coach's Decision",
-          "side": "Not Specified",
-          "returnDate": "2026-12-07"
-        },
-        {
           "athleteId": "3129308",
           "name": "Quenton Nelson",
           "position": "G",
@@ -240,6 +207,33 @@
           "bodyPart": "Toe",
           "side": "Not Specified",
           "returnDate": "2026-12-07"
+        },
+        {
+          "athleteId": "4245171",
+          "name": "Abraham Lucas",
+          "position": "OT",
+          "status": "Out",
+          "bodyPart": "Ankle",
+          "side": "Not Specified",
+          "returnDate": "2026-12-07"
+        },
+        {
+          "athleteId": "4259606",
+          "name": "Chris Stoll",
+          "position": "LS",
+          "status": "Questionable",
+          "bodyPart": "Neck",
+          "side": "Not Specified",
+          "returnDate": "2026-12-07"
+        },
+        {
+          "athleteId": "4429835",
+          "name": "George Holani",
+          "position": "RB",
+          "status": "Injured Reserve",
+          "bodyPart": "Knee - MCL",
+          "side": "Not Specified",
+          "returnDate": "2026-12-25"
         }
       ],
       "opponent": [
@@ -247,16 +241,7 @@
           "athleteId": "5092959",
           "name": "Dominick Puni",
           "position": "G",
-          "status": "Questionable",
-          "bodyPart": "Knee",
-          "side": "Not Specified",
-          "returnDate": "2026-12-06"
-        },
-        {
-          "athleteId": "4427325",
-          "name": "Renardo Green",
-          "position": "CB",
-          "status": "Questionable",
+          "status": "Doubtful",
           "bodyPart": "Knee",
           "side": "Not Specified",
           "returnDate": "2026-12-06"
@@ -271,20 +256,29 @@
           "returnDate": "2026-12-06"
         },
         {
-          "athleteId": "4685523",
-          "name": "Ephesians Prysock",
-          "position": "CB",
+          "athleteId": "4361741",
+          "name": "Brock Purdy",
+          "position": "QB",
           "status": "Out",
-          "bodyPart": "Coach's Decision",
+          "bodyPart": "Ankle",
           "side": "Not Specified",
           "returnDate": "2026-12-06"
         },
         {
-          "athleteId": "4039029",
-          "name": "Khalid Kareem",
-          "position": "DE",
-          "status": "Out",
-          "bodyPart": "Coach's Decision",
+          "athleteId": "3126486",
+          "name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "status": "Questionable",
+          "bodyPart": "Shoulder",
+          "side": "Not Specified",
+          "returnDate": "2026-12-06"
+        },
+        {
+          "athleteId": "4427325",
+          "name": "Renardo Green",
+          "position": "CB",
+          "status": "Questionable",
+          "bodyPart": "Knee",
           "side": "Not Specified",
           "returnDate": "2026-12-06"
         }
@@ -395,6 +389,12 @@
       },
       {
         "capturedAt": "2026-11-30T02:54:33.344Z",
+        "spread": 1.5,
+        "spreadTeam": "SEA",
+        "overUnder": 40.5
+      },
+      {
+        "capturedAt": "2026-12-01T03:53:36.240Z",
         "spread": 1.5,
         "spreadTeam": "SEA",
         "overUnder": 40.5
@@ -647,7 +647,7 @@
       "seaScore": 21,
       "oppScore": 13,
       "opponentRecord": {
-        "wins": 4,
+        "wins": 5,
         "losses": 7,
         "ties": 0
       }
@@ -828,7 +828,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-11-30T02:54:33.344Z",
+    "asOf": "2026-12-01T03:53:36.240Z",
     "groups": [
       {
         "position": "offense",
@@ -910,7 +910,7 @@
             "name": "Tory Horton",
             "pos": "WR",
             "jersey": "15",
-            "age": 23,
+            "age": 24,
             "experience": 2,
             "starter": false
           },
@@ -1434,15 +1434,6 @@
         "position": "practiceSquad",
         "players": [
           {
-            "id": "4430818",
-            "name": "Cole Brevard",
-            "pos": "DT",
-            "jersey": null,
-            "age": 25,
-            "experience": 0,
-            "starter": false
-          },
-          {
             "id": "4570075",
             "name": "Logan Brown",
             "pos": "OT",
@@ -1599,7 +1590,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-11-30T02:54:33.344Z",
+      "asOf": "2026-12-01T03:53:36.240Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -2047,7 +2038,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-11-30T02:54:33.747Z",
+    "asOf": "2026-12-01T03:53:36.738Z",
     "source": "sleeper",
     "report": [
       {
@@ -2213,7 +2204,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-11-30T02:54:34.570Z",
+    "asOf": "2026-12-01T03:53:37.628Z",
     "sgoEventId": "1ACxFrJOrpEmAvOMQySL",
     "espnEventId": "401873091",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2348,63 +2339,63 @@
     ]
   },
   "news": {
-    "asOf": "2026-11-30T02:54:34.030Z",
+    "asOf": "2026-12-01T03:53:36.980Z",
     "items": [
       {
-        "title": "Mike Macdonald ‘not going to say’ if benching Sam Darnold is on the table",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-news/181024/mike-macdonald-seahawks-post-game-comments-sam-darnold-job-security",
-        "source": "Field Gulls",
-        "publishedAt": "2026-11-30T01:49:00.000Z",
-        "description": "The Seattle Seahawks threw away a 17-3 halftime lead against the San Francisco 49ers, losing 20-17 in Santa Clara to see their NFC West repeat hopes get destroyed, while their playoff hopes took a significant hit. After a really good first half, Sam Darnold (and, frankly, the offensive line) capitulated after halftime. Darnold took more […]"
-      },
-      {
-        "title": "Rapid Reactions: Offense Stalls In Second Half Of Seahawks' 20-17 Loss To 49ers",
-        "link": "https://www.seahawks.com/news/rapid-reactions-offense-stalls-in-second-half-of-seahawks-20-17-loss-to-49ers",
+        "title": "Seahawks TE AJ Barner Nominated For 2026 Art Rooney Sportsmanship Award",
+        "link": "https://www.seahawks.com/news/seahawks-te-aj-barner-nominated-for-2026-art-rooney-sportsmanship-award",
         "source": "Seahawks.com",
-        "publishedAt": "2026-11-30T00:53:31.000Z",
-        "description": "Takeaways from a Week 12 Seahawks loss that saw the 49ers come back from a 14-point first-half deficit."
+        "publishedAt": "2026-12-01T00:57:33.000Z",
+        "description": "Tight end AJ Barner is the Seahawks’ nominee for the 2026 Art Rooney Sportsmanship Award."
       },
       {
-        "title": "Seahawks playoff picture: Seattle don’t get into Wild Card position, losing to the 49ers",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-nfl-playoffs/180943/seahawks-playoff-picture-wild-card-race",
-        "source": "Field Gulls",
-        "publishedAt": "2026-11-30T00:48:36.000Z",
-        "description": "The Seattle Seahawks could’ve jumped into a playoff spot with a win over the San Francisco 49ers, and it was looking good through the first half when they led 17-3. Then the second half happened, and they were shut out of the scoreboard and collapsed to a 20-17 defeat that puts their playoff standing in […]"
-      },
-      {
-        "title": "Seahawks-49ers score: Seattle blows 14-point lead to 49ers, may have blown playoff hopes away",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-scores-results/180950/nfl-week-12-score-seahawks-vs-49ers-results-highlights",
-        "source": "Field Gulls",
-        "publishedAt": "2026-11-30T00:41:16.000Z",
-        "description": "The Seattle Seahawks (6-5) are in serious danger of missing the playoffs. They were 17-3 up at halftime against the Mac Jones-led San Francisco 49ers (10-1), but a shutout second half led to a rare Kyle Shanahan second half comeback. Sam Darnold was sharp in the first half, throwing a pair of touchdown passes to […]"
-      },
-      {
-        "title": "Full Highlights: Seahawks at 49ers | 2026 Week 10",
-        "link": "https://www.seahawks.com/news/2026-week-12-seahawks-at-49ers-full-highlights",
+        "title": "Seahawks Sticking With Sam Darnold: 'At His Best, He's A Pretty Dang Good Quarterback That Led Us To A Championship'",
+        "link": "https://www.seahawks.com/news/seahawks-sticking-with-sam-darnold-at-his-best-he-s-a-pretty-dang-good-quarterback-that-led-us-to-a-championship",
         "source": "Seahawks.com",
-        "publishedAt": "2026-11-30T00:38:14.000Z",
-        "description": "Watch The Top Plays From Seattle's Week 12 NFC West Matchup With The San Fransisco 49ers"
+        "publishedAt": "2026-12-01T00:39:29.000Z",
+        "description": "Seahawks coach Mike Macdonald confirmed that Sam Darnold will remain the team’s starting quarterback and outlined that decision in his Monday press conference."
       },
       {
-        "title": "Seahawks injury update: Anthony Bradford returns after hurting knee vs. 49ers",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-news/180985/seahawks-injury-update-anthony-bradford-questionable-to-return-vs-49ers",
-        "source": "Field Gulls",
-        "publishedAt": "2026-11-29T23:06:32.000Z",
-        "description": "With star offensive guard Quenton Nelson sidelined, the Seattle Seahawks have been relying on Anthony Bradford to fill the void, but now they won’t be able to. Bradford exited Sunday’s game against the San Francisco 49ers with a knee injury and is questionable to return, the team announced. He was spotted on the sideline with […]"
-      },
-      {
-        "title": "Seahawks injury update: Zach Charbonnet returns to 49ers game after injuring shoulder",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-injury-report/180969/seahawks-injury-update-zach-charbonnet-questionable-to-return-vs-49ers",
-        "source": "Field Gulls",
-        "publishedAt": "2026-11-29T22:09:51.000Z",
-        "description": "The Seattle Seahawks have once again found themselves in a rock fight with the San Francisco 49ers while hurting for running back depth on Sunday. Seahawks starting running back Zach Charbonnet was announced as questionable to return with a shoulder injury that he suffered in the first quarter against the 49ers. With Charbonnet in the […]"
-      },
-      {
-        "title": "Seahawks at 49ers In-Game Injury Updates: Leonard Williams, Chris Stoll Questionable To Return To Sunday's Game",
-        "link": "https://www.seahawks.com/news/2026-week-12-seahawks-at-49ers-in-game-injury-updates",
+        "title": "12 Numbers Of Note From The Seahawks' Week 12 Loss To The 49ers",
+        "link": "https://www.seahawks.com/news/12-numbers-of-note-from-the-seahawks-week-12-loss-to-the-49ers-x2294",
         "source": "Seahawks.com",
-        "publishedAt": "2026-11-29T21:59:44.000Z",
-        "description": "In-Game Injury News From The Week 12 Matchup Between Seattle and San Francisco"
+        "publishedAt": "2026-12-01T00:16:45.000Z",
+        "description": "Twelve numbers that help tell the story of the Seahawks’ 20-17 loss to the 49ers."
+      },
+      {
+        "title": "Snap reactions: Tory Horton plays season-low 5 snaps in Seahawks loss to 49ers",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-news/181106/snap-count-reactions-seahawks-tory-horton-season-low-snaps-week-12-49ers",
+        "source": "Field Gulls",
+        "publishedAt": "2026-11-30T22:37:48.000Z",
+        "description": "In Week 12 action on Sunday, the Seattle Seahawks fell to 6-5 by losing to the NFC West leading San Francisco 49ers 20-17 after having held a two touchdown lead with possession of the ball in Niners territory midway through the third quarter. As has been the case for much of the season, outside of […]"
+      },
+      {
+        "title": "Seahawks Drive Of The Game: Cooper Kupp Scores Game's First Touchdown To Conclude 66-Yard March",
+        "link": "https://www.seahawks.com/news/seahawks-drive-of-the-game-cooper-kupp-scores-game-s-first-touchdown-to-conclude-66-yard-march",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-11-30T21:32:58.000Z",
+        "description": "Seahawks receiver Copper Kupp scored the first touchdown of Sunday's game against the 49ers to conclude a 66-yard drive."
+      },
+      {
+        "title": "Mike Macdonald On How The Seahawks Improve Moving Forward: 'It's A Collective Issue'",
+        "link": "https://www.seahawks.com/news/mike-macdonald-on-how-the-seahawks-improve-moving-forward-it-s-a-collective-issue",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-11-30T20:59:23.000Z",
+        "description": "Seahawks coach Mike Macdonald addressed his team’s Week 12 loss and what might and might not change during his weekly appearance on Seattle Sports 710AM."
+      },
+      {
+        "title": "Next Gen Stat Of The Week: Third-Down Pressures Crucial In Seahawks' Week 12 Loss",
+        "link": "https://www.seahawks.com/news/next-gen-stat-of-the-week-third-down-pressure-crucial-in-seahawks-week-12-loss",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-11-30T20:20:50.000Z",
+        "description": "The 49ers ability to pressure and sack Sam Darnold was a big factor in Seattle’s Week 12 loss, particularly on third down."
+      },
+      {
+        "title": "Seahawks coach Mike Macdonald emphatically says he’s not firing Brian Fleury",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-news/181099/seahawks-coach-mike-macdonald-emphatically-not-firing-brian-fleury-nfl-news",
+        "source": "Field Gulls",
+        "publishedAt": "2026-11-30T19:18:03.000Z",
+        "description": "In a pretty intense appearance on Seattle Sports 710 with Brock Huard and Mike Salk, Seattle Seahawks head coach Mike Macdonald was very much still steamed following Sunday’s loss to the San Francisco 49ers. While a quarterback change hasn’t been ruled out, it doesn’t sound like the same applies to offensive coordinator Brian Fleury. Mike […]"
       }
     ]
   }
