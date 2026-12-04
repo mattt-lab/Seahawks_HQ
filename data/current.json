@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 13,
-    "lastUpdated": "2026-12-03T21:08:14.371Z"
+    "lastUpdated": "2026-12-04T10:46:39.927Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-03T21:08:14.016Z",
+    "asOf": "2026-12-04T10:46:39.647Z",
     "entries": [
       {
         "teamId": "25",
@@ -49,12 +49,12 @@
         "teamId": "14",
         "abbr": "LAR",
         "wins": 7,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "winPercent": 0.6363636,
-        "gamesBehind": 3,
-        "streak": 5,
-        "pointDifferential": 74
+        "winPercent": 0.5833333,
+        "gamesBehind": 3.5,
+        "streak": -1,
+        "pointDifferential": 67
       },
       {
         "teamId": "26",
@@ -99,22 +99,22 @@
       "indoor": false
     },
     "weather": {
-      "tempF": 45,
-      "precipPercent": 8,
-      "windMph": 4,
+      "tempF": 47,
+      "precipPercent": 19,
+      "windMph": 5,
       "condition": "Overcast",
       "forecastFor": "2026-12-07T17:00"
     },
     "broadcast": null,
     "odds": {
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "spread": -6.5,
       "spreadTeam": "SEA",
       "details": "SEA -6.5",
       "overUnder": 51.5,
       "moneyline": {
-        "sea": -289,
-        "opp": 236
+        "sea": -291,
+        "opp": 237
       }
     },
     "seriesHistory": {
@@ -134,22 +134,22 @@
     "injuries": {
       "sea": [
         {
-          "athleteId": "3924327",
-          "name": "Drew Lock",
-          "position": "QB",
-          "status": "Injured Reserve",
-          "bodyPart": "Elbow",
-          "side": "Right",
-          "returnDate": "2027-02-15"
+          "athleteId": "3120358",
+          "name": "Uchenna Nwosu",
+          "position": "LB",
+          "status": "Questionable",
+          "bodyPart": "Ankle",
+          "side": null,
+          "returnDate": "2026-12-07"
         },
         {
-          "athleteId": "4259606",
-          "name": "Chris Stoll",
-          "position": "LS",
-          "status": "Injured Reserve",
-          "bodyPart": "Neck",
-          "side": "Not Specified",
-          "returnDate": "2026-01-03"
+          "athleteId": "16802",
+          "name": "DeMarcus Lawrence",
+          "position": "LB",
+          "status": "Questionable",
+          "bodyPart": "Shoulder",
+          "side": null,
+          "returnDate": "2026-12-07"
         },
         {
           "athleteId": "3115312",
@@ -161,50 +161,32 @@
           "returnDate": "2026-12-07"
         },
         {
-          "athleteId": "4245171",
-          "name": "Abraham Lucas",
-          "position": "OT",
+          "athleteId": "4362851",
+          "name": "Ernest Jones IV",
+          "position": "LB",
           "status": "Questionable",
-          "bodyPart": "Ankle",
-          "side": "Not Specified",
+          "bodyPart": "Knee",
+          "side": null,
           "returnDate": "2026-12-07"
         },
         {
-          "athleteId": "3129308",
-          "name": "Quenton Nelson",
-          "position": "G",
+          "athleteId": "2977187",
+          "name": "Cooper Kupp",
+          "position": "WR",
           "status": "Questionable",
-          "bodyPart": "Knee",
-          "side": "Not Specified",
+          "bodyPart": "Hip",
+          "side": null,
           "returnDate": "2026-12-07"
         }
       ],
       "opponent": [
         {
-          "athleteId": "4685120",
-          "name": "T.J. Bass",
+          "athleteId": "4685263",
+          "name": "Tyler Booker",
           "position": "G",
-          "status": "Out",
-          "bodyPart": "Knee",
+          "status": "Questionable",
+          "bodyPart": "Ankle",
           "side": "Left",
-          "returnDate": "2027-01-16"
-        },
-        {
-          "athleteId": "4040982",
-          "name": "Quinnen Williams",
-          "position": "DT",
-          "status": "Questionable",
-          "bodyPart": "Oblique",
-          "side": "Not Specified",
-          "returnDate": "2026-12-07"
-        },
-        {
-          "athleteId": "4242355",
-          "name": "Jake Ferguson",
-          "position": "TE",
-          "status": "Questionable",
-          "bodyPart": "Knee",
-          "side": "Not Specified",
           "returnDate": "2026-12-07"
         },
         {
@@ -217,10 +199,28 @@
           "returnDate": "2026-12-07"
         },
         {
+          "athleteId": "4040982",
+          "name": "Quinnen Williams",
+          "position": "DT",
+          "status": "Questionable",
+          "bodyPart": "Oblique",
+          "side": "Not Specified",
+          "returnDate": "2026-12-07"
+        },
+        {
           "athleteId": "4426485",
           "name": "Jonathan Mingo",
           "position": "WR",
           "status": "Questionable",
+          "bodyPart": "Ankle",
+          "side": "Not Specified",
+          "returnDate": "2026-12-07"
+        },
+        {
+          "athleteId": "4710067",
+          "name": "Malachi Lawrence",
+          "position": "LB",
+          "status": "Injured Reserve",
           "bodyPart": "Ankle",
           "side": "Not Specified",
           "returnDate": "2026-12-07"
@@ -237,15 +237,15 @@
     },
     "whatToWatch": [
       {
-        "text": "Seattle's defense vs. Dallas's: the Seahawks are allowing just 17.7 points per game, while the Cowboys are getting lit up for 29.3. That gap is the whole ballgame — and it's why Seattle is laying 6.5 at home.",
+        "text": "Seattle's defense has been the real deal — 17.7 points allowed per game — and it gets a Dallas offense whose own defense is bleeding 29.25 a night. The 51.5 total says points are coming; the question is whether the Seahawks are the ones scoring them.",
         "blurbSource": "llm"
       },
       {
-        "text": "Pass rush showdown: 2.5 sacks per game for Seattle, 2.7 for Dallas. Nearly identical pressure, but Dallas is dealing with Quinnen Williams and T.J. Bass on the injury report — watch whether that front holds up or finally cracks.",
+        "text": "Trench watch: Seattle's getting 2.55 sacks a game, but Uchenna Nwosu, DeMarcus Lawrence and Jarran Reed headline five Seahawks listed as questionable. Nobody's officially out, so the pregame inactives are must-read before kickoff.",
         "blurbSource": "llm"
       },
       {
-        "text": "Bounce-back spot after a loss, with the injury room a real question: two Seahawks are out and three more are questionable, including Drew Lock, Jarran Reed and Chris Stoll. At 6-5 with the 12s roaring, there's no better time to get right.",
+        "text": "Bounce-back spot at home. Seattle's 6-5 and coming off a loss, laying 6.5 — a chance to end the slide in front of the 12s against a Cowboys team down a starter (Tyler Booker) with P.J. Locke also on the report.",
         "blurbSource": "llm"
       }
     ],
@@ -266,6 +266,12 @@
       },
       {
         "capturedAt": "2026-12-03T21:08:14.371Z",
+        "spread": -6.5,
+        "spreadTeam": "SEA",
+        "overUnder": 51.5
+      },
+      {
+        "capturedAt": "2026-12-04T10:46:39.927Z",
         "spread": -6.5,
         "spreadTeam": "SEA",
         "overUnder": 51.5
@@ -443,7 +449,7 @@
       "seaScore": 20,
       "oppScore": 3,
       "opponentRecord": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0
       }
@@ -645,7 +651,7 @@
       "oppScore": null,
       "opponentRecord": {
         "wins": 7,
-        "losses": 4,
+        "losses": 5,
         "ties": 0
       }
     },
@@ -693,13 +699,13 @@
       "oppScore": null,
       "opponentRecord": {
         "wins": 7,
-        "losses": 4,
+        "losses": 5,
         "ties": 0
       }
     }
   ],
   "roster": {
-    "asOf": "2026-12-03T21:08:14.371Z",
+    "asOf": "2026-12-04T10:46:39.927Z",
     "groups": [
       {
         "position": "offense",
@@ -846,6 +852,15 @@
             "jersey": "6",
             "age": 23,
             "experience": 2,
+            "starter": false
+          },
+          {
+            "id": "3059989",
+            "name": "Nick Mullens",
+            "pos": "QB",
+            "jersey": "17",
+            "age": 31,
+            "experience": 8,
             "starter": false
           },
           {
@@ -1208,15 +1223,6 @@
             "age": 35,
             "experience": 12,
             "starter": true
-          },
-          {
-            "id": "4259606",
-            "name": "Chris Stoll",
-            "pos": "LS",
-            "jersey": "41",
-            "age": 28,
-            "experience": 4,
-            "starter": true
           }
         ]
       },
@@ -1293,6 +1299,15 @@
             "jersey": "78",
             "age": 24,
             "experience": 2,
+            "starter": false
+          },
+          {
+            "id": "4259606",
+            "name": "Chris Stoll",
+            "pos": "LS",
+            "jersey": "41",
+            "age": 28,
+            "experience": 4,
             "starter": false
           }
         ]
@@ -1404,12 +1419,12 @@
             "starter": false
           },
           {
-            "id": "4361182",
-            "name": "Adrian Martinez",
-            "pos": "QB",
-            "jersey": null,
-            "age": 26,
-            "experience": 2,
+            "id": "4428223",
+            "name": "Mark Perry",
+            "pos": "S",
+            "jersey": "34",
+            "age": 25,
+            "experience": 1,
             "starter": false
           },
           {
@@ -1470,7 +1485,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-03T21:08:14.371Z",
+      "asOf": "2026-12-04T10:46:39.927Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -1577,8 +1592,8 @@
         {
           "group": "Special Teams",
           "slot": "LS",
-          "starterId": "4259606",
-          "starterName": "Chris Stoll"
+          "starterId": "4243176",
+          "starterName": "Brady Russell"
         },
         {
           "group": "3WR 1TE",
@@ -1655,6 +1670,19 @@
       ]
     },
     "recentChanges": [
+      {
+        "group": "Special Teams",
+        "slot": "LS",
+        "previousStarter": {
+          "id": "4259606",
+          "name": "Chris Stoll"
+        },
+        "currentStarter": {
+          "id": "4243176",
+          "name": "Brady Russell"
+        },
+        "detectedAt": "2026-12-04T10:46:39.927Z"
+      },
       {
         "group": "3WR 1TE",
         "slot": "LG",
@@ -1901,32 +1929,43 @@
           "name": "Grey Zabel"
         },
         "detectedAt": "2026-10-27T18:42:46.392Z"
-      },
-      {
-        "group": "3WR 1TE",
-        "slot": "RG",
-        "previousStarter": {
-          "id": "4362135",
-          "name": "Christian Haynes"
-        },
-        "currentStarter": {
-          "id": "4429211",
-          "name": "Anthony Bradford"
-        },
-        "detectedAt": "2026-10-24T23:37:49.739Z"
       }
     ]
   },
   "injuries": {
-    "asOf": "2026-12-03T21:08:14.888Z",
+    "asOf": "2026-12-04T10:46:40.368Z",
     "source": "sleeper",
     "report": [
+      {
+        "playerId": "2064",
+        "name": "DeMarcus Lawrence",
+        "position": "DE",
+        "status": "Questionable",
+        "bodyPart": "Shoulder",
+        "notes": null
+      },
+      {
+        "playerId": "2311",
+        "name": "Leonard Williams",
+        "position": "DE",
+        "status": "Questionable",
+        "bodyPart": "Upper Body",
+        "notes": null
+      },
       {
         "playerId": "3220",
         "name": "Jarran Reed",
         "position": "DT",
         "status": "Questionable",
         "bodyPart": "Toe",
+        "notes": null
+      },
+      {
+        "playerId": "4039",
+        "name": "Cooper Kupp",
+        "position": "WR",
+        "status": "Questionable",
+        "bodyPart": "Hip",
         "notes": null
       },
       {
@@ -1938,12 +1977,28 @@
         "notes": "Surgery"
       },
       {
+        "playerId": "5061",
+        "name": "Uchenna Nwosu",
+        "position": "LB",
+        "status": "Questionable",
+        "bodyPart": "Ankle",
+        "notes": null
+      },
+      {
         "playerId": "5854",
         "name": "Drew Lock",
         "position": "QB",
         "status": "IR",
         "bodyPart": "Elbow",
         "notes": "Tendinitis"
+      },
+      {
+        "playerId": "7672",
+        "name": "Ernest Jones IV",
+        "position": "LB",
+        "status": "Questionable",
+        "bodyPart": "Knee",
+        "notes": null
       },
       {
         "playerId": "8457",
@@ -1958,6 +2013,14 @@
         "name": "Jake Bobo",
         "position": "WR",
         "status": "IR",
+        "bodyPart": "Knee",
+        "notes": null
+      },
+      {
+        "playerId": "10959",
+        "name": "Anthony Bradford",
+        "position": "OL",
+        "status": "Questionable",
         "bodyPart": "Knee",
         "notes": null
       },
@@ -2002,6 +2065,14 @@
         "notes": null
       },
       {
+        "playerId": "12680",
+        "name": "Rylie Mills",
+        "position": "DL",
+        "status": "Questionable",
+        "bodyPart": "Groin",
+        "notes": null
+      },
+      {
         "playerId": "12719",
         "name": "Mason Richman",
         "position": "OL",
@@ -2026,6 +2097,14 @@
         "notes": null
       },
       {
+        "playerId": "13286",
+        "name": "Jadarian Price",
+        "position": "RB",
+        "status": "Questionable",
+        "bodyPart": "Knee",
+        "notes": null
+      },
+      {
         "playerId": "13396",
         "name": "Julian Neal",
         "position": "DB",
@@ -2044,7 +2123,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-03T21:08:15.611Z",
+    "asOf": "2026-12-04T10:46:41.075Z",
     "sgoEventId": "qSBfj80qoEOQFKaWp4Rf",
     "espnEventId": "401873108",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2116,7 +2195,7 @@
         "betTypeID": "ou",
         "marketName": "Jaxon Smith-Njigba Receiving Yards",
         "side": "sea",
-        "line": "109.5",
+        "line": "113.5",
         "openLine": "105.5",
         "bookmaker": "fanduel",
         "overOdds": "-114",
@@ -2134,8 +2213,8 @@
         "line": "51.5",
         "openLine": "52.5",
         "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
+        "overOdds": "-118",
+        "underOdds": "-112",
         "insight": "Honest read: the line's only moved a point (52.5 to 51.5) with near-even juice, and against a Seattle defense allowing 17.7 points per game with 2.5 sacks a game on the road as 6.5-point underdogs — but there's no actual Dak first-quarter passing data here, so there's no real trend to lean on either way.",
         "blurbSource": "llm"
       },
@@ -2165,7 +2244,7 @@
         "openLine": "13.5",
         "bookmaker": "fanduel",
         "overOdds": "-118",
-        "underOdds": "-112",
+        "underOdds": "-114",
         "insight": "Lamb's 1st-quarter receiving yards line hasn't budged from 13.5 with juice split evenly at -114 both ways, and with no actual trend data here on his early-game usage — just the context that Seattle's defense is allowing 17.7 points per game at home as 6.5-point favorites — there's nothing concrete to point you toward either side.",
         "blurbSource": "llm"
       },
@@ -2179,8 +2258,8 @@
         "line": "8.5",
         "openLine": "9.5",
         "bookmaker": "fanduel",
-        "overOdds": "-122",
-        "underOdds": "-108",
+        "overOdds": "-120",
+        "underOdds": "-110",
         "insight": "The line's dipped from 9.5 to 8.5 with the over juiced to -122, which hints at some sharp interest, but we've got no actual Pickens first-quarter splits here — so there's no real trend to lean on either way.",
         "blurbSource": "llm"
       },
@@ -2194,8 +2273,8 @@
         "line": "21.5",
         "openLine": "19.5",
         "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-118",
+        "overOdds": "-118",
+        "underOdds": "-112",
         "insight": "Fair warning: there's no JSJ trend data here to lean on — just a line that ticked up from 19.5 to 20.5 at FanDuel with near-even juice, in a home game Seattle's favored by 6.5 against a Dallas defense giving up 29.3 a game, so decide for yourself rather than on anything I can show you.",
         "blurbSource": "llm"
       },
@@ -2206,7 +2285,7 @@
         "betTypeID": "ou",
         "marketName": "Jadarian Price Rushing Yards",
         "side": "sea",
-        "line": "30.5",
+        "line": "31.5",
         "openLine": "30.5",
         "bookmaker": "fanduel",
         "overOdds": "-114",
@@ -2236,7 +2315,7 @@
         "betTypeID": "ou",
         "marketName": "Dak Prescott Passing Yards",
         "side": "opponent",
-        "line": "252.5",
+        "line": "255.5",
         "openLine": "253.5",
         "bookmaker": "fanduel",
         "overOdds": "-114",
@@ -2344,8 +2423,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+140",
-        "underOdds": "-188",
+        "overOdds": "+138",
+        "underOdds": "-186",
         "insight": "At +140, the over on Shaheed's 0.5 first-quarter receiving yards is basically a coin flip on whether he gets one early target in a game Seattle is favored by 6.5 against a Dallas defense allowing 29.3 points per game — but there's no Shaheed usage or first-quarter trend data here, so I can't tell you there's a real edge either way.",
         "blurbSource": "llm"
       },
@@ -2374,8 +2453,8 @@
         "line": "15.5",
         "openLine": "15.5",
         "bookmaker": "fanduel",
-        "overOdds": "-108",
-        "underOdds": "-122",
+        "overOdds": "-112",
+        "underOdds": "-118",
         "insight": "Williams' under 15.5 first-quarter rushing yards is priced at a coin flip (-114 both ways) at home against a Dallas defense allowing 29.3 points per game, but there's no actual trend data here on his first-quarter workload, so there's no real edge to point you toward.",
         "blurbSource": "llm"
       },
@@ -2389,8 +2468,8 @@
         "line": "15.5",
         "openLine": "15.5",
         "bookmaker": "fanduel",
-        "overOdds": "-118",
-        "underOdds": "-112",
+        "overOdds": "-120",
+        "underOdds": "-110",
         "insight": "Charbonnet's first-quarter rushing line has ticked up from 15.5 to 16.5 at home as a 6.5-point favorite against a Dallas defense allowing 29.3 points per game, but with no actual game-log data here on his early-down usage, there's no real trend to lean on either way.",
         "blurbSource": "llm"
       },
@@ -2461,11 +2540,11 @@
         "betTypeID": "ou",
         "marketName": "Dak Prescott 1st Half Passing Yards",
         "side": "opponent",
-        "line": "123.5",
+        "line": "122.5",
         "openLine": "120.5",
         "bookmaker": "draftkings",
-        "overOdds": "-113",
-        "underOdds": "-114",
+        "overOdds": "-112",
+        "underOdds": "-115",
         "insight": "The line's crept from 120.5 to 124.5 with near-even juice, and while Seattle's defense (17.7 points allowed per game, 2.5 sacks per game) at home as 6.5-point favorites isn't a friendly setup, there's no actual Prescott first-half passing trend data here to lean on either way.",
         "blurbSource": "llm"
       },
@@ -2491,11 +2570,11 @@
         "betTypeID": "ou",
         "marketName": "CeeDee Lamb 1st Half Receiving Yards",
         "side": "opponent",
-        "line": "38.5",
+        "line": "37.5",
         "openLine": "37.5",
         "bookmaker": "draftkings",
-        "overOdds": "-111",
-        "underOdds": "-116",
+        "overOdds": "-117",
+        "underOdds": "-111",
         "insight": "The line's ticked up from 37.5 to 38.5 with even -114 juice both ways, and Lamb's drawing a Seattle defense allowing just 17.7 points per game on the road — but without any actual data on his first-half receiving usage, there's no real trend here to lean on.",
         "blurbSource": "llm"
       },
@@ -2506,11 +2585,11 @@
         "betTypeID": "ou",
         "marketName": "George Pickens 1st Half Receiving Yards",
         "side": "opponent",
-        "line": "26.5",
+        "line": "27.5",
         "openLine": "27.5",
         "bookmaker": "draftkings",
-        "overOdds": "-117",
-        "underOdds": "-110",
+        "overOdds": "-112",
+        "underOdds": "-116",
         "insight": "The line's moved up from 27.5 to 28.5 with the under juiced to -118, and while Seattle's defense has been stingy (17.7 points allowed per game) at home as 6.5-point favorites, there's no actual Pickens game-log data here to tell you whether 28.5 first-half yards is a reachable number — so treat this as a blind spot, not an edge.",
         "blurbSource": "llm"
       },
@@ -2521,11 +2600,11 @@
         "betTypeID": "ou",
         "marketName": "Jaxon Smith-Njigba 1st Half Receiving Yards",
         "side": "sea",
-        "line": "57.5",
+        "line": "58.5",
         "openLine": "58.5",
         "bookmaker": "draftkings",
-        "overOdds": "-116",
-        "underOdds": "-111",
+        "overOdds": "-112",
+        "underOdds": "-116",
         "insight": "58.5 first-half receiving yards is a steep number at essentially a coin-flip price (-116/-111), and while Dallas has been generous defensively (29.25 points allowed per game), I don't have any of Smith-Njigba's actual game-by-game numbers here, so I can't tell you there's a real edge either way.",
         "blurbSource": "llm"
       },
@@ -2536,7 +2615,7 @@
         "betTypeID": "ou",
         "marketName": "Dak Prescott 2nd Quarter Passing Yards",
         "side": "opponent",
-        "line": "64.5",
+        "line": "65.5",
         "openLine": "64.5",
         "bookmaker": "fanduel",
         "overOdds": "-114",
@@ -2551,7 +2630,7 @@
         "betTypeID": "ou",
         "marketName": "Dak Prescott 3rd Quarter Passing Yards",
         "side": "opponent",
-        "line": "52.5",
+        "line": "53.5",
         "openLine": "51.5",
         "bookmaker": "fanduel",
         "overOdds": "-114",
@@ -2614,8 +2693,8 @@
         "line": "1.5",
         "openLine": "1.5",
         "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
+        "overOdds": "-112",
+        "underOdds": "-118",
         "insight": "Kupp's 2nd-quarter receiving yards line sits at 1.5 (over -118, under -112), unmoved from open, and at home against a Dallas defense allowing 29.3 points per game — but with no Kupp trend data here, there's nothing to tell you which side actually has value.",
         "blurbSource": "llm"
       },
@@ -2629,7 +2708,7 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+114",
+        "overOdds": "+112",
         "underOdds": "-148",
         "insight": "Kupp needs just one catch for yards in the third quarter at home against a Dallas defense allowing 29.3 points per game, but with no actual trend data on his third-quarter usage here, the +116 over is a coin flip you'd be guessing at rather than a read you can back.",
         "blurbSource": "llm"
@@ -2641,11 +2720,11 @@
         "betTypeID": "ou",
         "marketName": "George Pickens 2nd Quarter Receiving Yards",
         "side": "opponent",
-        "line": "13.5",
+        "line": "12.5",
         "openLine": "13.5",
         "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
+        "overOdds": "-120",
+        "underOdds": "-110",
         "insight": "Pickens' 2nd-quarter receiving yards line sits unmoved at 13.5 with near-even juice (-112/-118) at home against a Seattle defense allowing just 17.7 points per game — but there's no actual trend data here on his quarter-by-quarter usage, so this one's a coin flip until you dig deeper.",
         "blurbSource": "llm"
       },
@@ -2659,8 +2738,8 @@
         "line": "9.5",
         "openLine": "9.5",
         "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
+        "overOdds": "-112",
+        "underOdds": "-118",
         "insight": "Pickens' 3rd-quarter receiving yards line hasn't budged from 9.5 with near-even juice (-112/-118), and with no actual trend data on his quarter-by-quarter usage here, there's nothing concrete to lean on — just a single-quarter coin flip against a Seattle defense allowing 17.7 points per game.",
         "blurbSource": "llm"
       },
@@ -2671,11 +2750,11 @@
         "betTypeID": "ou",
         "marketName": "Jaxon Smith-Njigba 2nd Quarter Receiving Yards",
         "side": "sea",
-        "line": "28.5",
+        "line": "29.5",
         "openLine": "28.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-114",
+        "underOdds": "-114",
         "insight": "28.5 receiving yards in just the second quarter is a steep ask, even at home against a Dallas defense allowing 29.3 points per game — but with no JSN game-log or usage trends provided here, there's no real read on this line either way.",
         "blurbSource": "llm"
       },
@@ -2689,8 +2768,8 @@
         "line": "22.5",
         "openLine": "22.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-118",
+        "underOdds": "-112",
         "insight": "The line's dipped from 22.5 to 21.5 with near-even juice, and while Dallas has been generous (29.3 points allowed per game), there's no actual third-quarter receiving data here on Smith-Njigba to tell you whether that move means anything.",
         "blurbSource": "llm"
       },
@@ -2719,8 +2798,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+126",
-        "underOdds": "-168",
+        "overOdds": "+128",
+        "underOdds": "-172",
         "insight": "Shaheed needs just one third-quarter catch for yards to cash the over at +136 at home against a Dallas defense allowing 29.3 points per game, but with no trend data on his actual third-quarter usage here, there's no real edge to point to either way.",
         "blurbSource": "llm"
       },
@@ -2749,8 +2828,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+138",
-        "underOdds": "-186",
+        "overOdds": "+140",
+        "underOdds": "-188",
         "insight": "Flournoy's over 0.5 third-quarter receiving yards sits at +138 (under -186), which is just the book saying he's more likely than not to go catchless in that one quarter — and with no actual usage or target trend data here on him, there's nothing concrete to lean on either way.",
         "blurbSource": "llm"
       },
@@ -2986,7 +3065,7 @@
         "betTypeID": "ou",
         "marketName": "Javonte Williams 1st Half Receiving Yards",
         "side": "opponent",
-        "line": "5.5",
+        "line": "3.5",
         "openLine": "6.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -3016,7 +3095,7 @@
         "betTypeID": "ou",
         "marketName": "Jadarian Price 1st Half Rushing Yards",
         "side": "sea",
-        "line": "14.5",
+        "line": "13.5",
         "openLine": "14.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -3106,7 +3185,7 @@
         "betTypeID": "ou",
         "marketName": "Zach Charbonnet 1st Half Receiving Yards",
         "side": "sea",
-        "line": "4.5",
+        "line": "3.5",
         "openLine": "3.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -3245,63 +3324,63 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-03T21:08:15.129Z",
+    "asOf": "2026-12-04T10:46:40.709Z",
     "items": [
+      {
+        "title": "NFC Playoff Picture: Seahawks get a boost from Kenneth Walker’s game-winner vs. Rams",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-nfl-playoffs/181426/nfc-playoff-picture-seahawks-wild-card-standings-postseason",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-04T04:12:03.000Z",
+        "description": "The Seattle Seahawks needed a pick-me-up for their playoff chances after last week’s devastating loss to the San Francisco 49ers, and they got it thanks to an old friend. Former Seahawks running back and Super Bowl MVP Kenneth Walker scored the Kansas City Chiefs’ only touchdown with a Superman dive against the Los Angeles Rams. […]"
+      },
+      {
+        "title": "Seahawks LB Derick Hall Supports Campaign 'Close To My Heart' For My Cause My Cleats",
+        "link": "https://www.seahawks.com/news/seahawks-lb-derick-hall-supports-campaign-close-to-my-heart-for-my-cause-my-cleats",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-04T01:17:05.000Z",
+        "description": "Outside linebacker Derick Hall, who was born at 23 ½ weeks and weighed just 2 pounds, 9 ounces, is again supporting preemies through his One Percent Foundation for My Cause My Cleats."
+      },
+      {
+        "title": "Seahawks fan chat: Chiefs can help Seattle’s playoff quest by beating the Rams",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/181387/seahawks-fan-chat-chiefs-can-help-seattles-playoff-quest-by-beating-the-rams",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-04T00:45:00.000Z",
+        "description": "The Seattle Seahawks are a game behind a resurgent Los Angeles Rams team that has bounced back from a 2-4 start to win five in a row. They are now a game ahead of the Seahawks in the NFC playoff picture and hold the final Wild Card spot as we start Week 13. The Rams […]"
+      },
+      {
+        "title": "Week 13 Injury Report: Seahawks vs. Cowboys",
+        "link": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-04T00:34:05.000Z",
+        "description": "Official practice reports and injury designations going into the Seahawks’ Week 13 game against the Dallas Cowboys."
+      },
+      {
+        "title": "Nearly a third of Seahawks roster on Week 13 initial injury report",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-news/181407/nearly-a-third-of-seattle-seahawks-roster-on-week-13-initial-injury-report",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-04T00:04:54.000Z",
+        "description": "With the end of the regular season just over the horizon, the first injury report of the week ahead of the Seattle Seahawks matchup against the Dallas Cowboys was lengthy, but not as concerning as first glance might lead one to believe. Specifically, with 16 of the 53 members of the active roster listed on […]"
+      },
+      {
+        "title": "Seahawks head coach Mike Macdonald & Wife Welcome Newest Addition To Family",
+        "link": "https://www.seahawks.com/news/seahawks-head-coach-mike-macdonald-wife-welcome-newest-addition-to-family",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-03T23:13:26.000Z",
+        "description": "Mike and Stephanie Macdonald welcomed their daughter, Molly Kate, into the world on Monday."
+      },
+      {
+        "title": "Why Drew Lock Went On Injured Reserve & Other Injury Updates From Mike Macdonald",
+        "link": "https://www.seahawks.com/news/why-drew-lock-went-on-injured-reserve-other-injury-updates-from-mike-macdonald",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-03T23:04:18.000Z",
+        "description": "Seahawks coach Mike Macdonald discussed the decision to place Drew Lock on injured reserve this week."
+      },
       {
         "title": "Seahawks release practice squad quarterback following Nick Mullens signing",
         "link": "https://www.fieldgulls.com/seattle-seahawks-roster/181402/seahawks-release-quarterback-following-nick-mullens-signing-nfl-news",
         "source": "Field Gulls",
         "publishedAt": "2026-12-03T20:59:52.000Z",
         "description": "The Seattle Seahawks have reshuffled their quarterback room a bit over the last couple of days. Drew Lock, in demand to replace Sam Darnold as the starter due to the latter’s ongoing struggles, is on injured reserve and potentially out for the rest of the season. That led to the Seahawks signing former San Francisco […]"
-      },
-      {
-        "title": "Seahawks roster updates: Chris Stoll placed on IR",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-injury-report/181391/seahawks-roster-updates-chris-stoll-placed-injured-reserve-nfl-news",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-03T19:31:13.000Z",
-        "description": "There’s an old adage that fittingly applies to the Seattle Seahawks injury situation this season: “When it rains, it pours.” While the 2025 Seahawks escaped the injury bug nearly altogether, it has come back with a vengeance a year later, and it just claimed its next victim. The Seahawks placed starting long snapper Chris Stoll […]"
-      },
-      {
-        "title": "Seahawks Sign QB Nick Mullens",
-        "link": "https://www.seahawks.com/news/seahawks-sign-qb-nick-mullens",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-03T18:33:21.000Z",
-        "description": "The Seahawks signed veteran quarterback Nick Mullens off of Jacksonville’s practice squad on Thursday."
-      },
-      {
-        "title": "Sam Darnold and Brian Fleury have 6 games to save their Seahawks jobs",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/181331/nfl-opinion-seahawks-sam-darnold-brian-fleury-have-6-games-save-jobs",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-03T16:00:00.000Z",
-        "description": "Well, so much for a quarterback controversy. After 48 hours of the Seattle Seahawks fanbase collectively debating the future of the quarterback position, the decision has seemingly been made for Mike Macdonald. Drew Lock has been placed on injured reserve with an elbow injury, likely ending his 2026 campaign, and barring the beginning of the […]"
-      },
-      {
-        "title": "Could the Seahawks move off of Cooper Kupp and Rashid Shaheed in 2027?",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/181203/could-seahawks-move-off-of-cooper-kupp-rashid-shaheed-2027",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-03T15:00:00.000Z",
-        "description": "Could the Seattle Seahawks be on the verge of a big wide receiver room makeover? Outside of Jaxon Smith-Njigba, the Seahawks receiver room has been very underwhelming. Through 12 weeks, Cooper Kupp leads the room (outside of JSN) with 27 receptions for 310 yards and four touchdowns. Rashid Shaheed is next with 17 receptions for […]"
-      },
-      {
-        "title": "Seahawks News: Deep thoughts on the 2026 Seattle Seahawks and beyond",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-news/181378/seahawks-news-deep-thoughts-on-the-2026-seattle-seahawks-and-beyond",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-03T14:00:00.000Z",
-        "description": "In Today’s Links: Sam Darnold and his complicated relationship with interceptions, Seahawks primed for a late-season breakout, a John Boyle mailbag, roster moves, several previews and reviews, and a bit more. With Sam Darnold looking not-so-good these days, the revelation of Drew Lock’s chronic injury, and an untested QB3 waiting in the wings, our Seattle […]"
-      },
-      {
-        "title": "Seahawks Reacts Survey: Who will be Seattle’s starting quarterback in 2027?",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/181320/seahawks-reacts-survey-who-will-be-seattle-starting-quarterback-2027",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-03T01:23:30.000Z",
-        "description": "Welcome to SB Nation Reacts, a survey of fans across the NFL. Throughout the year we ask questions of the most plugged-in Seahawks fans and fans across the country. Yes, it’s going to be another Sam Darnold discussion on Seahawks Reacts, but in a roundabout way. Darnold is under contract through 2027, likewise Jalen Milroe, […]"
-      },
-      {
-        "title": "Seahawks Mailbag: Quarterback Questions, Jaxon Smith-Njigba's Record Quest & More",
-        "link": "https://www.seahawks.com/news/seahawks-mailbag-quarterback-questions-jaxon-smith-njigba-s-record-quest-more",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-03T00:06:12.000Z",
-        "description": "You had Seahawks questions; we have answers."
       }
     ]
   }
