@@ -4,22 +4,22 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 13,
-    "lastUpdated": "2026-12-08T02:59:54.169Z"
+    "lastUpdated": "2026-12-08T07:15:43.275Z"
   },
   "record": {
     "overall": {
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0,
-      "winPercent": 0.5454545,
-      "streak": -1,
-      "pointDifferential": 45,
-      "playoffSeed": 9,
-      "avgPointsAgainst": 17.727272,
-      "avgPointsFor": 21.818182
+      "winPercent": 0.5833333,
+      "streak": 1,
+      "pointDifferential": 71,
+      "playoffSeed": 8,
+      "avgPointsAgainst": 17.083334,
+      "avgPointsFor": 23
     },
     "home": {
-      "wins": 4,
+      "wins": 5,
       "losses": 2,
       "ties": 0
     },
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-08T02:59:53.695Z",
+    "asOf": "2026-12-08T07:15:42.900Z",
     "entries": [
       {
         "teamId": "25",
@@ -46,6 +46,17 @@
         "pointDifferential": 123
       },
       {
+        "teamId": "26",
+        "abbr": "SEA",
+        "wins": 7,
+        "losses": 5,
+        "ties": 0,
+        "winPercent": 0.5833333,
+        "gamesBehind": 4,
+        "streak": 1,
+        "pointDifferential": 71
+      },
+      {
         "teamId": "14",
         "abbr": "LAR",
         "wins": 7,
@@ -55,17 +66,6 @@
         "gamesBehind": 4,
         "streak": -1,
         "pointDifferential": 67
-      },
-      {
-        "teamId": "26",
-        "abbr": "SEA",
-        "wins": 6,
-        "losses": 5,
-        "ties": 0,
-        "winPercent": 0.54545456,
-        "gamesBehind": 4.5,
-        "streak": -1,
-        "pointDifferential": 45
       },
       {
         "teamId": "22",
@@ -107,7 +107,7 @@
     },
     "broadcast": null,
     "odds": {
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "spread": -6.5,
       "spreadTeam": "SEA",
       "details": "SEA -6.5",
@@ -122,15 +122,87 @@
     },
     "defense": {
       "sea": {
-        "avgPointsAgainst": 17.727272,
-        "sacksPerGame": 2.5450000762939453
+        "avgPointsAgainst": 17.083334,
+        "sacksPerGame": 2.5
       },
       "opponent": {
-        "avgPointsAgainst": 29.25,
-        "sacksPerGame": 2.6670000553131104
+        "avgPointsAgainst": 29.76923,
+        "sacksPerGame": 2.5380001068115234
       }
     },
-    "gameStory": null,
+    "gameStory": {
+      "turnoversByTeam": {
+        "DAL": 3
+      },
+      "scoringPlays": [
+        {
+          "team": "DAL",
+          "text": "CeeDee Lamb 67 Yd pass from Dak Prescott (Brandon Aubrey Kick)",
+          "period": 1,
+          "awayScore": 7,
+          "homeScore": 0
+        },
+        {
+          "team": "SEA",
+          "text": "Zach Charbonnet 2 Yd Rush (Jason Myers Kick)",
+          "period": 1,
+          "awayScore": 7,
+          "homeScore": 7
+        },
+        {
+          "team": "DAL",
+          "text": "Brandon Aubrey 29 Yd Field Goal ",
+          "period": 1,
+          "awayScore": 10,
+          "homeScore": 7
+        },
+        {
+          "team": "SEA",
+          "text": "AJ Barner 1 Yd Rush (Jason Myers Kick)",
+          "period": 1,
+          "awayScore": 10,
+          "homeScore": 14
+        },
+        {
+          "team": "SEA",
+          "text": "Zach Charbonnet 2 Yd Rush (Jason Myers Kick)",
+          "period": 2,
+          "awayScore": 10,
+          "homeScore": 21
+        },
+        {
+          "team": "SEA",
+          "text": "AJ Barner 1 Yd Rush (Jason Myers PAT Failed)",
+          "period": 2,
+          "awayScore": 10,
+          "homeScore": 27
+        },
+        {
+          "team": "SEA",
+          "text": "Jason Myers 19 Yd Field Goal",
+          "period": 2,
+          "awayScore": 10,
+          "homeScore": 30
+        },
+        {
+          "team": "SEA",
+          "text": "Jason Myers 36 Yd Field Goal ",
+          "period": 4,
+          "awayScore": 10,
+          "homeScore": 33
+        },
+        {
+          "team": "SEA",
+          "text": "Jason Myers 42 Yd Field Goal",
+          "period": 4,
+          "awayScore": 10,
+          "homeScore": 36
+        }
+      ],
+      "articleHeadline": "Zach Charbonnet leads dominant Seahawks running game in 36-10 rout of Cowboys",
+      "articleDescription": "— Zach Charbonnet rushed for 111 yards and two touchdowns, and Seattle forced three turnovers by Dallas quarterback Dak Prescott as the Seahawks routed the Cowboys 36-10 on Monday night.",
+      "articleStory": "SEATTLE -- — Zach Charbonnet rushed for 111 yards and two touchdowns, and Seattle forced three turnovers by Dallas quarterback Dak Prescott as the Seahawks routed the Cowboys 36-10 on Monday night. Tight end AJ Barner added two rushing TDs on tush push plays for the Seahawks (7-5), who took advantage of the Cowboys' woeful defense to keep pace in the race for an NFC playoff spot. Seattle finished with 208 yards rushing and had four TDs on the ground for the first time since Nov. 9, 2014. “I think we continue to build on it over the last couple weeks, and now it’s just about being consistent and doing it week in, week out,” Charbonnet said. “We still have to clean up some stuff, but continue to build from this and not take a step back. It’s going to be important.” Embattled Seahawks QB Sam Darnold had his first turnover-free game of the season and went 10 of 14 for 137 yards. Prescott threw a 67-yard touchdown pass to CeeDee Lamb on Dallas' first possession, but little went right for the Cowboys (5-8) after that as their prolific QB was intercepted twice and fumbled once. Dallas has lost three of four and its playoff chances are slim at best. “Disappointed. Frustrated,” Prescott said. “Wish I could have played better, done more. ... I wasn't good enough.” Cowboys owner Jerry Jones reiterated after the game that he would not consider firing coach Brian Schottenheimer during the season. “Not any reason. Just because I won’t. Just won’t. Period,” Jones said. Rashid Shaheed's 68-y"
+    },
     "injuries": {
       "sea": [
         {
@@ -186,8 +258,8 @@
           "position": "DT",
           "status": "Questionable",
           "bodyPart": "Ankle",
-          "side": null,
-          "returnDate": "2026-12-07"
+          "side": "Not Specified",
+          "returnDate": "2026-12-20"
         },
         {
           "athleteId": "4685120",
@@ -228,9 +300,9 @@
       ]
     },
     "live": {
-      "status": "in_progress",
+      "status": "final",
       "awayScore": 10,
-      "homeScore": 30,
+      "homeScore": 36,
       "period": null,
       "clock": null,
       "winProbability": null
@@ -250,8 +322,8 @@
       }
     ],
     "recap": {
-      "text": null,
-      "blurbSource": null
+      "text": "Dallas struck first on a 67-yard Prescott-to-Lamb strike, and then the night belonged entirely to Seattle. Zach Charbonnet pounded out 111 yards and a pair of short scores, AJ Barner shoved in two more on tush-push plays, and the Seahawks piled up 208 rushing yards on the way to a 36-10 beatdown. Seattle's defense squeezed Prescott into three turnovers, while Sam Darnold played clean football for the first time all year, going 10 of 14 for 137 yards without giving the ball away. Jason Myers tacked on three field goals, and the Seahawks improved to 7-5 with four rushing touchdowns in a game for the first time in over a decade.",
+      "blurbSource": "llm"
     },
     "newsBlurb": {
       "text": "Dallas visits Lumen Field on Monday night, handing Seattle the rare Week 13 showcase slot and a full national audience to play in front of. Prime time at home has its own rhythm — crowd noise, late kickoff, nowhere for the Cowboys to hide from it.",
@@ -295,7 +367,7 @@
         "overUnder": 51.5
       },
       {
-        "capturedAt": "2026-12-08T02:59:54.169Z",
+        "capturedAt": "2026-12-08T07:15:43.275Z",
         "spread": -6.5,
         "spreadTeam": "SEA",
         "overUnder": 50.5
@@ -594,13 +666,13 @@
         "ESPN",
         "ABC"
       ],
-      "status": "in_progress",
-      "result": null,
-      "seaScore": 30,
+      "status": "final",
+      "result": "W",
+      "seaScore": 36,
       "oppScore": 10,
       "opponentRecord": {
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "ties": 0
       }
     },
@@ -729,7 +801,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-08T02:59:54.169Z",
+    "asOf": "2026-12-08T07:15:43.274Z",
     "groups": [
       {
         "position": "offense",
@@ -1509,7 +1581,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-08T02:59:54.169Z",
+      "asOf": "2026-12-08T07:15:43.275Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -1957,7 +2029,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-08T02:59:54.615Z",
+    "asOf": "2026-12-08T07:15:43.737Z",
     "source": "sleeper",
     "report": [
       {
@@ -2107,524 +2179,13 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-08T02:59:55.486Z",
+    "asOf": "2026-12-08T07:15:44.991Z",
     "sgoEventId": "qSBfj80qoEOQFKaWp4Rf",
     "espnEventId": "401873108",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
-    "edges": [
-      {
-        "statID": "receiving_yards",
-        "playerId": "CEEDEE_LAMB_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "CeeDee Lamb Receiving Yards",
-        "side": "opponent",
-        "line": "133.5",
-        "openLine": "85.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
-        "insight": "Lamb's line has dipped from 85.5 to 82.5 with juice even at -114 both ways, and with Seattle favored by 6.5 while allowing just 17.7 points a game, but I don't have any actual game-log trend for Lamb here — so there's no real edge to point to either direction.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "COOPER_KUPP_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Cooper Kupp Receiving Yards",
-        "side": "sea",
-        "line": "14.5",
-        "openLine": "28.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
-        "insight": "Kupp's line has dropped from 28.5 to 28.5—sorry, from 28.5 down to 24.5 at even-ish juice (-114 both ways), which tells you the market cooled on him, but without any actual target or usage trend in front of us there's no real edge to call here either way.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "GEORGE_PICKENS_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "George Pickens Receiving Yards",
-        "side": "opponent",
-        "line": "36.5",
-        "openLine": "65.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
-        "insight": "The line dipping from 65.5 to 63.5 with -114 both ways suggests a true coin flip, and against a Seattle defense allowing just 17.7 points per game there's no actual Pickens trend data here to lean on either way.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "JAVONTE_WILLIAMS_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Javonte Williams Receiving Yards",
-        "side": "opponent",
-        "line": "6.5",
-        "openLine": "10.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-125",
-        "underOdds": "-106",
-        "insight": "Javonte Williams' receiving yards line sits at 10.5 with even money both ways and no movement off the open — and without any actual target or receiving trend data here, there's nothing to tell you which side is the real play.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "JAXON_SMITHNJIGBA_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Jaxon Smith-Njigba Receiving Yards",
-        "side": "sea",
-        "line": "43.5",
-        "openLine": "105.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
-        "insight": "109.5 is a steep number that's already climbed from 105.5, though Dallas has been generous all year (29.3 points allowed per game) in a home game Seattle's favored by 6.5 — but I don't have any of Smith-Njigba's actual game logs here, so I can't tell you whether that line is beatable.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "ZACH_CHARBONNET_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Zach Charbonnet Rushing Yards",
-        "side": "sea",
-        "line": "136.5",
-        "openLine": "68.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
-        "insight": "Charbonnet's 68.5 rushing yards sits unmoved from the open at -114 both ways, and while Seattle being 6.5-point home favorites over a Dallas defense allowing 29.3 points per game is a friendly script, there's no actual game-log trend here to tell you which side of that number he's been landing on.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "passing_yards",
-        "playerId": "DAK_PRESCOTT_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Dak Prescott Passing Yards",
-        "side": "opponent",
-        "line": "240.5",
-        "openLine": "253.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
-        "insight": "Dak's under 253.5 at -114 sits exactly where it opened, which tells you the market's comfortable — and with no actual passing trend data here, just note Seattle's giving up only 17.7 points a game and getting 2.5 sacks a night, but that's context, not an edge.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "passing_yards",
-        "playerId": "SAM_DARNOLD_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Sam Darnold Passing Yards",
-        "side": "sea",
-        "line": "181.5",
-        "openLine": "241.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
-        "insight": "Darnold's 241.5 hasn't moved off the open and it's priced dead even at -114 both ways, so with no actual passing trend data here — just a home favorite spot (SEA -6.5, 51.5 total) against a Dallas defense giving up 29.3 a game — there's no real edge to point you toward either side.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "JAVONTE_WILLIAMS_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Javonte Williams Rushing Yards",
-        "side": "opponent",
-        "line": "41.5",
-        "openLine": "57.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
-        "insight": "Williams' 57.5 rushing yards line hasn't moved from its open and is priced dead-even at -114 both ways, and with no trend data here on his actual workload or production, there's nothing concrete to lean on either direction — just note Dallas is at home as 6.5-point underdogs against a Seattle defense allowing 17.7 points per game.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "RYAN_FLOURNOY_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Ryan Flournoy Receiving Yards",
-        "side": "opponent",
-        "line": "17.5",
-        "openLine": "22.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-110",
-        "underOdds": "-120",
-        "insight": "Flournoy's receiving yards line sits at 22.5 with the juice split evenly (-114 both ways) and no movement off the open, and with no actual target or usage trend data here, there's nothing to tell you whether that number is soft or sharp.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "AJ_BARNER_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "AJ Barner Receiving Yards",
-        "side": "sea",
-        "line": "39.5",
-        "openLine": "24.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-122",
-        "underOdds": "-108",
-        "insight": "Barner's 24.5 receiving yards is a true coin-flip line (-114 both ways, unmoved from open) in a home game Seattle is favored by 6.5 in against a Dallas defense allowing 29.3 points per game — but without any of his actual game-by-game target or yardage numbers in front of me, there's no real trend here to call it either way.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "RASHID_SHAHEED_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Rashid Shaheed Receiving Yards",
-        "side": "sea",
-        "line": "22.5",
-        "openLine": "21.5",
-        "bookmaker": "fanduel",
-        "overOdds": "+114",
-        "underOdds": "-152",
-        "insight": "Shaheed's line hasn't budged from 21.5 with even -114 juice both ways, and in a home game projected for 51.5 points against a Dallas defense allowing 29.3 per game — but without any actual target or yardage trends for him here, there's no real edge to point to either way.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "DAK_PRESCOTT_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Dak Prescott Rushing Yards",
-        "side": "opponent",
-        "line": "10.5",
-        "openLine": "8.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
-        "insight": "Dak's rushing yards prop sits at 8.5 with even money (+100) both ways and no line movement from the open, and without any actual rushing trend data on him here, there's nothing to point you either direction — just know Seattle's giving up only 17.7 points per game and getting 2.5 sacks a game, which is the kind of pressure that can either pad scramble yards or bury them.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "SAM_DARNOLD_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Sam Darnold Rushing Yards",
-        "side": "sea",
-        "line": "0.5",
-        "openLine": "6.5",
-        "bookmaker": "fanduel",
-        "overOdds": "+174",
-        "underOdds": "-240",
-        "insight": "Darnold's rushing yards line sits at 6.5 with even money both ways (+100/+100) and no movement from the open, and with no actual rushing trend data provided here, there's nothing concrete to lean on either direction.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "ZACH_CHARBONNET_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Zach Charbonnet Receiving Yards",
-        "side": "sea",
-        "line": "20.5",
-        "openLine": "10.5",
-        "bookmaker": "fanduel",
-        "overOdds": "+124",
-        "underOdds": "-166",
-        "insight": "Charbonnet's receiving yards line ticked up from 10.5 to 11.5 with even money both ways, and without any actual target or usage data here, there's no real trend to point you toward either side.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "RASHID_SHAHEED_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Rashid Shaheed Rushing Yards",
-        "side": "sea",
-        "line": "0.5",
-        "openLine": "1.5",
-        "bookmaker": "fanduel",
-        "overOdds": "+194",
-        "underOdds": "-270",
-        "insight": "The line dropping from 1.5 to 0.5 (with the under at -270) tells you the book expects Shaheed to get maybe one carry or none at home against Dallas — but I don't have his actual rushing usage data here, so there's no real trend to lean on either way.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "TORY_HORTON_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Tory Horton Receiving Yards",
-        "side": "sea",
-        "line": "0.5",
-        "openLine": "5.5",
-        "bookmaker": "draftkings",
-        "overOdds": "+230",
-        "underOdds": "-330",
-        "insight": "The line's been chopped from 5.5 to 3.5 with even -114 juice both ways, which tells you the books expect a tiny role for Horton — but there's no actual usage or trend data here to say which side of that is right.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "EMANUEL_WILSON_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Emanuel Wilson Rushing Yards",
-        "side": "sea",
-        "line": "96.5",
-        "openLine": "17.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
-        "insight": "Wilson's 17.5 rushing yards is priced dead even (-114 both ways) and hasn't budged from the open, and with no actual usage or game-log trend in hand here, there's nothing concrete to point you either direction — just note Seattle's a 7-point home favorite against a Dallas defense giving up 29.3 a game.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "BREVYN_SPANNFORD_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Brevyn Spann-Ford Receiving Yards",
-        "side": "opponent",
-        "line": "8.5",
-        "openLine": "12.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-110",
-        "underOdds": "-120",
-        "insight": "Spann-Ford's under 12.5 receiving yards is priced dead even (-114 both ways) and hasn't budged from the open, and with no actual target or yardage trend data here for him, there's nothing concrete to lean on either direction.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "KENDRE_MILLER_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Kendre Miller Receiving Yards",
-        "side": "opponent",
-        "line": "9.5",
-        "openLine": "5.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+285",
-        "underOdds": null,
-        "insight": "Kendre Miller's receiving yards line jumped from 5.5 to 9.5 with the over at +285, but without any actual usage or target data on him here, there's no real trend to point to — just a line move against a Dallas defense giving up 29.3 points per game.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "KENDRE_MILLER_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Kendre Miller Rushing Yards",
-        "side": "opponent",
-        "line": "7.5",
-        "openLine": "15.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
-        "insight": "Kendre Miller's rushing line has been slashed from 15.5 to 7.5 at FanDuel with near-even juice (-112 over, -118 under), which tells you the books expect a small role against Dallas — but there's no actual usage or trend data here to judge whether that's right.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "MARQUEZ_VALDESSCANTLING_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Marquez Valdes-Scantling Receiving Yards",
-        "side": "opponent",
-        "line": "0.5",
-        "openLine": "4.5",
-        "bookmaker": "draftkings",
-        "overOdds": "+295",
-        "underOdds": null,
-        "insight": "The line crashing from 4.5 to 0.5 with +295 on the over tells you the books expect Valdes-Scantling to barely be involved against Dallas — and without any actual target or usage trend data here, there's no real read to offer beyond that.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "passing_yards",
-        "playerId": "DAK_PRESCOTT_1_NFL",
-        "periodID": "2h",
-        "betTypeID": "ou",
-        "marketName": "Dak Prescott 2nd Half Passing Yards",
-        "side": "opponent",
-        "line": "145.5",
-        "openLine": "126.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "Dak's 2nd-half passing line has jumped from 126.5 to 145.5 with even money both ways — which fits a script where Seattle (6.5-point home favorites, 17.7 points allowed per game, 2.5 sacks a game) forces Dallas to throw late, but there's no actual Prescott trend data here to tell you which side that number is wrong on.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "passing_yards",
-        "playerId": "SAM_DARNOLD_1_NFL",
-        "periodID": "2h",
-        "betTypeID": "ou",
-        "marketName": "Sam Darnold 2nd Half Passing Yards",
-        "side": "sea",
-        "line": "80.5",
-        "openLine": "115.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "That line crashing from 115.5 to 80.5 is the whole story here, and with no Darnold trend data in hand I can't tell you whether that's sharp money or just a book adjusting — only that someone clearly expects a run-heavy second half against a Dallas defense giving up 29.3 a game.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "AJ_BARNER_1_NFL",
-        "periodID": "2h",
-        "betTypeID": "ou",
-        "marketName": "AJ Barner 2nd Half Receiving Yards",
-        "side": "sea",
-        "line": "9.5",
-        "openLine": "9.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "Barner's 9.5 second-half receiving yards hasn't budged from the open and is priced at a true coin flip (+100 both ways), and with no actual target or usage trend in front of us, there's no real edge to point to here — just a home game against a Dallas defense allowing 29.3 points per game.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "CEEDEE_LAMB_1_NFL",
-        "periodID": "2h",
-        "betTypeID": "ou",
-        "marketName": "CeeDee Lamb 2nd Half Receiving Yards",
-        "side": "opponent",
-        "line": "41.5",
-        "openLine": "41.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "Lamb's 2nd-half receiving yards line sits at 41.5 with even money both ways and no movement off the open, and with no actual trend data here on his second-half usage, there's nothing to point you either direction — just note Seattle's allowing only 17.7 points per game at home while Dallas is a 6.5-point underdog.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "COOPER_KUPP_1_NFL",
-        "periodID": "2h",
-        "betTypeID": "ou",
-        "marketName": "Cooper Kupp 2nd Half Receiving Yards",
-        "side": "sea",
-        "line": "2.5",
-        "openLine": "9.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "Kupp's 2nd-half receiving yards line has dropped hard from 9.5 to 2.5 at even money both ways, and with no actual trend data here on his recent usage, I can't tell you whether that move reflects real information or not.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "GEORGE_PICKENS_1_NFL",
-        "periodID": "2h",
-        "betTypeID": "ou",
-        "marketName": "George Pickens 2nd Half Receiving Yards",
-        "side": "opponent",
-        "line": "30.5",
-        "openLine": "30.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "Pickens' 2nd-half receiving yards line sits at 30.5 with even money both ways and no movement from the open — and with no actual trend data here on his recent second-half usage, there's nothing to call an edge either direction.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "JAVONTE_WILLIAMS_1_NFL",
-        "periodID": "2h",
-        "betTypeID": "ou",
-        "marketName": "Javonte Williams 2nd Half Receiving Yards",
-        "side": "opponent",
-        "line": "5.5",
-        "openLine": "5.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "Javonte Williams' 2nd-half receiving yards line sits at 5.5 with even money (+100) both ways and no movement off the open — and with no actual target or usage trend data here, there's nothing to point you either direction.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "JAXON_SMITHNJIGBA_1_NFL",
-        "periodID": "2h",
-        "betTypeID": "ou",
-        "marketName": "Jaxon Smith-Njigba 2nd Half Receiving Yards",
-        "side": "sea",
-        "line": "33.5",
-        "openLine": "52.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "That line dropping from 52.5 to 33.5 is a big move at even money both ways, and with no actual usage or trend data here on Smith-Njigba, there's no real edge to point to — just a home game against a Dallas defense allowing 29.3 points per game.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "ZACH_CHARBONNET_1_NFL",
-        "periodID": "2h",
-        "betTypeID": "ou",
-        "marketName": "Zach Charbonnet 2nd Half Receiving Yards",
-        "side": "sea",
-        "line": "4.5",
-        "openLine": "4.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "Charbonnet's 2nd-half receiving yards line sits at 4.5 with even money both ways and no movement off the open, and without any actual target or usage trend here there's no real edge to point to either direction.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "DAK_PRESCOTT_1_NFL",
-        "periodID": "2h",
-        "betTypeID": "ou",
-        "marketName": "Dak Prescott 2nd Half Rushing Yards",
-        "side": "opponent",
-        "line": "3.5",
-        "openLine": "2.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "Dak's 2nd-half rushing line moved from 2.5 to 3.5 with even money both ways, and with no actual rushing trend data provided here, there's no real edge to point to either direction.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "JAVONTE_WILLIAMS_1_NFL",
-        "periodID": "2h",
-        "betTypeID": "ou",
-        "marketName": "Javonte Williams 2nd Half Rushing Yards",
-        "side": "opponent",
-        "line": "13.5",
-        "openLine": "25.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "That line crashing from 25.5 to 13.5 is a big move, but with no Javonte Williams trend data here, there's nothing concrete to tell you whether the under is justified or just an overcorrection.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "ZACH_CHARBONNET_1_NFL",
-        "periodID": "2h",
-        "betTypeID": "ou",
-        "marketName": "Zach Charbonnet 2nd Half Rushing Yards",
-        "side": "sea",
-        "line": "44.5",
-        "openLine": "38.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "The line jumped from 38.5 to 44.5 with even money both ways — a big move that likely reflects Seattle being 6.5-point home favorites against a Dallas defense allowing 29.3 points per game, but without any actual Charbonnet workload or rushing trends here, there's no real read to give you.",
-        "blurbSource": "llm"
-      }
-    ],
+    "edges": [],
     "atsRecord": {
-      "wins": 4,
+      "wins": 5,
       "losses": 5,
       "pushes": 2
     },
@@ -2749,12 +2310,65 @@
         "oppScore": 20,
         "result": "no-cover",
         "detectedAt": "2026-11-30T02:54:33.344Z"
+      },
+      {
+        "eventId": "401873108",
+        "week": 13,
+        "opponent": "DAL",
+        "closingSpread": -7,
+        "closingSpreadTeam": "SEA",
+        "seaScore": 36,
+        "oppScore": 10,
+        "result": "cover",
+        "detectedAt": "2026-12-08T07:15:43.275Z"
       }
     ]
   },
   "news": {
-    "asOf": "2026-12-08T02:59:54.866Z",
+    "asOf": "2026-12-08T07:15:43.931Z",
     "items": [
+      {
+        "title": "Seahawks Defense Makes Statement In Dominant Win Over Cowboys: 'We're Real Over Here'",
+        "link": "https://www.seahawks.com/news/seahawks-defense-makes-statement-in-dominant-win-over-cowboys-we-re-real-over-here",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-08T07:06:40.000Z",
+        "description": "The Seahawks held the league’s highest offense in check as the Seahawks rolled to a 36-10 win over the Cowboys on Monday night."
+      },
+      {
+        "title": "Seahawks' 208 Rushing Yards Against Cowboys Leads To Dominant Win On Monday Night",
+        "link": "https://www.seahawks.com/news/seahawks-208-rushing-yards-against-cowboys-leads-to-dominant-win-on-monday-night",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-08T07:04:22.000Z",
+        "description": "The Seattle Seahawks had a season-high 208 rushing yards in their Week 13 win over the Dallas Cowboys."
+      },
+      {
+        "title": "Rapid Reactions: Ground Game Powers Seahawks Past Cowboys In 36-10 Win",
+        "link": "https://www.seahawks.com/news/rapid-reactions-ground-game-powers-seahawks-past-cowboys-in-36-10-win",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-08T04:15:17.000Z",
+        "description": "The Seahawks used a big rushing performance and a dominant defensive effort to beat the Cowboys 36-10 on Monday night."
+      },
+      {
+        "title": "Full Highlights: Seahawks vs. Cowboys | 2026 Week 13",
+        "link": "https://www.seahawks.com/news/2026-week-13-seahawks-vs-cowboys-full-highlights",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-08T04:08:37.000Z",
+        "description": "Watch The Top Plays From Seattle's Week 13 Matchup With The Dallas Cowboys"
+      },
+      {
+        "title": "Seahawks-Cowboys score: Seahawks steamroll hilariously inept Cowboys defense",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-scores-results/181654/seahawks-vs-cowboys-nfl-week-13-score-recap-results-highlights",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-08T04:05:28.000Z",
+        "description": "The Seattle Seahawks (7-5) offense needed a “get right” game and what a way to get right against the Dallas Cowboys (5-8). You know you’ve had a good night on offense when Jaxon Smith-Njigba is held to a season low in catches (2) and yards (32) but you still come away with a 36-10 win. […]"
+      },
+      {
+        "title": "Seahawks playoff picture: NFC Wild Card standings after Week 13",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-nfl-playoffs/181663/seahawks-playoff-picture-nfc-wild-card-standings-week-13-rams-packers",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-08T04:04:51.000Z",
+        "description": "The Seattle Seahawks started slowly on defense against the Dallas Cowboys, but the offense was humming from start to finish against truly one of the worst defenses in recent memory. Seattle rushed for over 200 yards, committed no turnovers, put up 30 points at halftime, and cruised to a 36-10 victory to improve to 7-5 […]"
+      },
       {
         "title": "Seahawks vs. Cowboys, Week 13 ‘Monday Night Football’ discussion and game thread",
         "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/181601/seahawks-vs-cowboys-nfl-week-13-monday-night-football-discussion-game-thread",
@@ -2768,48 +2382,6 @@
         "source": "Seahawks.com",
         "publishedAt": "2026-12-08T00:05:58.000Z",
         "description": "Seahawks Legend Brian Bosworth will raise the 12 Flag for the Seahawks' matchup against the Cowboys."
-      },
-      {
-        "title": "Abe Lucas, Jarran Reed among Seahawks inactives vs. Cowboys",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-injury-report/181659/abe-lucas-jarran-reed-among-seahawks-inactives-vs-cowboys",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-07T23:46:29.000Z",
-        "description": "The Seattle Seahawks’ inactives have been announced for their pivotal Monday Night Football showdown with the Dallas Cowboys. By not placing Jadarian Price or Anthony Bradford on injured reserve yet—it will happen, just not Monday—those two take up inactive spots. With Seattle only elevating long snapper Jacob Bobenmoyer from the practice squad, only six inactive […]"
-      },
-      {
-        "title": "Seahawks vs. Cowboys Week 13 Inactives",
-        "link": "https://www.seahawks.com/news/seahawks-vs-cowboys-week-13-inactives",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-07T23:44:16.000Z",
-        "description": "Looking at the inactive lists for the Seahawks and Cowboys ahead of their Week 13 game at Lumen Field."
-      },
-      {
-        "title": "Seahawks elevate LS Jacob Bobenmoyer ahead of game vs. Cowboys",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-roster/181646/seahawks-elevate-long-snapper-jacob-bobenmoyer-vs-cowboys-nfl-news",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-07T21:58:56.000Z",
-        "description": "While the Seattle Seahawks made just one roster transaction ahead of their clash against the struggling Dallas Cowboys on Monday Night Football, it comes as a much-needed move that should provide a boost to their special teams unit — who was put in a difficult situation in Week 12. The Seahawks elevated long snapper Jacob […]"
-      },
-      {
-        "title": "Seahawks Elevate LS Jacob Bobenmoyer From Practice Squad",
-        "link": "https://www.seahawks.com/news/seahawks-elevate-ls-jacob-bobenmoyer-from-practice-squad",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-07T21:14:39.000Z",
-        "description": "The Seahawks elevated long snapper Jacob Bobenmoyer from the practice squad ahead of Monday night’s game against Dallas."
-      },
-      {
-        "title": "Amid interest from Seahawks, J.K. Dobbins signs with Jaguars",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-news/181636/nfl-news-amid-interest-from-seahawks-jk-dobbins-signs-with-jaguars",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-07T17:20:11.000Z",
-        "description": "For the second time in as many days, a veteran has opted against the Seattle Seahawks. On Sunday, it was the news that Daniel Jones turned down the chance to sign with the Seahawks in favor of sticking with the Atlanta Falcons’ practice squad (and presumably, a more clear path to getting under center before […]"
-      },
-      {
-        "title": "Picks And Predictions For Week 13 vs. Dallas Cowboys",
-        "link": "https://www.seahawks.com/news/picks-and-predictions-for-week-13-vs-the-dallas-cowboys",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-07T17:00:00.000Z",
-        "description": "The Seattle Seahawks take on the Dallas Cowboys in Week 13 at Lumen Field."
       }
     ]
   }
