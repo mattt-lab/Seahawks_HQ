@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 13,
-    "lastUpdated": "2026-12-09T00:07:51.306Z"
+    "lastUpdated": "2026-12-09T06:04:02.159Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-09T00:07:50.773Z",
+    "asOf": "2026-12-09T06:04:01.592Z",
     "entries": [
       {
         "teamId": "25",
@@ -247,6 +247,24 @@
       ],
       "opponent": [
         {
+          "athleteId": "4361579",
+          "name": "Javonte Williams",
+          "position": "RB",
+          "status": "Questionable",
+          "bodyPart": "Ankle",
+          "side": null,
+          "returnDate": "2026-12-20"
+        },
+        {
+          "athleteId": "4241389",
+          "name": "CeeDee Lamb",
+          "position": "WR",
+          "status": "Questionable",
+          "bodyPart": "Ankle",
+          "side": null,
+          "returnDate": "2026-12-20"
+        },
+        {
           "athleteId": "3676833",
           "name": "KaVontae Turpin",
           "position": "WR",
@@ -271,24 +289,6 @@
           "status": "Out",
           "bodyPart": "Knee",
           "side": "Not Specified",
-          "returnDate": "2026-12-20"
-        },
-        {
-          "athleteId": "4361579",
-          "name": "Javonte Williams",
-          "position": "RB",
-          "status": "Questionable",
-          "bodyPart": "Ankle",
-          "side": null,
-          "returnDate": "2026-12-20"
-        },
-        {
-          "athleteId": "4241389",
-          "name": "CeeDee Lamb",
-          "position": "WR",
-          "status": "Questionable",
-          "bodyPart": "Ankle",
-          "side": null,
           "returnDate": "2026-12-20"
         }
       ]
@@ -367,7 +367,7 @@
         "overUnder": 50.5
       },
       {
-        "capturedAt": "2026-12-09T00:07:51.306Z",
+        "capturedAt": "2026-12-09T06:04:02.159Z",
         "spread": -6.5,
         "spreadTeam": "SEA",
         "overUnder": 50.5
@@ -801,7 +801,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-09T00:07:51.306Z",
+    "asOf": "2026-12-09T06:04:02.158Z",
     "groups": [
       {
         "position": "offense",
@@ -1581,7 +1581,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-09T00:07:51.306Z",
+      "asOf": "2026-12-09T06:04:02.159Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -2029,7 +2029,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-09T00:07:51.739Z",
+    "asOf": "2026-12-09T06:04:02.468Z",
     "source": "sleeper",
     "report": [
       {
@@ -2179,7 +2179,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-09T00:07:52.684Z",
+    "asOf": "2026-12-09T06:04:03.463Z",
     "sgoEventId": "qSBfj80qoEOQFKaWp4Rf",
     "espnEventId": "401873108",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2325,8 +2325,29 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-09T00:07:52.002Z",
+    "asOf": "2026-12-09T06:04:02.697Z",
     "items": [
+      {
+        "title": "Enemy Reaction, 2026 NFL season: Dallas Cowboys",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/181775/enemy-reaction-2026-nfl-season-dallas-cowboys-fans-meltdown",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-09T03:32:05.000Z",
+        "description": "The Seattle Seahawks wrecked the Dallas Cowboys’ waning playoff hopes while keeping their own playoff aspirations very much alive. It’s not often you can say a 36-10 game was not as close as the score indicates, but that’s what we saw. If the Seahawks were really itching to take it up another gear, it could’ve […]"
+      },
+      {
+        "title": "Seahawks News: Joe Mixon signing to practice squad (for real, this time)",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-roster/181809/seahawks-news-joe-mixon-signing-to-practice-squad-for-real-this-time",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-09T01:08:11.000Z",
+        "description": "The Seattle Seahawks ran all over the Dallas Cowboys on Monday Night Football with 41 carries for 208 yards and 4 TDs. Just one day later, they bolstered their running back room even more by signing 2x Pro Bowler Joe Mixon to the practice squad following another workout with the team. Seattle was reportedly going […]"
+      },
+      {
+        "title": "How To Watch, Listen And Follow Seahawks vs. Giants In Week 14 On Sunday, December 13",
+        "link": "https://www.seahawks.com/news/how-to-watch-listen-and-follow-seahawks-vs-giants-in-week-14-on-sunday-december-13",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-09T00:02:45.000Z",
+        "description": "Time, TV, radio, live stream, and everything else you need to know to follow the Week 14 action vs. the New York Giants at Lumen Field."
+      },
       {
         "title": "Seahawks Drive Of The Game: Seahawks Turn Forced Fumble & Recovery Into A Touchdown",
         "link": "https://www.seahawks.com/news/seahawks-drive-of-the-game-seahawks-turn-forced-fumble-recovery-into-a-touchdown",
@@ -2361,27 +2382,6 @@
         "source": "Field Gulls",
         "publishedAt": "2026-12-08T20:08:50.000Z",
         "description": "The high-octane offense of the 2023 Washington Huskies continues to seem like a relic of the past. After those national championship-bound Huskies saw head coach Kalen DeBoer leave for Alabama, newly appointed Seattle Seahawks head coach Mike Macdonald appeared to have landed a gem in DeBoer’s longtime offensive coordinator, Ryan Grubb. Instead, Grubb was fired […]"
-      },
-      {
-        "title": "Next Gen Stat Of The Week: Seahawks Cornerback Devon Witherspoon Excels In Coverage vs. Cowboys",
-        "link": "https://www.seahawks.com/news/next-gen-stat-of-the-week-seahawks-cornerback-devon-witherspoon-excels-in-coverage-vs-cowboys",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-08T19:59:28.000Z",
-        "description": "Seahawks CB Devon Witherspoon helped lead a great defensive effort in Monday night’s win over the Cowboys."
-      },
-      {
-        "title": "Seahawks Legends Richard Sherman, Earl Thomas III Advance In Pro Football Hall Of Fame Voting",
-        "link": "https://www.seahawks.com/news/seahawks-legends-richard-sherman-earl-thomas-iii-advance-in-pro-football-hall-of-fame-voting",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-08T19:17:03.000Z",
-        "description": "Two fixtures of the Legion of Boom Seahawks defense, Richard Sherman and Earl Thomas III, advanced in the voting process for the Pro Football Hall of Fame's Class of 2027."
-      },
-      {
-        "title": "Words of Prey: Beefy Seahawks bull-doze Cowboys into the ground",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/181644/nfl-analysis-beefy-seahawks-bulldoze-cowboys-into-the-ground",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-08T18:24:05.000Z",
-        "description": "Writer’s note: I attended the game in person so this edition of Words of Prey is heavy on the vibe and lighter on stats and clips. Regular full-size column resumes next week. What started as a shootout between the Seattle Seahawks and Dallas Cowboys — 24 first-quarter points — rapidly escalated into a firing squad […]"
       }
     ]
   }
