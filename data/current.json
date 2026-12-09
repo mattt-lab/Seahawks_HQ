@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 13,
-    "lastUpdated": "2026-12-08T07:15:43.275Z"
+    "lastUpdated": "2026-12-09T00:07:51.306Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-08T07:15:42.900Z",
+    "asOf": "2026-12-09T00:07:50.773Z",
     "entries": [
       {
         "teamId": "25",
@@ -98,16 +98,10 @@
       "surface": null,
       "indoor": false
     },
-    "weather": {
-      "tempF": 49,
-      "precipPercent": 19,
-      "windMph": 10,
-      "condition": "Overcast",
-      "forecastFor": "2026-12-07T17:00"
-    },
+    "weather": null,
     "broadcast": null,
     "odds": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "spread": -6.5,
       "spreadTeam": "SEA",
       "details": "SEA -6.5",
@@ -201,34 +195,25 @@
       ],
       "articleHeadline": "Zach Charbonnet leads dominant Seahawks running game in 36-10 rout of Cowboys",
       "articleDescription": "— Zach Charbonnet rushed for 111 yards and two touchdowns, and Seattle forced three turnovers by Dallas quarterback Dak Prescott as the Seahawks routed the Cowboys 36-10 on Monday night.",
-      "articleStory": "SEATTLE -- — Zach Charbonnet rushed for 111 yards and two touchdowns, and Seattle forced three turnovers by Dallas quarterback Dak Prescott as the Seahawks routed the Cowboys 36-10 on Monday night. Tight end AJ Barner added two rushing TDs on tush push plays for the Seahawks (7-5), who took advantage of the Cowboys' woeful defense to keep pace in the race for an NFC playoff spot. Seattle finished with 208 yards rushing and had four TDs on the ground for the first time since Nov. 9, 2014. “I think we continue to build on it over the last couple weeks, and now it’s just about being consistent and doing it week in, week out,” Charbonnet said. “We still have to clean up some stuff, but continue to build from this and not take a step back. It’s going to be important.” Embattled Seahawks QB Sam Darnold had his first turnover-free game of the season and went 10 of 14 for 137 yards. Prescott threw a 67-yard touchdown pass to CeeDee Lamb on Dallas' first possession, but little went right for the Cowboys (5-8) after that as their prolific QB was intercepted twice and fumbled once. Dallas has lost three of four and its playoff chances are slim at best. “Disappointed. Frustrated,” Prescott said. “Wish I could have played better, done more. ... I wasn't good enough.” Cowboys owner Jerry Jones reiterated after the game that he would not consider firing coach Brian Schottenheimer during the season. “Not any reason. Just because I won’t. Just won’t. Period,” Jones said. Rashid Shaheed's 68-y"
+      "articleStory": "SEATTLE -- — Zach Charbonnet rushed for 111 yards and two touchdowns, and Seattle forced three turnovers by Dallas quarterback Dak Prescott as the Seahawks routed the Cowboys 36-10 on Monday night. Tight end AJ Barner added two rushing TDs on tush push plays for the Seahawks (7-5), who took advantage of the Cowboys' woeful defense to keep pace in the race for an NFC playoff spot. Seattle finished with 208 yards rushing and had four TDs on the ground for the first time since Nov. 9, 2014. “I think we continue to build on it over the last couple weeks, and now it’s just about being consistent and doing it week in, week out,” Charbonnet said. “We still have to clean up some stuff, but continue to build from this and not take a step back. It’s going to be important.” Embattled Seahawks QB Sam Darnold had his first full game this season without a turnover and went 10 of 14 for 137 yards. Prescott threw a 67-yard touchdown pass to CeeDee Lamb on Dallas' first possession, but little went right for the Cowboys (5-8) after that as their prolific QB was intercepted twice and fumbled once. Dallas has lost three of four and its playoff chances are slim at best. “Disappointed. Frustrated,” Prescott said. “Wish I could have played better, done more. ... I wasn't good enough.” Cowboys owner Jerry Jones reiterated after the game that he would not consider firing coach Brian Schottenheimer during the season. “Not any reason. Just because I won’t. Just won’t. Period,” Jones said. Rashid Shahee"
     },
     "injuries": {
       "sea": [
         {
-          "athleteId": "3059989",
-          "name": "Nick Mullens",
-          "position": "QB",
-          "status": "Out",
-          "bodyPart": "Coach's Decision",
-          "side": "Not Specified",
-          "returnDate": "2026-12-13"
-        },
-        {
           "athleteId": "4245171",
           "name": "Abraham Lucas",
           "position": "OT",
-          "status": "Out",
+          "status": "Questionable",
           "bodyPart": "Ankle",
           "side": "Not Specified",
           "returnDate": "2026-12-13"
         },
         {
-          "athleteId": "4427843",
-          "name": "Chase Lundt",
-          "position": "OT",
-          "status": "Out",
-          "bodyPart": "Coach's Decision",
+          "athleteId": "3115312",
+          "name": "Jarran Reed",
+          "position": "DT",
+          "status": "Questionable",
+          "bodyPart": "Toe",
           "side": "Not Specified",
           "returnDate": "2026-12-13"
         },
@@ -242,43 +227,25 @@
           "returnDate": "2027-02-15"
         },
         {
-          "athleteId": "3115312",
-          "name": "Jarran Reed",
-          "position": "DT",
+          "athleteId": "4429211",
+          "name": "Anthony Bradford",
+          "position": "G",
           "status": "Out",
-          "bodyPart": "Toe",
+          "bodyPart": "Knee",
           "side": "Not Specified",
-          "returnDate": "2026-12-13"
+          "returnDate": "2027-02-15"
+        },
+        {
+          "athleteId": "3924327",
+          "name": "Drew Lock",
+          "position": "QB",
+          "status": "Injured Reserve",
+          "bodyPart": "Elbow",
+          "side": "Right",
+          "returnDate": "2027-02-15"
         }
       ],
       "opponent": [
-        {
-          "athleteId": "4367210",
-          "name": "Otito Ogbonnia",
-          "position": "DT",
-          "status": "Questionable",
-          "bodyPart": "Ankle",
-          "side": "Not Specified",
-          "returnDate": "2026-12-20"
-        },
-        {
-          "athleteId": "4685120",
-          "name": "T.J. Bass",
-          "position": "G",
-          "status": "Injured Reserve",
-          "bodyPart": "Knee",
-          "side": "Left",
-          "returnDate": "2027-01-16"
-        },
-        {
-          "athleteId": "4870960",
-          "name": "LT Overton",
-          "position": "DT",
-          "status": "Injured Reserve",
-          "bodyPart": "Shoulder",
-          "side": "Not Specified",
-          "returnDate": "2027-01-10"
-        },
         {
           "athleteId": "3676833",
           "name": "KaVontae Turpin",
@@ -289,12 +256,39 @@
           "returnDate": "2026-12-20"
         },
         {
-          "athleteId": "4362066",
-          "name": "Elijah Klein",
-          "position": "G",
+          "athleteId": "4426485",
+          "name": "Jonathan Mingo",
+          "position": "WR",
           "status": "Out",
-          "bodyPart": "Coach's Decision",
+          "bodyPart": "Ankle",
           "side": "Not Specified",
+          "returnDate": "2026-12-20"
+        },
+        {
+          "athleteId": "4242355",
+          "name": "Jake Ferguson",
+          "position": "TE",
+          "status": "Out",
+          "bodyPart": "Knee",
+          "side": "Not Specified",
+          "returnDate": "2026-12-20"
+        },
+        {
+          "athleteId": "4361579",
+          "name": "Javonte Williams",
+          "position": "RB",
+          "status": "Questionable",
+          "bodyPart": "Ankle",
+          "side": null,
+          "returnDate": "2026-12-20"
+        },
+        {
+          "athleteId": "4241389",
+          "name": "CeeDee Lamb",
+          "position": "WR",
+          "status": "Questionable",
+          "bodyPart": "Ankle",
+          "side": null,
           "returnDate": "2026-12-20"
         }
       ]
@@ -368,6 +362,12 @@
       },
       {
         "capturedAt": "2026-12-08T07:15:43.275Z",
+        "spread": -6.5,
+        "spreadTeam": "SEA",
+        "overUnder": 50.5
+      },
+      {
+        "capturedAt": "2026-12-09T00:07:51.306Z",
         "spread": -6.5,
         "spreadTeam": "SEA",
         "overUnder": 50.5
@@ -801,7 +801,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-08T07:15:43.274Z",
+    "asOf": "2026-12-09T00:07:51.306Z",
     "groups": [
       {
         "position": "offense",
@@ -1309,7 +1309,7 @@
             "jersey": "46",
             "age": 29,
             "experience": 7,
-            "starter": true
+            "starter": false
           },
           {
             "id": "3929851",
@@ -1413,7 +1413,7 @@
             "jersey": "41",
             "age": 28,
             "experience": 4,
-            "starter": false
+            "starter": true
           }
         ]
       },
@@ -1581,7 +1581,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-08T07:15:43.275Z",
+      "asOf": "2026-12-09T00:07:51.306Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -1688,8 +1688,8 @@
         {
           "group": "Special Teams",
           "slot": "LS",
-          "starterId": "3925443",
-          "starterName": "Jacob Bobenmoyer"
+          "starterId": "4259606",
+          "starterName": "Chris Stoll"
         },
         {
           "group": "3WR 1TE",
@@ -1766,6 +1766,19 @@
       ]
     },
     "recentChanges": [
+      {
+        "group": "Special Teams",
+        "slot": "LS",
+        "previousStarter": {
+          "id": "3925443",
+          "name": "Jacob Bobenmoyer"
+        },
+        "currentStarter": {
+          "id": "4259606",
+          "name": "Chris Stoll"
+        },
+        "detectedAt": "2026-12-09T00:07:51.306Z"
+      },
       {
         "group": "Special Teams",
         "slot": "LS",
@@ -2012,24 +2025,11 @@
           "name": "Josh Jones"
         },
         "detectedAt": "2026-10-29T18:58:23.391Z"
-      },
-      {
-        "group": "3WR 1TE",
-        "slot": "LG",
-        "previousStarter": {
-          "id": "4693346",
-          "name": "Grey Zabel"
-        },
-        "currentStarter": {
-          "id": "3129308",
-          "name": "Quenton Nelson"
-        },
-        "detectedAt": "2026-10-27T18:42:46.392Z"
       }
     ]
   },
   "injuries": {
-    "asOf": "2026-12-08T07:15:43.737Z",
+    "asOf": "2026-12-09T00:07:51.739Z",
     "source": "sleeper",
     "report": [
       {
@@ -2179,7 +2179,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-08T07:15:44.991Z",
+    "asOf": "2026-12-09T00:07:52.684Z",
     "sgoEventId": "qSBfj80qoEOQFKaWp4Rf",
     "espnEventId": "401873108",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2325,63 +2325,63 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-08T07:15:43.931Z",
+    "asOf": "2026-12-09T00:07:52.002Z",
     "items": [
       {
-        "title": "Seahawks Defense Makes Statement In Dominant Win Over Cowboys: 'We're Real Over Here'",
-        "link": "https://www.seahawks.com/news/seahawks-defense-makes-statement-in-dominant-win-over-cowboys-we-re-real-over-here",
+        "title": "Seahawks Drive Of The Game: Seahawks Turn Forced Fumble & Recovery Into A Touchdown",
+        "link": "https://www.seahawks.com/news/seahawks-drive-of-the-game-seahawks-turn-forced-fumble-recovery-into-a-touchdown",
         "source": "Seahawks.com",
-        "publishedAt": "2026-12-08T07:06:40.000Z",
-        "description": "The Seahawks held the league’s highest offense in check as the Seahawks rolled to a 36-10 win over the Cowboys on Monday night."
+        "publishedAt": "2026-12-08T23:25:42.000Z",
+        "description": "Seattle’s offense went 32 yards, on 9 plays in 4:34 during the second quarter."
       },
       {
-        "title": "Seahawks' 208 Rushing Yards Against Cowboys Leads To Dominant Win On Monday Night",
-        "link": "https://www.seahawks.com/news/seahawks-208-rushing-yards-against-cowboys-leads-to-dominant-win-on-monday-night",
+        "title": "12 Numbers Of Note From The Seahawks' Week 13 Win Over The Cowboys",
+        "link": "https://www.seahawks.com/news/12-numbers-of-note-from-the-seahawks-week-13-win-over-the-cowboys",
         "source": "Seahawks.com",
-        "publishedAt": "2026-12-08T07:04:22.000Z",
-        "description": "The Seattle Seahawks had a season-high 208 rushing yards in their Week 13 win over the Dallas Cowboys."
+        "publishedAt": "2026-12-08T23:10:39.000Z",
+        "description": "Twelve numbers that help tell the story of Monday night’s win over the Cowboys."
       },
       {
-        "title": "Rapid Reactions: Ground Game Powers Seahawks Past Cowboys In 36-10 Win",
-        "link": "https://www.seahawks.com/news/rapid-reactions-ground-game-powers-seahawks-past-cowboys-in-36-10-win",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-08T04:15:17.000Z",
-        "description": "The Seahawks used a big rushing performance and a dominant defensive effort to beat the Cowboys 36-10 on Monday night."
-      },
-      {
-        "title": "Full Highlights: Seahawks vs. Cowboys | 2026 Week 13",
-        "link": "https://www.seahawks.com/news/2026-week-13-seahawks-vs-cowboys-full-highlights",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-08T04:08:37.000Z",
-        "description": "Watch The Top Plays From Seattle's Week 13 Matchup With The Dallas Cowboys"
-      },
-      {
-        "title": "Seahawks-Cowboys score: Seahawks steamroll hilariously inept Cowboys defense",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-scores-results/181654/seahawks-vs-cowboys-nfl-week-13-score-recap-results-highlights",
+        "title": "Seahawks work out two running backs, including Joe Mixon again",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-news/181789/seahawks-work-out-two-running-backs-including-joe-mixon-again-nfl-news",
         "source": "Field Gulls",
-        "publishedAt": "2026-12-08T04:05:28.000Z",
-        "description": "The Seattle Seahawks (7-5) offense needed a “get right” game and what a way to get right against the Dallas Cowboys (5-8). You know you’ve had a good night on offense when Jaxon Smith-Njigba is held to a season low in catches (2) and yards (32) but you still come away with a 36-10 win. […]"
+        "publishedAt": "2026-12-08T22:20:37.000Z",
+        "description": "The running back position has been anything but stable for the Seattle Seahawks this season, and the carousel has shown no signs of slowing down. After rookie Jadarian Price tore his ACL last week, the Seahawks were once again left with little depth, only two healthy running backs on the 53-man roster. Their solution to […]"
       },
       {
-        "title": "Seahawks playoff picture: NFC Wild Card standings after Week 13",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-nfl-playoffs/181663/seahawks-playoff-picture-nfc-wild-card-standings-week-13-rams-packers",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-08T04:04:51.000Z",
-        "description": "The Seattle Seahawks started slowly on defense against the Dallas Cowboys, but the offense was humming from start to finish against truly one of the worst defenses in recent memory. Seattle rushed for over 200 yards, committed no turnovers, put up 30 points at halftime, and cruised to a 36-10 victory to improve to 7-5 […]"
-      },
-      {
-        "title": "Seahawks vs. Cowboys, Week 13 ‘Monday Night Football’ discussion and game thread",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/181601/seahawks-vs-cowboys-nfl-week-13-monday-night-football-discussion-game-thread",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-08T00:30:00.000Z",
-        "description": "The Seattle Seahawks have their backs against the wall. At 6-5, their playoff positioning is perilous if they dare drop another game before their two huge meetings with the Los Angeles Rams in Weeks 16 and 18. Sam Darnold has a chance to “get right” against one of the NFL’s worst defenses: the Dallas Cowboys. […]"
-      },
-      {
-        "title": "Brian Bosworth Named 12 Flag Raiser For Seahawks vs. Cowboys",
-        "link": "https://www.seahawks.com/news/brian-bosworth-named-12-flag-raiser-for-seahawks-vs-cowboys",
+        "title": "Seahawks Host 2026 Community Award Show",
+        "link": "https://www.seahawks.com/news/seahawks-host-2026-community-award-show",
         "source": "Seahawks.com",
-        "publishedAt": "2026-12-08T00:05:58.000Z",
-        "description": "Seahawks Legend Brian Bosworth will raise the 12 Flag for the Seahawks' matchup against the Cowboys."
+        "publishedAt": "2026-12-08T22:06:58.000Z",
+        "description": "The Seahawks hosted their annual Seahawks Community awards on Friday and awarded community members, Seahawks Legends and many more with awards."
+      },
+      {
+        "title": "Alabama fires former Seahawks offensive coordinator Ryan Grubb",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-news/181747/alabama-fires-former-seahawks-offensive-coordinator-ryan-grubb",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-08T20:08:50.000Z",
+        "description": "The high-octane offense of the 2023 Washington Huskies continues to seem like a relic of the past. After those national championship-bound Huskies saw head coach Kalen DeBoer leave for Alabama, newly appointed Seattle Seahawks head coach Mike Macdonald appeared to have landed a gem in DeBoer’s longtime offensive coordinator, Ryan Grubb. Instead, Grubb was fired […]"
+      },
+      {
+        "title": "Next Gen Stat Of The Week: Seahawks Cornerback Devon Witherspoon Excels In Coverage vs. Cowboys",
+        "link": "https://www.seahawks.com/news/next-gen-stat-of-the-week-seahawks-cornerback-devon-witherspoon-excels-in-coverage-vs-cowboys",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-08T19:59:28.000Z",
+        "description": "Seahawks CB Devon Witherspoon helped lead a great defensive effort in Monday night’s win over the Cowboys."
+      },
+      {
+        "title": "Seahawks Legends Richard Sherman, Earl Thomas III Advance In Pro Football Hall Of Fame Voting",
+        "link": "https://www.seahawks.com/news/seahawks-legends-richard-sherman-earl-thomas-iii-advance-in-pro-football-hall-of-fame-voting",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-08T19:17:03.000Z",
+        "description": "Two fixtures of the Legion of Boom Seahawks defense, Richard Sherman and Earl Thomas III, advanced in the voting process for the Pro Football Hall of Fame's Class of 2027."
+      },
+      {
+        "title": "Words of Prey: Beefy Seahawks bull-doze Cowboys into the ground",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/181644/nfl-analysis-beefy-seahawks-bulldoze-cowboys-into-the-ground",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-08T18:24:05.000Z",
+        "description": "Writer’s note: I attended the game in person so this edition of Words of Prey is heavy on the vibe and lighter on stats and clips. Regular full-size column resumes next week. What started as a shootout between the Seattle Seahawks and Dallas Cowboys — 24 first-quarter points — rapidly escalated into a firing squad […]"
       }
     ]
   }
