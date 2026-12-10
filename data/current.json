@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 14,
-    "lastUpdated": "2026-12-10T04:11:37.650Z"
+    "lastUpdated": "2026-12-10T09:55:35.719Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-10T04:11:36.610Z",
+    "asOf": "2026-12-10T09:55:35.151Z",
     "entries": [
       {
         "teamId": "25",
@@ -99,8 +99,8 @@
       "indoor": false
     },
     "weather": {
-      "tempF": 43,
-      "precipPercent": 41,
+      "tempF": 44,
+      "precipPercent": 64,
       "windMph": 10,
       "condition": "Light drizzle",
       "forecastFor": "2026-12-13T13:00"
@@ -113,7 +113,7 @@
       "details": "SEA -7.5",
       "overUnder": 40.5,
       "moneyline": {
-        "sea": -362,
+        "sea": -363,
         "opp": 290
       }
     },
@@ -237,15 +237,15 @@
     },
     "whatToWatch": [
       {
-        "text": "That defense is the headliner — 17.1 points allowed per game and 2.5 sacks a night, hosting a Giants offense whose own pass rush (1.9 sacks per game) has been far less scary. Lumen should be loud early.",
+        "text": "7-5 with a win streak going and the Giants in town as 7.5-point underdogs — this is exactly the kind of home game a contender is supposed to bank, and Seahawks fans know it.",
         "blurbSource": "llm"
       },
       {
-        "text": "At 7-5 with a win streak going and a 7.5-point number at home, this is a game Seattle is supposed to win — and the 40.5 total says Vegas expects a grinder, not a shootout. Points may be precious.",
+        "text": "That defense is the whole identity: 17.1 points allowed per game and 2.5 sacks a night, now facing a New York offense whose line is dealing with Jermaine Eluemunor on the injury report. The over/under sits at just 40.5, so expect a grinder — and Seattle wins those.",
         "blurbSource": "llm"
       },
       {
-        "text": "Watch the injury report right up to kickoff: one Seahawk is out with four more questionable, including Ernest Jones IV, Irv Charles and Anthony Bradford. New York has its own absence, with Jermaine Eluemunor and Abdul Carter among the names to track up front.",
+        "text": "Injury watch matters here: one Seahawk is out and four are questionable, with Ernest Jones IV, Irv Charles and Anthony Bradford among the names to track. The Giants have Abdul Carter on their list too, so check the inactives before kickoff.",
         "blurbSource": "llm"
       }
     ],
@@ -259,7 +259,7 @@
     },
     "oddsHistory": [
       {
-        "capturedAt": "2026-12-10T04:11:37.650Z",
+        "capturedAt": "2026-12-10T09:55:35.719Z",
         "spread": -7.5,
         "spreadTeam": "SEA",
         "overUnder": 40.5
@@ -693,7 +693,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-10T04:11:37.650Z",
+    "asOf": "2026-12-10T09:55:35.719Z",
     "groups": [
       {
         "position": "offense",
@@ -1500,7 +1500,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-10T04:11:37.650Z",
+      "asOf": "2026-12-10T09:55:35.719Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -1948,7 +1948,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-10T04:11:38.141Z",
+    "asOf": "2026-12-10T09:55:36.061Z",
     "source": "sleeper",
     "report": [
       {
@@ -2122,7 +2122,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-10T04:11:40.621Z",
+    "asOf": "2026-12-10T09:55:36.633Z",
     "sgoEventId": "Z71YxYmGfRxijfBdUJWF",
     "espnEventId": "401873121",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2452,8 +2452,8 @@
         "line": "13.5",
         "openLine": "12.5",
         "bookmaker": "draftkings",
-        "overOdds": "-111",
-        "underOdds": "-117",
+        "overOdds": "-109",
+        "underOdds": "-118",
         "insight": "The line's crept up from 12.5 to 13.5 with juice on the under (-117) at home against the Giants in a game with a modest 40.5 total — but without any actual target or usage trend for Fields here, there's no real read to give you either way.",
         "blurbSource": "llm"
       },
@@ -3379,7 +3379,7 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-10T04:11:38.406Z",
+    "asOf": "2026-12-10T09:55:36.226Z",
     "items": [
       {
         "title": "Week 14 Injury Report: Giants at Seahawks",
