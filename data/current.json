@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 14,
-    "lastUpdated": "2026-12-11T06:37:22.905Z"
+    "lastUpdated": "2026-12-11T11:06:23.307Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-11T06:37:22.777Z",
+    "asOf": "2026-12-11T11:06:22.763Z",
     "entries": [
       {
         "teamId": "25",
@@ -100,7 +100,7 @@
     },
     "weather": {
       "tempF": 45,
-      "precipPercent": 74,
+      "precipPercent": 80,
       "windMph": 5,
       "condition": "Light drizzle",
       "forecastFor": "2026-12-13T13:00"
@@ -114,7 +114,7 @@
       "overUnder": 39.5,
       "moneyline": {
         "sea": -419,
-        "opp": 329
+        "opp": 330
       }
     },
     "seriesHistory": {
@@ -237,15 +237,15 @@
     },
     "whatToWatch": [
       {
-        "text": "The defense is the show: Seattle's giving up just 17.1 points per game, best-in-the-building stuff, while the Giants are surrendering 23.1. At 7-5 with a win in their pocket and a total set at just 39.5, Vegas is basically telling you this one gets ugly in the trenches.",
+        "text": "7-5, winners of one straight, and back home with a chance to keep the December push rolling — Vegas has the Seahawks laying 8.5, and this is exactly the kind of game a contender is supposed to take care of.",
         "blurbSource": "llm"
       },
       {
-        "text": "Watch the pass rush hunt: 2.5 sacks per game for Seattle vs. 1.92 for New York, and the Giants are without tackle Jermaine Eluemunor. If that edge holds up at home, Lumen gets loud early and stays that way.",
+        "text": "The defense is the headliner: 17.1 points allowed per game and 2.5 sacks a night, against a Giants side giving up 23.1 and generating under 2 sacks per game. If Seattle's front gets home early, this one can tilt fast.",
         "blurbSource": "llm"
       },
       {
-        "text": "Injury report worth monitoring: one Seahawk is out and four are questionable, with Jarran Reed, Emanuel Wilson and Ernest Jones IV headlining the list. Seattle's laying 8.5, so who actually suits up in that front seven matters a lot to whether this stays comfortable.",
+        "text": "Watch the injury report right up to kickoff — Seattle has one player out and four questionable, with Jarran Reed, Emanuel Wilson and Ernest Jones IV among the names in question. New York's dealing with its own absences in Jermaine Eluemunor and Colton Hood. With a total sitting at just 39.5, every snap from the trenches matters.",
         "blurbSource": "llm"
       }
     ],
@@ -265,7 +265,7 @@
         "overUnder": 40.5
       },
       {
-        "capturedAt": "2026-12-11T06:37:22.905Z",
+        "capturedAt": "2026-12-11T11:06:23.307Z",
         "spread": -8.5,
         "spreadTeam": "SEA",
         "overUnder": 39.5
@@ -699,7 +699,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-11T06:37:22.905Z",
+    "asOf": "2026-12-11T11:06:23.307Z",
     "groups": [
       {
         "position": "offense",
@@ -1506,7 +1506,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-11T06:37:22.905Z",
+      "asOf": "2026-12-11T11:06:23.307Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -1954,7 +1954,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-11T06:37:23.302Z",
+    "asOf": "2026-12-11T11:06:23.695Z",
     "source": "sleeper",
     "report": [
       {
@@ -2128,7 +2128,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-11T06:37:24.062Z",
+    "asOf": "2026-12-11T11:06:24.274Z",
     "sgoEventId": "Z71YxYmGfRxijfBdUJWF",
     "espnEventId": "401873121",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2350,7 +2350,7 @@
         "betTypeID": "ou",
         "marketName": "Darnell Mooney 1st Half Receiving Yards",
         "side": "opponent",
-        "line": "4.5",
+        "line": "3.5",
         "openLine": "3.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -2380,7 +2380,7 @@
         "betTypeID": "ou",
         "marketName": "Darnell Mooney Receiving Yards",
         "side": "opponent",
-        "line": "17.5",
+        "line": "16.5",
         "openLine": "15.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -2425,11 +2425,11 @@
         "betTypeID": "ou",
         "marketName": "Jaxon Smith-Njigba 1st Half Receiving Yards",
         "side": "sea",
-        "line": "53.5",
+        "line": "52.5",
         "openLine": "46.5",
         "bookmaker": "draftkings",
-        "overOdds": "-113",
-        "underOdds": "-115",
+        "overOdds": "-116",
+        "underOdds": "-111",
         "insight": "The line's jumped from 46.5 to 52.5 with near-even juice, which is a lot of first-half yardage to ask for at home against the Giants — but without any actual target or usage trends in front of me, I can't tell you whether that move is justified.",
         "blurbSource": "llm"
       },
@@ -2503,7 +2503,7 @@
         "line": "27.5",
         "openLine": "21.5",
         "bookmaker": "draftkings",
-        "overOdds": "-111",
+        "overOdds": "-110",
         "underOdds": "-117",
         "insight": "Nabers' 1st-half receiving yards line has climbed from 21.5 to 24.5 against a Seattle defense allowing just 17.1 points per game in a low-total (40.5) road spot where the Giants are 7.5-point dogs — but without any actual game-log trend for Nabers here, there's no real edge to point to either way.",
         "blurbSource": "llm"
@@ -3220,7 +3220,7 @@
         "betTypeID": "ou",
         "marketName": "Cam Skattebo 1st Half Receiving Yards",
         "side": "opponent",
-        "line": "1.5",
+        "line": "2.5",
         "openLine": "1.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -3385,7 +3385,7 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-11T06:37:23.577Z",
+    "asOf": "2026-12-11T11:06:23.855Z",
     "items": [
       {
         "title": "Walter Payton NFL Man Of The Year Recognition 'A Tremendous Honor' For Jaxon Smith-Njigba",
