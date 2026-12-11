@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 14,
-    "lastUpdated": "2026-12-10T09:55:35.719Z"
+    "lastUpdated": "2026-12-11T06:37:22.905Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-10T09:55:35.151Z",
+    "asOf": "2026-12-11T06:37:22.777Z",
     "entries": [
       {
         "teamId": "25",
@@ -99,22 +99,22 @@
       "indoor": false
     },
     "weather": {
-      "tempF": 44,
-      "precipPercent": 64,
-      "windMph": 10,
+      "tempF": 45,
+      "precipPercent": 74,
+      "windMph": 5,
       "condition": "Light drizzle",
       "forecastFor": "2026-12-13T13:00"
     },
     "broadcast": null,
     "odds": {
       "provider": "Draft Kings",
-      "spread": -7.5,
+      "spread": -8.5,
       "spreadTeam": "SEA",
-      "details": "SEA -7.5",
-      "overUnder": 40.5,
+      "details": "SEA -8.5",
+      "overUnder": 39.5,
       "moneyline": {
-        "sea": -363,
-        "opp": 290
+        "sea": -419,
+        "opp": 329
       }
     },
     "seriesHistory": {
@@ -133,6 +133,24 @@
     "gameStory": null,
     "injuries": {
       "sea": [
+        {
+          "athleteId": "3115312",
+          "name": "Jarran Reed",
+          "position": "DT",
+          "status": "Questionable",
+          "bodyPart": "Toe",
+          "side": null,
+          "returnDate": "2026-12-13"
+        },
+        {
+          "athleteId": "4887558",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "status": "Questionable",
+          "bodyPart": "Shoulder",
+          "side": null,
+          "returnDate": "2026-12-13"
+        },
         {
           "athleteId": "4362851",
           "name": "Ernest Jones IV",
@@ -159,24 +177,6 @@
           "bodyPart": "Knee",
           "side": "Not Specified",
           "returnDate": "2027-02-15"
-        },
-        {
-          "athleteId": "4887558",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "status": "Questionable",
-          "bodyPart": "Shoulder",
-          "side": null,
-          "returnDate": "2026-12-13"
-        },
-        {
-          "athleteId": "4567222",
-          "name": "Nehemiah Pritchett",
-          "position": "CB",
-          "status": "Questionable",
-          "bodyPart": "Hamstring",
-          "side": null,
-          "returnDate": "2026-12-13"
         }
       ],
       "opponent": [
@@ -190,11 +190,11 @@
           "returnDate": "2026-12-13"
         },
         {
-          "athleteId": "4725996",
-          "name": "Abdul Carter",
-          "position": "LB",
+          "athleteId": "4921249",
+          "name": "Colton Hood",
+          "position": "CB",
           "status": "Questionable",
-          "bodyPart": "Neck",
+          "bodyPart": "Concussion",
           "side": "Not Specified",
           "returnDate": "2026-12-13"
         },
@@ -208,11 +208,11 @@
           "returnDate": "2026-12-13"
         },
         {
-          "athleteId": "4595348",
-          "name": "Malik Nabers",
-          "position": "WR",
+          "athleteId": "4430261",
+          "name": "Tyler Nubin",
+          "position": "S",
           "status": "Questionable",
-          "bodyPart": "Heel",
+          "bodyPart": "Foot",
           "side": "Not Specified",
           "returnDate": "2026-12-13"
         },
@@ -237,15 +237,15 @@
     },
     "whatToWatch": [
       {
-        "text": "7-5 with a win streak going and the Giants in town as 7.5-point underdogs — this is exactly the kind of home game a contender is supposed to bank, and Seahawks fans know it.",
+        "text": "The defense is the show: Seattle's giving up just 17.1 points per game, best-in-the-building stuff, while the Giants are surrendering 23.1. At 7-5 with a win in their pocket and a total set at just 39.5, Vegas is basically telling you this one gets ugly in the trenches.",
         "blurbSource": "llm"
       },
       {
-        "text": "That defense is the whole identity: 17.1 points allowed per game and 2.5 sacks a night, now facing a New York offense whose line is dealing with Jermaine Eluemunor on the injury report. The over/under sits at just 40.5, so expect a grinder — and Seattle wins those.",
+        "text": "Watch the pass rush hunt: 2.5 sacks per game for Seattle vs. 1.92 for New York, and the Giants are without tackle Jermaine Eluemunor. If that edge holds up at home, Lumen gets loud early and stays that way.",
         "blurbSource": "llm"
       },
       {
-        "text": "Injury watch matters here: one Seahawk is out and four are questionable, with Ernest Jones IV, Irv Charles and Anthony Bradford among the names to track. The Giants have Abdul Carter on their list too, so check the inactives before kickoff.",
+        "text": "Injury report worth monitoring: one Seahawk is out and four are questionable, with Jarran Reed, Emanuel Wilson and Ernest Jones IV headlining the list. Seattle's laying 8.5, so who actually suits up in that front seven matters a lot to whether this stays comfortable.",
         "blurbSource": "llm"
       }
     ],
@@ -263,6 +263,12 @@
         "spread": -7.5,
         "spreadTeam": "SEA",
         "overUnder": 40.5
+      },
+      {
+        "capturedAt": "2026-12-11T06:37:22.905Z",
+        "spread": -8.5,
+        "spreadTeam": "SEA",
+        "overUnder": 39.5
       }
     ]
   },
@@ -288,7 +294,7 @@
       "oppScore": 10,
       "opponentRecord": {
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "ties": 0
       }
     },
@@ -693,7 +699,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-10T09:55:35.719Z",
+    "asOf": "2026-12-11T06:37:22.905Z",
     "groups": [
       {
         "position": "offense",
@@ -1380,6 +1386,15 @@
             "starter": false
           },
           {
+            "id": "3043237",
+            "name": "Matt Haack",
+            "pos": "P",
+            "jersey": null,
+            "age": 32,
+            "experience": 8,
+            "starter": false
+          },
+          {
             "id": "4685381",
             "name": "Emmanuel Henderson Jr.",
             "pos": "WR",
@@ -1431,15 +1446,6 @@
             "jersey": "34",
             "age": 25,
             "experience": 1,
-            "starter": false
-          },
-          {
-            "id": "4258198",
-            "name": "Josh Ross",
-            "pos": "LB",
-            "jersey": "47",
-            "age": 27,
-            "experience": 3,
             "starter": false
           },
           {
@@ -1500,7 +1506,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-10T09:55:35.719Z",
+      "asOf": "2026-12-11T06:37:22.905Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -1948,9 +1954,17 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-10T09:55:36.061Z",
+    "asOf": "2026-12-11T06:37:23.302Z",
     "source": "sleeper",
     "report": [
+      {
+        "playerId": "3220",
+        "name": "Jarran Reed",
+        "position": "DT",
+        "status": "Questionable",
+        "bodyPart": "Toe",
+        "notes": null
+      },
       {
         "playerId": "4970",
         "name": "Quenton Nelson",
@@ -2006,14 +2020,6 @@
         "status": "IR",
         "bodyPart": "Knee",
         "notes": "Surgery"
-      },
-      {
-        "playerId": "11230",
-        "name": "Patrick O'Connell",
-        "position": "LB",
-        "status": "Questionable",
-        "bodyPart": "Toe",
-        "notes": null
       },
       {
         "playerId": "11248",
@@ -2122,7 +2128,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-10T09:55:36.633Z",
+    "asOf": "2026-12-11T06:37:24.062Z",
     "sgoEventId": "Z71YxYmGfRxijfBdUJWF",
     "espnEventId": "401873121",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2134,7 +2140,7 @@
         "betTypeID": "ou",
         "marketName": "J.J. McCarthy Passing Yards",
         "side": "opponent",
-        "line": "211.5",
+        "line": "197.5",
         "openLine": "206.5",
         "bookmaker": "fanduel",
         "overOdds": "-114",
@@ -2149,7 +2155,7 @@
         "betTypeID": "ou",
         "marketName": "Malik Nabers Receiving Yards",
         "side": "opponent",
-        "line": "56.5",
+        "line": "62.5",
         "openLine": "58.5",
         "bookmaker": "fanduel",
         "overOdds": "-114",
@@ -2239,11 +2245,11 @@
         "betTypeID": "ou",
         "marketName": "J.J. McCarthy 1st Half Passing Yards",
         "side": "opponent",
-        "line": "98.5",
+        "line": "91.5",
         "openLine": "86.5",
         "bookmaker": "draftkings",
-        "overOdds": "-115",
-        "underOdds": "-113",
+        "overOdds": "-113",
+        "underOdds": "-115",
         "insight": "The line's jumped from 86.5 to 98.5 with juice split nearly even (-115/-113), and with no McCarthy passing trend data here, there's no real read to give you either way.",
         "blurbSource": "llm"
       },
@@ -2254,11 +2260,11 @@
         "betTypeID": "ou",
         "marketName": "J.J. McCarthy 1st Quarter Passing Yards",
         "side": "opponent",
-        "line": "31.5",
+        "line": "29.5",
         "openLine": "35.5",
         "bookmaker": "fanduel",
-        "overOdds": "-118",
-        "underOdds": "-112",
+        "overOdds": "-112",
+        "underOdds": "-118",
         "insight": "The line's dropped from 35.5 to 31.5 with juice on the over, and in a game with a 40.5 total against a Giants defense allowing 23.1 points per game — but there's no actual McCarthy first-quarter passing data here, so I can't tell you there's a real edge either way.",
         "blurbSource": "llm"
       },
@@ -2269,7 +2275,7 @@
         "betTypeID": "ou",
         "marketName": "Sam Darnold 1st Half Passing Yards",
         "side": "sea",
-        "line": "118.5",
+        "line": "120.5",
         "openLine": "112.5",
         "bookmaker": "draftkings",
         "overOdds": "-114",
@@ -2287,8 +2293,8 @@
         "line": "50.5",
         "openLine": "46.5",
         "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
+        "overOdds": "-118",
+        "underOdds": "-112",
         "insight": "The line's jumped from 46.5 to 50.5 at even-ish juice (-114 both ways) for Darnold's first quarter at home against the Giants, but without any actual first-quarter passing splits here there's no real trend to lean on either way.",
         "blurbSource": "llm"
       },
@@ -2302,8 +2308,8 @@
         "line": "10.5",
         "openLine": "12.5",
         "bookmaker": "draftkings",
-        "overOdds": "-113",
-        "underOdds": "-115",
+        "overOdds": "-117",
+        "underOdds": "-111",
         "insight": "The line dropping from 12.5 to 10.5 with near-even juice suggests the book trimmed expectations for Barner's first half, but without any actual target or yardage trend data here, there's no real edge to point to either way.",
         "blurbSource": "llm"
       },
@@ -2317,7 +2323,7 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
+        "overOdds": "-110",
         "underOdds": "-118",
         "insight": "Barner needing just one catch for yards in the opening quarter is basically a coin flip at -112/-118, and with no actual target or usage trend provided here, there's no real edge to point to either way.",
         "blurbSource": "llm"
@@ -2392,8 +2398,8 @@
         "line": "20.5",
         "openLine": "16.5",
         "bookmaker": "draftkings",
-        "overOdds": "-117",
-        "underOdds": "-111",
+        "overOdds": "-112",
+        "underOdds": "-116",
         "insight": "Likely's 1st-half receiving yards line jumped from 16.5 to 20.5 with near coin-flip odds (-117/-111), but there's no actual usage or target trend data here to tell you whether that move is justified — so treat it as an unknown, not an edge.",
         "blurbSource": "llm"
       },
@@ -2419,10 +2425,10 @@
         "betTypeID": "ou",
         "marketName": "Jaxon Smith-Njigba 1st Half Receiving Yards",
         "side": "sea",
-        "line": "52.5",
+        "line": "53.5",
         "openLine": "46.5",
         "bookmaker": "draftkings",
-        "overOdds": "-112",
+        "overOdds": "-113",
         "underOdds": "-115",
         "insight": "The line's jumped from 46.5 to 52.5 with near-even juice, which is a lot of first-half yardage to ask for at home against the Giants — but without any actual target or usage trends in front of me, I can't tell you whether that move is justified.",
         "blurbSource": "llm"
@@ -2434,11 +2440,11 @@
         "betTypeID": "ou",
         "marketName": "Jaxon Smith-Njigba 1st Quarter Receiving Yards",
         "side": "sea",
-        "line": "19.5",
+        "line": "20.5",
         "openLine": "17.5",
         "bookmaker": "fanduel",
-        "overOdds": "-118",
-        "underOdds": "-112",
+        "overOdds": "-112",
+        "underOdds": "-118",
         "insight": "The line's already moved up from 17.5 to 19.5 at near-even juice, which is a lot to ask from one quarter at home against the Giants — but with no JSN target or first-quarter usage data here, there's no real trend to point you either way.",
         "blurbSource": "llm"
       },
@@ -2452,8 +2458,8 @@
         "line": "13.5",
         "openLine": "12.5",
         "bookmaker": "draftkings",
-        "overOdds": "-109",
-        "underOdds": "-118",
+        "overOdds": "-112",
+        "underOdds": "-116",
         "insight": "The line's crept up from 12.5 to 13.5 with juice on the under (-117) at home against the Giants in a game with a modest 40.5 total — but without any actual target or usage trend for Fields here, there's no real read to give you either way.",
         "blurbSource": "llm"
       },
@@ -2494,11 +2500,11 @@
         "betTypeID": "ou",
         "marketName": "Malik Nabers 1st Half Receiving Yards",
         "side": "opponent",
-        "line": "24.5",
+        "line": "27.5",
         "openLine": "21.5",
         "bookmaker": "draftkings",
-        "overOdds": "-110",
-        "underOdds": "-118",
+        "overOdds": "-111",
+        "underOdds": "-117",
         "insight": "Nabers' 1st-half receiving yards line has climbed from 21.5 to 24.5 against a Seattle defense allowing just 17.1 points per game in a low-total (40.5) road spot where the Giants are 7.5-point dogs — but without any actual game-log trend for Nabers here, there's no real edge to point to either way.",
         "blurbSource": "llm"
       },
@@ -2512,8 +2518,8 @@
         "line": "7.5",
         "openLine": "6.5",
         "bookmaker": "fanduel",
-        "overOdds": "-108",
-        "underOdds": "-122",
+        "overOdds": "-122",
+        "underOdds": "-108",
         "insight": "Nabers' 1st-quarter yardage line has ticked up from 6.5 to 7.5 with the under juiced to -122, but there's no actual trend data here on how he's performed in opening quarters — so this one's a guess, not an edge.",
         "blurbSource": "llm"
       },
@@ -2527,8 +2533,8 @@
         "line": "6.5",
         "openLine": "5.5",
         "bookmaker": "draftkings",
-        "overOdds": "-103",
-        "underOdds": "-126",
+        "overOdds": "-105",
+        "underOdds": "-124",
         "insight": "The line moved up from 5.5 to 6.5 with the under juiced to -126, so the book's leaning under on Charbonnet's first-half receiving yards at home as a 7.5-point favorite — but without any actual target or usage trends in front of me, I can't tell you there's a real edge here either way.",
         "blurbSource": "llm"
       },
@@ -2542,8 +2548,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+152",
-        "underOdds": "-205",
+        "overOdds": "+148",
+        "underOdds": "-200",
         "insight": "Charbonnet needing a first-quarter catch for yardage is a coin-flip-ish dart throw priced at -205 to the under, and with no actual target or usage trend provided here, there's no real edge to point you toward either side.",
         "blurbSource": "llm"
       },
@@ -2569,11 +2575,11 @@
         "betTypeID": "ou",
         "marketName": "J.J. McCarthy 1st Half Rushing Yards",
         "side": "opponent",
-        "line": "6.5",
+        "line": "5.5",
         "openLine": "4.5",
         "bookmaker": "draftkings",
-        "overOdds": "-106",
-        "underOdds": "-123",
+        "overOdds": "-117",
+        "underOdds": "-111",
         "insight": "The line's jumped from 4.5 to 6.5 with the under juiced to -123, but without any actual McCarthy rushing trend data here, there's no real read to give you either way.",
         "blurbSource": "llm"
       },
@@ -2584,11 +2590,11 @@
         "betTypeID": "ou",
         "marketName": "J.J. McCarthy 1st Quarter Rushing Yards",
         "side": "opponent",
-        "line": "1.5",
+        "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-120",
+        "underOdds": "-110",
         "insight": "The line jumped from 0.5 to 1.5 with near-even juice (-112 over / -118 under), but with no McCarthy rushing trends provided here, there's no real edge to point to either way.",
         "blurbSource": "llm"
       },
@@ -2602,8 +2608,8 @@
         "line": "2.5",
         "openLine": "0.5",
         "bookmaker": "draftkings",
-        "overOdds": "-118",
-        "underOdds": "-110",
+        "overOdds": "-119",
+        "underOdds": "-109",
         "insight": "The line jumping from 0.5 to 2.5 on Darnold's first-half rushing yards is a big move, but with no actual rushing trend data here, there's nothing concrete to lean on either way.",
         "blurbSource": "llm"
       },
@@ -2617,8 +2623,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+164",
-        "underOdds": "-225",
+        "overOdds": "+162",
+        "underOdds": "-220",
         "insight": "Darnold needing even one rushing yard in just the first quarter is a coin-flip scramble prop, and with no actual rushing trend data here, the -225 juice on the under is just the book pricing in how rarely QBs tuck it that early — nothing I can point to as a real edge either way.",
         "blurbSource": "llm"
       },
@@ -2647,8 +2653,8 @@
         "line": "35.5",
         "openLine": "34.5",
         "bookmaker": "draftkings",
-        "overOdds": "-112",
-        "underOdds": "-116",
+        "overOdds": "-110",
+        "underOdds": "-118",
         "insight": "Charbonnet's first-half rushing line nudged up from 34.5 to 35.5 with near-even juice, and while Seattle being home favorites by 7.5 against a Giants defense allowing 23.1 points per game is a fine script for early carries, there's no actual Charbonnet usage or yardage trend in front of me — so treat this as a coin flip, not an edge.",
         "blurbSource": "llm"
       },
@@ -2662,8 +2668,8 @@
         "line": "16.5",
         "openLine": "14.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-110",
+        "underOdds": "-120",
         "insight": "The line's moved up from 14.5 to 16.5 with juice leaning under, and while Seattle being a 7.5-point home favorite fits a run-heavy script, there's no actual Charbonnet first-quarter trend data here to tell you whether that number's fair.",
         "blurbSource": "llm"
       },
@@ -2719,7 +2725,7 @@
         "betTypeID": "ou",
         "marketName": "Cam Skattebo Rushing Yards",
         "side": "opponent",
-        "line": "35.5",
+        "line": "32.5",
         "openLine": "38.5",
         "bookmaker": "fanduel",
         "overOdds": "-114",
@@ -2737,8 +2743,8 @@
         "line": "9.5",
         "openLine": "10.5",
         "bookmaker": "fanduel",
-        "overOdds": "-118",
-        "underOdds": "-112",
+        "overOdds": "-108",
+        "underOdds": "-122",
         "insight": "The line's dipped from 10.5 to 9.5 with Skattebo facing a Seattle defense allowing just 17.1 points per game as 7.5-point favorites in a 40.5-total game, but there's no actual Skattebo rushing trend data here to tell you whether that move means anything.",
         "blurbSource": "llm"
       },
@@ -2749,7 +2755,7 @@
         "betTypeID": "ou",
         "marketName": "J.J. McCarthy 2nd Quarter Passing Yards",
         "side": "opponent",
-        "line": "53.5",
+        "line": "51.5",
         "openLine": "57.5",
         "bookmaker": "fanduel",
         "overOdds": "-114",
@@ -2764,11 +2770,11 @@
         "betTypeID": "ou",
         "marketName": "J.J. McCarthy 3rd Quarter Passing Yards",
         "side": "opponent",
-        "line": "47.5",
+        "line": "43.5",
         "openLine": "46.5",
         "bookmaker": "fanduel",
-        "overOdds": "-118",
-        "underOdds": "-112",
+        "overOdds": "-112",
+        "underOdds": "-118",
         "insight": "McCarthy's 3rd-quarter passing yards line ticked up from 46.5 to 47.5 with near-even juice in a game with a low 40.5 total, but there's no actual trend data here on his quarter-by-quarter production, so I can't tell you there's an edge either way.",
         "blurbSource": "llm"
       },
@@ -2782,7 +2788,7 @@
         "line": "63.5",
         "openLine": "62.5",
         "bookmaker": "fanduel",
-        "overOdds": "-114",
+        "overOdds": "-118",
         "underOdds": "-114",
         "insight": "Darnold's 2nd-quarter passing line nudged up from 62.5 to 63.5 with even -114 juice both ways, and with Seattle favored by 7.5 at home against a Giants defense allowing 23.1 points per game, there's no player trend data here to tell you which side that movement actually favors.",
         "blurbSource": "llm"
@@ -2797,8 +2803,8 @@
         "line": "49.5",
         "openLine": "49.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-114",
+        "underOdds": "-114",
         "insight": "Darnold's 49.5 third-quarter passing yards hasn't budged from the open and the juice is nearly even (-112/-118), so with no actual trend data here on how he's performed in third quarters, there's no real edge to point you toward — just a home favorite in a low-total (40.5) game against the Giants.",
         "blurbSource": "llm"
       },
@@ -2812,8 +2818,8 @@
         "line": "3.5",
         "openLine": "3.5",
         "bookmaker": "fanduel",
-        "overOdds": "-118",
-        "underOdds": "-112",
+        "overOdds": "-120",
+        "underOdds": "-110",
         "insight": "Barner's 3.5 second-quarter receiving yards hasn't moved off its open and the juice is basically a coin flip (-118/-112), and without any actual target or usage trend data here, there's no real edge to point you toward either side.",
         "blurbSource": "llm"
       },
@@ -2827,8 +2833,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "-106",
-        "underOdds": "-125",
+        "overOdds": "-108",
+        "underOdds": "-122",
         "insight": "This is a coin-flip single-quarter prop (over -106/under -125, line unmoved at 0.5) and we have no Barner usage or target trend data to lean on, so there's no real edge to point to here — just a Seahawks home game as 7.5-point favorites with a low 40.5 total.",
         "blurbSource": "llm"
       },
@@ -2842,8 +2848,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+148",
-        "underOdds": "-200",
+        "overOdds": "+140",
+        "underOdds": "-188",
         "insight": "Kupp needs just one catch for yardage in the opening quarter at home against the Giants, but with no first-quarter target or usage data here, there's no real trend to lean on — the -200 under price is just the book saying it's more likely than not he doesn't get there.",
         "blurbSource": "llm"
       },
@@ -2872,8 +2878,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+142",
-        "underOdds": "-192",
+        "overOdds": "+136",
+        "underOdds": "-182",
         "insight": "Kupp over 0.5 third-quarter receiving yards sits at +142 with the under at -192, unmoved from open — and with no actual trend data here on how often he catches a pass in the third quarter, there's no real edge to point you toward either side.",
         "blurbSource": "llm"
       },
@@ -2887,8 +2893,8 @@
         "line": "10.5",
         "openLine": "11.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-118",
+        "underOdds": "-112",
         "insight": "The line dropped from 11.5 to 10.5 with juice leaning under (-118), but with no actual Likely usage or target trend data here — just a 40.5 total in a game Seattle's favored by 7.5 — there's nothing concrete to call this one either way.",
         "blurbSource": "llm"
       },
@@ -2902,8 +2908,8 @@
         "line": "8.5",
         "openLine": "8.5",
         "bookmaker": "fanduel",
-        "overOdds": "-120",
-        "underOdds": "-110",
+        "overOdds": "-112",
+        "underOdds": "-118",
         "insight": "Honestly, there's no Likely-specific trend data here to lean on — just a line that hasn't moved off 8.5 with slightly juiced over odds (-120/-110) in a game with a modest 40.5 total, so treat this one as a coin flip rather than an edge.",
         "blurbSource": "llm"
       },
@@ -2917,8 +2923,8 @@
         "line": "25.5",
         "openLine": "25.5",
         "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
+        "overOdds": "-118",
+        "underOdds": "-112",
         "insight": "A coin-flip line at -114 both ways that hasn't moved off 25.5, and with no JSN trend data here there's no real edge to point to — just know a single-quarter yardage prop in a 40.5-total game is a volatile bet either way.",
         "blurbSource": "llm"
       },
@@ -2944,7 +2950,7 @@
         "betTypeID": "ou",
         "marketName": "Malachi Fields 2nd Quarter Receiving Yards",
         "side": "opponent",
-        "line": "3.5",
+        "line": "4.5",
         "openLine": "4.5",
         "bookmaker": "fanduel",
         "overOdds": "-114",
@@ -2962,8 +2968,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "-104",
-        "underOdds": "-125",
+        "overOdds": "+102",
+        "underOdds": "-136",
         "insight": "This is a one-quarter prop with no Fields usage or target trend provided, so with the line unmoved at 0.5 and the under juiced to -125, there's nothing here to call an edge either way.",
         "blurbSource": "llm"
       },
@@ -2974,11 +2980,11 @@
         "betTypeID": "ou",
         "marketName": "Malik Nabers 2nd Quarter Receiving Yards",
         "side": "opponent",
-        "line": "10.5",
+        "line": "13.5",
         "openLine": "12.5",
         "bookmaker": "fanduel",
-        "overOdds": "-120",
-        "underOdds": "-110",
+        "overOdds": "-114",
+        "underOdds": "-114",
         "insight": "Nabers' 2nd-quarter receiving yards line has dropped from 12.5 to 10.5 with the over juiced to -120, which fits a low-total (40.5) road game against a Seattle defense allowing just 17.1 points per game — but there's no actual trend data on his quarter-by-quarter usage here, so treat this as a coin flip rather than an edge.",
         "blurbSource": "llm"
       },
@@ -2989,11 +2995,11 @@
         "betTypeID": "ou",
         "marketName": "Malik Nabers 3rd Quarter Receiving Yards",
         "side": "opponent",
-        "line": "9.5",
+        "line": "10.5",
         "openLine": "9.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-114",
+        "underOdds": "-114",
         "insight": "Nabers' 3rd-quarter receiving yards line sits at 9.5 with near-even juice (-112 over, -118 under) and hasn't moved from open, and with no actual trend data on his quarter-by-quarter usage here, there's nothing concrete to lean on — just note Seattle's giving up only 17.1 points per game at home in a game with a modest 40.5 total.",
         "blurbSource": "llm"
       },
@@ -3052,8 +3058,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+118",
-        "underOdds": "-158",
+        "overOdds": "+116",
+        "underOdds": "-154",
         "insight": "This is a one-quarter prop asking whether Charbonnet catches a single pass for any yardage in the 2nd quarter, and with no receiving trend data provided here, there's no real angle to point you toward — the -158 under just reflects how narrow that window is.",
         "blurbSource": "llm"
       },
@@ -3082,8 +3088,8 @@
         "line": "3.5",
         "openLine": "2.5",
         "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
+        "overOdds": "-102",
+        "underOdds": "-130",
         "insight": "The line moving from 2.5 to 3.5 at even-ish juice (-114 both ways) tells you the book expects a bit more scrambling, but with no McCarthy rushing trend data here — and a single-quarter prop this small being mostly noise anyway — there's nothing solid to lean on either way.",
         "blurbSource": "llm"
       },
@@ -3112,8 +3118,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+118",
-        "underOdds": "-158",
+        "overOdds": "+124",
+        "underOdds": "-166",
         "insight": "Darnold needing a single rushing yard in just the 2nd quarter is a coin-flip scramble prop, and with no actual rushing trend data here to lean on, there's no real edge to point you toward either side.",
         "blurbSource": "llm"
       },
@@ -3142,8 +3148,8 @@
         "line": "14.5",
         "openLine": "14.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-110",
+        "underOdds": "-120",
         "insight": "Charbonnet's 14.5 second-quarter rushing yards is priced near a coin flip (-112/-118) with no line movement from the open, and with no actual trend data here on his usage or splits, there's nothing to point you either way — Seattle being a 7.5-point home favorite is about all the context on offer.",
         "blurbSource": "llm"
       },
@@ -3157,8 +3163,8 @@
         "line": "16.5",
         "openLine": "16.5",
         "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
+        "overOdds": "-110",
+        "underOdds": "-120",
         "insight": "Charbonnet's 3rd-quarter rushing line sits unmoved at 16.5 with juice split -114/-114, and with no trend data on his quarter-by-quarter usage here, there's nothing to call an edge — just a home favorite spot (SEA -7.5) against a Giants defense allowing 23.1 points a game.",
         "blurbSource": "llm"
       },
@@ -3184,11 +3190,11 @@
         "betTypeID": "ou",
         "marketName": "Rashid Shaheed 1st Half Receiving Yards",
         "side": "sea",
-        "line": "7.5",
+        "line": "8.5",
         "openLine": "7.5",
         "bookmaker": "draftkings",
-        "overOdds": "-116",
-        "underOdds": "-112",
+        "overOdds": "-108",
+        "underOdds": "-120",
         "insight": "Shaheed's 1st-half receiving yards sits at 7.5 with the line unmoved from open and juice basically even (-116/-112), and with Seattle favored by 7.5 at home in a modest 40.5-total game there's no actual trend data here on his usage or production to lean on either way.",
         "blurbSource": "llm"
       },
@@ -3202,8 +3208,8 @@
         "line": "17.5",
         "openLine": "18.5",
         "bookmaker": "draftkings",
-        "overOdds": "-117",
-        "underOdds": "-111",
+        "overOdds": "-118",
+        "underOdds": "-110",
         "insight": "Skattebo's 1st-half rushing line has ticked down from 18.5 to 17.5 against a Seattle defense allowing just 17.1 points per game, and with the Giants 7.5-point road underdogs in a 40.5-total game, but there's no actual trend data on his recent carries or yardage here to tell you which side that favors.",
         "blurbSource": "llm"
       },
@@ -3214,7 +3220,7 @@
         "betTypeID": "ou",
         "marketName": "Cam Skattebo 1st Half Receiving Yards",
         "side": "opponent",
-        "line": "2.5",
+        "line": "1.5",
         "openLine": "1.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -3379,63 +3385,63 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-10T09:55:36.226Z",
+    "asOf": "2026-12-11T06:37:23.577Z",
     "items": [
+      {
+        "title": "Walter Payton NFL Man Of The Year Recognition 'A Tremendous Honor' For Jaxon Smith-Njigba",
+        "link": "https://www.seahawks.com/news/walter-payton-nfl-man-of-the-year-recognition-a-tremendous-honor-for-jaxon-smith-njigba",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-11T05:03:45.000Z",
+        "description": "Jaxon Smith-Njigba reflected on being named the Seahawks’ club winner of the Walter Payton NFL Man of the Year Award."
+      },
+      {
+        "title": "Seahawks fan chat: Vikings at Patriots on ‘Thursday Night Football’",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/181947/seahawks-fan-chat-vikings-at-patriots-on-thursday-night-football",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-11T00:59:29.000Z",
+        "description": "This game doesn’t mean much for the Seattle Seahawks’ playoff chances, but if you want an NFC North team to go on a slump and put the 5- or 6-seed in play, you want the Minnesota Vikings to lose to the New England Patriots. Tommy DeVito has fared well in the absence of Drake Maye, […]"
+      },
       {
         "title": "Week 14 Injury Report: Giants at Seahawks",
         "link": "https://www.seahawks.com/news/week-14-injury-report-giants-at-seahawks",
         "source": "Seahawks.com",
-        "publishedAt": "2026-12-10T02:49:44.000Z",
+        "publishedAt": "2026-12-11T00:49:00.000Z",
         "description": "Official practice reports and injury designations going into the Seahawks’ Week 14 game against the New York Giants."
       },
       {
-        "title": "Seahawks-Giants injury report: Emanuel Wilson has new injury, Jarran Reed returns",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-injury-report/181897/seahawks-giants-injury-report-emanuel-wilson-new-injury-jarran-reed-returns",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-10T02:28:05.000Z",
-        "description": "With a quick turnaround from their Monday night shellacking of the Dallas Cowboys, the Seattle Seahawks got a fairly positive injury report on Wednesday. Most of the good news about the report came from its length, being far shorter than most the team has dealt with this season. Only seven players were listed with an […]"
-      },
-      {
-        "title": "Mike Macdonald Prepares To Face John Harbaugh's Giants With 'A Lot Of Love And Respect' For Longtime Mentor",
-        "link": "https://www.seahawks.com/news/mike-macdonald-prepares-to-face-john-harbaugh-s-giants-with-a-lot-of-love-and-respect-for-longtime-mentor",
+        "title": "Seahawks Enter Rare Stretch Of Three Straight Games On Short Weeks: 'You Just Roll With It'",
+        "link": "https://www.seahawks.com/news/seahawks-enter-rare-stretch-of-three-straight-games-on-short-weeks-you-just-roll-with-it",
         "source": "Seahawks.com",
-        "publishedAt": "2026-12-10T00:23:00.000Z",
-        "description": "After working for John Harbaugh for nine seasons in Baltimore, Mike Macdonald will face his former boss and mentor when the Seahawks host the Giants on Sunday."
+        "publishedAt": "2026-12-11T00:47:10.000Z",
+        "description": "The Seahawks will play the New York Giants on a short week before playing their next two games on short weeks as well."
       },
       {
-        "title": "Field Gulls community year in review: The top commenters of 2026",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/181613/field-gulls-community-year-in-review-the-top-commenters-of-2026",
+        "title": "Seahawks-Giants Thursday injury report: Quenton Nelson downgraded, Michael Dickson still absent",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-injury-report/181941/seahawks-giants-thursday-injury-report-quenton-nelson-dnp-michael-dickson-absent",
         "source": "Field Gulls",
-        "publishedAt": "2026-12-09T20:00:00.000Z",
-        "description": "This year has flown by! For Seattle Seahawks fans, 2026 started with the team winning the NFC West in Santa Clara by shutting down the San Francisco 49ers, then knocking them out of the playoffs two weeks later, and lifting the Lombardi Trophy in their stadium in February. We know that the final Seahawks game […]"
+        "publishedAt": "2026-12-11T00:21:06.000Z",
+        "description": "If the Seattle Seahawks’ Wednesday injury report brought some welcome good news to the table, the report released Thursday was a disappointing return to reality. That starts with Seahawks’ star guard Quenton Nelson, who was downgraded from limited on Wednesday to a non-participant with a knee injury on Thursday. Nelson made a notable impact in […]"
       },
       {
-        "title": "Seahawks Reacts Survey: Will Seattle pull off consecutive turnover-free games?",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/181776/seahawks-reacts-survey-will-seattle-pull-off-consecutive-turnover-free-games",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-09T19:30:00.000Z",
-        "description": "Welcome to SB Nation Reacts, a survey of fans across the NFL. Throughout the year we ask questions of the most plugged-in Seahawks fans and fans across the country. Only once in Mike Macdonald’s tenure as Seattle Seahawks head coach has his team gone back-to-back games without turning the ball over. Thankfully, that stretch was […]"
-      },
-      {
-        "title": "Seahawks make several roster transactions ahead of Week 14 vs. Giants",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-roster/181876/seahawks-several-moves-active-roster-practice-squad-week-14-vs-giants-nfl-news",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-09T18:59:36.000Z",
-        "description": "Although the Seattle Seahawks got a much needed 36-10 win over the Dallas Cowboys on Monday, they lost two key offensive starters for the season just days before, moves the team has made official. The Seahawks placed rookie running back Jadarian Price (knee) and offensive guard Anthony Bradford (knee) on injured reserve, subsequently ending their […]"
-      },
-      {
-        "title": "Seahawks Week 14 national power rankings: Seattle on the move up after primetime win over Cowboys",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-power-rankings/181844/seahawks-week-14-national-power-rankings-seattle-on-the-move-primetime-win-over-cowboys",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-09T18:00:00.000Z",
-        "description": "Entering Week 13, the Seattle Seahawks continued to lose support around the national landscape. After a big primetime victory over the Dallas Cowboys, will the Seahawks gain any support back? Let’s take a look at five national media sites (NFL.com, CBS Sports, Bleacher Report (B/R), Pro Football Talk (PFT), and ESPN) to see where they […]"
-      },
-      {
-        "title": "Seahawks Make Several Roster Moves Heading Into Week 14",
-        "link": "https://www.seahawks.com/news/seahawks-make-several-roster-moves-heading-into-week-14",
+        "title": "Vinod Khosla Supports Seattle Seahawks Charitable Foundation For My Cause My Cleats",
+        "link": "https://www.seahawks.com/news/vinod-khosla-supports-seattle-seahawks-charitable-foundation-for-my-cause-my-cleats",
         "source": "Seahawks.com",
-        "publishedAt": "2026-12-09T17:48:40.000Z",
-        "description": "The Seahawks made several roster moves Wednesday before kicking off their practice week."
+        "publishedAt": "2026-12-10T22:46:20.000Z",
+        "description": "Vinod Khosla, Chair of the Seahawks, chose to support the Seattle Seahawks Charitable Foundation for the NFL's My Cause My Cleats initiative."
+      },
+      {
+        "title": "Seahawks playoff picture: Why 49ers vs. Rams has huge implications for Seattle",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-nfl-playoffs/181918/seahawks-playoff-picture-why-49ers-vs-rams-has-huge-implications-seattle",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-10T19:34:57.000Z",
+        "description": "The Seattle Seahawks have another opportunity to move into a playoff spot this Sunday against the New York Giants, but they’ll need some help from elsewhere… including from a bitter rival. With the NFC West race functionally over, the Seahawks’ goal for the rest of the season is to make it into the postseason as […]"
+      },
+      {
+        "title": "Seahawks sign punter following Michael Dickson’s absence from practice",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-roster/181923/seahawks-sign-punter-following-michael-dickson-absence-from-practice-nfl-news",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-10T19:07:51.000Z",
+        "description": "The Seattle Seahawks have tweaked their practice squad on Thursday ahead of their big Week 14 showdown with the New York Giants. Usually punter news is not news in Seattle outside of singing the praises of Michael Dickson, but this week is one of those exceptions. Seattle added veteran punter Matt Haack, most recently with […]"
       }
     ]
   }
