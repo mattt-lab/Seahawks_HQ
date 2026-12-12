@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 14,
-    "lastUpdated": "2026-12-12T06:34:27.644Z"
+    "lastUpdated": "2026-12-12T11:27:03.631Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-12T06:34:27.396Z",
+    "asOf": "2026-12-12T11:27:03.002Z",
     "entries": [
       {
         "teamId": "25",
@@ -100,14 +100,14 @@
     },
     "weather": {
       "tempF": 47,
-      "precipPercent": 77,
-      "windMph": 3,
+      "precipPercent": 70,
+      "windMph": 5,
       "condition": "Overcast",
       "forecastFor": "2026-12-13T13:00"
     },
     "broadcast": null,
     "odds": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "spread": -9.5,
       "spreadTeam": "SEA",
       "details": "SEA -9.5",
@@ -237,15 +237,15 @@
     },
     "whatToWatch": [
       {
-        "text": "The best defense in the building: Seattle's allowing just 17.1 points per game with 2.5 sacks a night, and the Giants roll into Lumen without Jaxson Dart and Tyrone Tracy Jr. among five players out. This crowd can make it ugly early.",
+        "text": "That defense is the headliner: 17.1 points allowed per game and 2.5 sacks a night, now hosting a Giants offense missing five bodies including Jaxson Dart and Tyrone Tracy Jr. Lumen should be loud and uncomfortable.",
         "blurbSource": "llm"
       },
       {
-        "text": "A 39.5 total says points will be hard to come by — but the Giants are giving up 23.1 per game and generating under two sacks a contest. If Seattle protects, there's room to turn a 9.5-point spread into something comfortable.",
+        "text": "Seattle's at 7-5 with a win streak going and a 9.5-point number next to its name — this is the kind of game good teams are supposed to close out, and the Giants have given up 23.1 per game. Take care of business.",
         "blurbSource": "llm"
       },
       {
-        "text": "Watch the injury report: Quenton Nelson, Abraham Lucas and Nehemiah Pritchett headline two players out and three questionable. At 7-5 with a win streak on the line, depth guys stepping up is the difference between a close one and a statement.",
+        "text": "Watch the trenches both ways: Quenton Nelson, Abraham Lucas and Nehemiah Pritchett are all question marks, and a 39.5 over/under says oddsmakers expect a grind. New York's only getting home 1.9 sacks a game, so there's room to run the offense on schedule if the line holds up.",
         "blurbSource": "llm"
       }
     ],
@@ -271,7 +271,7 @@
         "overUnder": 39.5
       },
       {
-        "capturedAt": "2026-12-12T06:34:27.644Z",
+        "capturedAt": "2026-12-12T11:27:03.631Z",
         "spread": -9.5,
         "spreadTeam": "SEA",
         "overUnder": 39.5
@@ -705,7 +705,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-12T06:34:27.644Z",
+    "asOf": "2026-12-12T11:27:03.631Z",
     "groups": [
       {
         "position": "offense",
@@ -1512,7 +1512,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-12T06:34:27.644Z",
+      "asOf": "2026-12-12T11:27:03.631Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -1960,7 +1960,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-12T06:34:28.117Z",
+    "asOf": "2026-12-12T11:27:03.938Z",
     "source": "sleeper",
     "report": [
       {
@@ -2118,7 +2118,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-12T06:34:28.984Z",
+    "asOf": "2026-12-12T11:27:04.567Z",
     "sgoEventId": "Z71YxYmGfRxijfBdUJWF",
     "espnEventId": "401873121",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -3255,7 +3255,7 @@
         "betTypeID": "ou",
         "marketName": "Tyrone Tracy Jr. Rushing Yards",
         "side": "opponent",
-        "line": "11.5",
+        "line": "10.5",
         "openLine": "11.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -3390,7 +3390,7 @@
         "betTypeID": "ou",
         "marketName": "Emanuel Wilson Rushing Yards",
         "side": "sea",
-        "line": "21.5",
+        "line": "22.5",
         "openLine": "21.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -3630,7 +3630,7 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-12T06:34:28.421Z",
+    "asOf": "2026-12-12T11:27:04.125Z",
     "items": [
       {
         "title": "What To Watch In Seahawks' Week 14 Game vs. Giants",
