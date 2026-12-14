@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 14,
-    "lastUpdated": "2026-12-14T04:24:52.950Z"
+    "lastUpdated": "2026-12-14T09:39:32.354Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-14T04:24:52.541Z",
+    "asOf": "2026-12-14T09:39:32.212Z",
     "entries": [
       {
         "teamId": "25",
@@ -98,16 +98,10 @@
       "surface": null,
       "indoor": false
     },
-    "weather": {
-      "tempF": 45,
-      "precipPercent": 40,
-      "windMph": 4,
-      "condition": "Drizzle",
-      "forecastFor": "2026-12-13T13:00"
-    },
+    "weather": null,
     "broadcast": null,
     "odds": {
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "spread": -9.5,
       "spreadTeam": "SEA",
       "details": "SEA -9.5",
@@ -123,11 +117,11 @@
     "defense": {
       "sea": {
         "avgPointsAgainst": 16.538462,
-        "sacksPerGame": 2.5
+        "sacksPerGame": 2.7690000534057617
       },
       "opponent": {
         "avgPointsAgainst": 24.23077,
-        "sacksPerGame": 1.9170000553131104
+        "sacksPerGame": 1.9229999780654907
       }
     },
     "gameStory": {
@@ -204,7 +198,7 @@
           "position": "S",
           "status": "Questionable",
           "bodyPart": "Knee",
-          "side": null,
+          "side": "Not Specified",
           "returnDate": "2026-12-19"
         },
         {
@@ -251,8 +245,8 @@
           "position": "WR",
           "status": "Questionable",
           "bodyPart": "Knee",
-          "side": null,
-          "returnDate": "2026-12-13"
+          "side": "Not Specified",
+          "returnDate": "2026-12-20"
         },
         {
           "athleteId": "4429148",
@@ -348,7 +342,7 @@
         "overUnder": 39.5
       },
       {
-        "capturedAt": "2026-12-14T04:24:52.950Z",
+        "capturedAt": "2026-12-14T09:39:32.354Z",
         "spread": -9.5,
         "spreadTeam": "SEA",
         "overUnder": 39.5
@@ -782,7 +776,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-14T04:24:52.950Z",
+    "asOf": "2026-12-14T09:39:32.353Z",
     "groups": [
       {
         "position": "offense",
@@ -918,7 +912,7 @@
             "name": "Jalen Milroe",
             "pos": "QB",
             "jersey": "6",
-            "age": 23,
+            "age": 24,
             "experience": 2,
             "starter": false
           },
@@ -1580,7 +1574,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-14T04:24:52.950Z",
+      "asOf": "2026-12-14T09:39:32.354Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -2028,7 +2022,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-14T04:24:53.435Z",
+    "asOf": "2026-12-14T09:39:32.762Z",
     "source": "sleeper",
     "report": [
       {
@@ -2210,7 +2204,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-14T04:24:55.839Z",
+    "asOf": "2026-12-14T09:39:33.488Z",
     "sgoEventId": "Z71YxYmGfRxijfBdUJWF",
     "espnEventId": "401873121",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2367,8 +2361,36 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-14T04:24:53.726Z",
+    "asOf": "2026-12-14T09:39:32.941Z",
     "items": [
+      {
+        "title": "Why Cooper Kupp’s tip drill catch vs. Giants was ruled a touchdown on replay review",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/182284/nfl-rules-why-seahawks-cooper-kupp-tip-drill-catch-was-ruled-touchdown-replay-review",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-14T07:27:29.000Z",
+        "description": "The Seattle Seahawks were in such a groove on offense against the New York Giants that even potentially catastrophic plays turned into gold. Case in point: Cooper Kupp turning a deflected ball at the line of scrimmage into a touchdown catch right before halftime. Officials initially ruled that Kupp did not establish possession in the […]"
+      },
+      {
+        "title": "Seahawks playoff picture: Seattle moves into No. 7 seed after epic Packers collapse",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-nfl-playoffs/182209/seahawks-playoff-picture-seattle-wild-card-nfc-standings-packers-loss",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-14T05:17:55.000Z",
+        "description": "The Seattle Seahawks trounced the New York Giants to maintain control of their playoff fate, but Week 14 gave them the ideal set of outcomes. While the Los Angeles Rams were predictably helpless against the San Francisco 49ers, the Seahawks needed the Green Bay Packers to also lose to the Buffalo Bills in order to […]"
+      },
+      {
+        "title": "Seahawks Defense Flexes Its Dominance With Six Sacks, Two Turnovers Against Giants",
+        "link": "https://www.seahawks.com/news/seahawks-defense-flexes-its-dominance-with-six-sacks-two-turnovers-against-giants",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-14T04:55:28.000Z",
+        "description": "The Seahawks defense shut out the New York Giants in the second half of Sunday’s game, the second straight game the unit has allowed zero points in the final two quarters."
+      },
+      {
+        "title": "Seahawks Dominate For Second Straight Week: 'That's What It's Supposed To Look Like'",
+        "link": "https://www.seahawks.com/news/seahawks-dominate-for-second-straight-week-that-s-what-it-s-supposed-to-look-like",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-14T04:49:01.000Z",
+        "description": "The Seahawks played a complete game in all three phases for the second straight week and are heading into the final month of the season with a lot of confidence."
+      },
       {
         "title": "Sam Darnold's 'Remarkable' Five-TD Performance Helps Lead Seahawks To 38-10 Win Over Giants",
         "link": "https://www.seahawks.com/news/sam-darnold-s-remarkable-five-td-performance-helps-lead-seahawks-to-38-10-win-over-giants",
@@ -2396,34 +2418,6 @@
         "source": "Seahawks.com",
         "publishedAt": "2026-12-14T02:56:51.000Z",
         "description": "Injury updates from the Seahawks’ Week 14 win over the Giants."
-      },
-      {
-        "title": "Winners and Losers from the Seahawks demolition of the Giants",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/182168/nfl-analysis-winners-and-losers-seahawks-vs-giants-sam-darnold-jaxon-smith-njigba",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-14T02:45:05.000Z",
-        "description": "Two straight weeks against NFC East foes, two straight weeks the Seattle Seahawks hold their opponents to 0 points after halftime. It was 36-10 against the Dallas Cowboys on Monday, and on Sunday it was 38-10 against the division-leading New York Giants. If you want to disregard the hammering of the very incompetent Cowboys, the […]"
-      },
-      {
-        "title": "Seahawks fan chat: Bills vs. Packers on ‘Sunday Night Football’ is big for Seahawks",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/182126/seahawks-fan-chat-bills-vs-packers-on-sunday-night-football-playoff-picture-nfc",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-14T00:45:00.000Z",
-        "description": "The Seattle Seahawks scored a big win over the New York Giants on Sunday afternoon, and now we wait for the final Week 14 piece of the NFC Wild Card story to be written on Sunday Night Football. If the Buffalo Bills beat the Green Bay Packers, the Seahawks will overtake the Packers in the […]"
-      },
-      {
-        "title": "Rapid Reactions: Passing Offense Explodes in Seahawks' 38-10 Win Over Giants",
-        "link": "https://www.seahawks.com/news/rapid-reactions-passing-offense-explodes-in-seahawks-38-10-win-over-giants",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-14T00:43:21.000Z",
-        "description": "The Seahawks were against dominant in all three phases to earn a second straight lopsided win over an NFC East opponent."
-      },
-      {
-        "title": "Full Highlights: Seahawks vs. Giants | 2026 Week 14",
-        "link": "https://www.seahawks.com/news/2026-week-14-seahawks-vs-giants-full-highlights",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-14T00:33:28.000Z",
-        "description": "Watch The Top Plays From Seattle's Week 14 Matchup With The New York Giants"
       }
     ]
   }
