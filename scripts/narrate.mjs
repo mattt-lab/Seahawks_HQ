@@ -232,21 +232,29 @@ function buildMatchupBlurbPrompt(facts, relevantNews) {
 }
 
 // max_tokens: 300 (the original value) truncated real responses mid-sentence -- confirmed live,
-// a newsBlurb regeneration cut off mid-word. Claude Opus 5 runs extended thinking by default (no
-// `thinking` param needed to enable it, unlike Opus 4.8/4.7), and those thinking tokens draw from
-// the same max_tokens budget as the visible text, so 300 left too little room once any real
-// thinking happened. effort: "low" is the right level for this file's tasks (phrasing 2-4 given
-// sentences from facts already selected elsewhere, not open-ended reasoning) -- keeps thinking
-// spend down without needing to disable it outright (which has its own failure modes on Opus 5).
+// a newsBlurb regeneration cut off mid-word. Claude Opus 5.5 always thinks (it can't be disabled,
+// so no `thinking` param is sent), and those thinking tokens draw from the same max_tokens budget
+// as the visible text, so 300 left too little room. effort: "low" is the right level for this
+// file's tasks (phrasing 2-4 given sentences from facts already selected elsewhere, not open-ended
+// reasoning); set it explicitly because Opus 5.5 otherwise defaults to "medium".
+//
+// fallbacks: "default" has the API retry a safety-classifier decline on another model. A refusal
+// that survives that returns null (any content is partial), so callers keep their deterministic text.
 async function withClaude(prompt) {
   const { default: Anthropic } = await import("@anthropic-ai/sdk");
   const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
-  const msg = await client.messages.create({
-    model: "claude-opus-5",
+  const msg = await client.beta.messages.create({
+    model: "claude-opus-5-5",
     max_tokens: 2048,
     output_config: { effort: "low" },
+    betas: ["server-side-fallback-2026-07-01"],
+    fallbacks: "default",
     messages: [{ role: "user", content: prompt }],
   });
+  if (msg.stop_reason === "refusal") {
+    console.error(`Claude declined (${msg.stop_details?.category ?? "no category"}), using fallback text.`);
+    return null;
+  }
   return msg.content.find((b) => b.type === "text")?.text?.trim() ?? null;
 }
 
