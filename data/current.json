@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 14,
-    "lastUpdated": "2026-12-14T09:39:32.354Z"
+    "lastUpdated": "2026-12-15T10:50:54.552Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-14T09:39:32.212Z",
+    "asOf": "2026-12-15T10:50:54.423Z",
     "entries": [
       {
         "teamId": "25",
@@ -196,8 +196,26 @@
           "athleteId": "4247808",
           "name": "Ty Okada",
           "position": "S",
-          "status": "Questionable",
+          "status": "Doubtful",
           "bodyPart": "Knee",
+          "side": "Not Specified",
+          "returnDate": "2026-12-19"
+        },
+        {
+          "athleteId": "4245171",
+          "name": "Abraham Lucas",
+          "position": "OT",
+          "status": "Out",
+          "bodyPart": "Ankle",
+          "side": "Not Specified",
+          "returnDate": "2026-12-19"
+        },
+        {
+          "athleteId": "4567222",
+          "name": "Nehemiah Pritchett",
+          "position": "CB",
+          "status": "Out",
+          "bodyPart": "Hamstring",
           "side": "Not Specified",
           "returnDate": "2026-12-19"
         },
@@ -211,15 +229,6 @@
           "returnDate": "2026-12-19"
         },
         {
-          "athleteId": "3059989",
-          "name": "Nick Mullens",
-          "position": "QB",
-          "status": "Out",
-          "bodyPart": "Coach's Decision",
-          "side": "Not Specified",
-          "returnDate": "2026-12-19"
-        },
-        {
           "athleteId": "3115312",
           "name": "Jarran Reed",
           "position": "DT",
@@ -227,18 +236,27 @@
           "bodyPart": "Toe",
           "side": "Not Specified",
           "returnDate": "2026-12-19"
-        },
-        {
-          "athleteId": "4567222",
-          "name": "Nehemiah Pritchett",
-          "position": "CB",
-          "status": "Out",
-          "bodyPart": "Hamstring",
-          "side": "Not Specified",
-          "returnDate": "2026-12-19"
         }
       ],
       "opponent": [
+        {
+          "athleteId": "4426489",
+          "name": "Bryan Hudson",
+          "position": "C",
+          "status": "Questionable",
+          "bodyPart": "Foot",
+          "side": "Not Specified",
+          "returnDate": "2026-12-20"
+        },
+        {
+          "athleteId": "4373809",
+          "name": "Jevon Holland",
+          "position": "S",
+          "status": "Questionable",
+          "bodyPart": "Shoulder - AC Joint",
+          "side": "Right",
+          "returnDate": "2026-12-20"
+        },
         {
           "athleteId": "4040655",
           "name": "Darnell Mooney",
@@ -249,40 +267,22 @@
           "returnDate": "2026-12-20"
         },
         {
-          "athleteId": "4429148",
-          "name": "Theo Johnson",
-          "position": "TE",
-          "status": "Out",
-          "bodyPart": "Coach's Decision",
+          "athleteId": "4036132",
+          "name": "Chauncey Golston",
+          "position": "DE",
+          "status": "Injured Reserve",
+          "bodyPart": "Neck",
           "side": "Not Specified",
-          "returnDate": "2026-12-20"
+          "returnDate": "2027-02-15"
         },
         {
-          "athleteId": "5144942",
-          "name": "CJ Okoye",
-          "position": "DT",
-          "status": "Out",
-          "bodyPart": "Coach's Decision",
-          "side": "Not Specified",
-          "returnDate": "2026-12-20"
-        },
-        {
-          "athleteId": "3049339",
-          "name": "Aaron Stinnie",
-          "position": "G",
-          "status": "Out",
-          "bodyPart": "Coach's Decision",
-          "side": "Not Specified",
-          "returnDate": "2026-12-20"
-        },
-        {
-          "athleteId": "4334405",
-          "name": "Tavierre Thomas",
-          "position": "S",
-          "status": "Out",
-          "bodyPart": "Coach's Decision",
-          "side": "Not Specified",
-          "returnDate": "2026-12-20"
+          "athleteId": "4689114",
+          "name": "Jaxson Dart",
+          "position": "QB",
+          "status": "Injured Reserve",
+          "bodyPart": "Knee - Meniscus",
+          "side": "Left",
+          "returnDate": "2027-02-15"
         }
       ]
     },
@@ -343,6 +343,12 @@
       },
       {
         "capturedAt": "2026-12-14T09:39:32.354Z",
+        "spread": -9.5,
+        "spreadTeam": "SEA",
+        "overUnder": 39.5
+      },
+      {
+        "capturedAt": "2026-12-15T10:50:54.552Z",
         "spread": -9.5,
         "spreadTeam": "SEA",
         "overUnder": 39.5
@@ -776,7 +782,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-14T09:39:32.353Z",
+    "asOf": "2026-12-15T10:50:54.551Z",
     "groups": [
       {
         "position": "offense",
@@ -1027,15 +1033,6 @@
             "jersey": "17",
             "age": 23,
             "experience": 4,
-            "starter": false
-          },
-          {
-            "id": "2094390",
-            "name": "Michael Dansby",
-            "pos": "CB",
-            "jersey": "37",
-            "age": 22,
-            "experience": 0,
             "starter": false
           },
           {
@@ -1445,6 +1442,15 @@
             "starter": false
           },
           {
+            "id": "2094390",
+            "name": "Michael Dansby",
+            "pos": "CB",
+            "jersey": "37",
+            "age": 22,
+            "experience": 0,
+            "starter": false
+          },
+          {
             "id": "5155179",
             "name": "Jacob De Jesus",
             "pos": "WR",
@@ -1574,7 +1580,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-14T09:39:32.354Z",
+      "asOf": "2026-12-15T10:50:54.551Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -2022,7 +2028,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-14T09:39:32.762Z",
+    "asOf": "2026-12-15T10:50:54.936Z",
     "source": "sleeper",
     "report": [
       {
@@ -2204,7 +2210,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-14T09:39:33.488Z",
+    "asOf": "2026-12-15T10:50:56.156Z",
     "sgoEventId": "Z71YxYmGfRxijfBdUJWF",
     "espnEventId": "401873121",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2361,63 +2367,63 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-14T09:39:32.941Z",
+    "asOf": "2026-12-15T10:50:55.638Z",
     "items": [
       {
-        "title": "Why Cooper Kupp’s tip drill catch vs. Giants was ruled a touchdown on replay review",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/182284/nfl-rules-why-seahawks-cooper-kupp-tip-drill-catch-was-ruled-touchdown-replay-review",
+        "title": "Enemy Reaction 2026: New York Giants (with bonus Packers and Rams meltdowns!)",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/182273/enemy-reaction-2026-new-york-giants-bonus-packers-rams-meltdowns",
         "source": "Field Gulls",
-        "publishedAt": "2026-12-14T07:27:29.000Z",
-        "description": "The Seattle Seahawks were in such a groove on offense against the New York Giants that even potentially catastrophic plays turned into gold. Case in point: Cooper Kupp turning a deflected ball at the line of scrimmage into a touchdown catch right before halftime. Officials initially ruled that Kupp did not establish possession in the […]"
+        "publishedAt": "2026-12-15T02:50:28.000Z",
+        "description": "The Seattle Seahawks hit the triple crown of preferred results on Sunday. Seattle wrecked the New York Giants at home to improve to 8-5, while the Los Angeles Rams simultaneously fell 27-12 to the NFC West champion San Francisco 49ers. On Sunday night, the Seahawks needed a Green Bay Packers loss at home to the […]"
       },
       {
-        "title": "Seahawks playoff picture: Seattle moves into No. 7 seed after epic Packers collapse",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-nfl-playoffs/182209/seahawks-playoff-picture-seattle-wild-card-nfc-standings-packers-loss",
+        "title": "Seahawks fan chat: Steelers vs. Jaguars on ‘Monday Night Football’",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/182363/seahawks-fan-chat-steelers-vs-jaguars-monday-night-football",
         "source": "Field Gulls",
-        "publishedAt": "2026-12-14T05:17:55.000Z",
-        "description": "The Seattle Seahawks trounced the New York Giants to maintain control of their playoff fate, but Week 14 gave them the ideal set of outcomes. While the Los Angeles Rams were predictably helpless against the San Francisco 49ers, the Seahawks needed the Green Bay Packers to also lose to the Buffalo Bills in order to […]"
+        "publishedAt": "2026-12-15T00:56:00.000Z",
+        "description": "Big one in the AFC between the 8-4 Pittsburgh Steelers and 8-4 Jacksonville Jaguars on a rainy, soggy night in Florida. If the Steelers win then they re-establish top spot in the AFC North, while the Jaguars basically have the AFC South locked up but they can all but clinch it with a win at […]"
       },
       {
-        "title": "Seahawks Defense Flexes Its Dominance With Six Sacks, Two Turnovers Against Giants",
-        "link": "https://www.seahawks.com/news/seahawks-defense-flexes-its-dominance-with-six-sacks-two-turnovers-against-giants",
+        "title": "Next Gen Stat Of The Week: Seahawks DT Leonard Williams Leads A Dominant Pass Rush",
+        "link": "https://www.seahawks.com/news/next-gen-stat-of-the-week-seahawks-dt-leonard-williams-leads-a-dominant-pass-rush",
         "source": "Seahawks.com",
-        "publishedAt": "2026-12-14T04:55:28.000Z",
-        "description": "The Seahawks defense shut out the New York Giants in the second half of Sunday’s game, the second straight game the unit has allowed zero points in the final two quarters."
+        "publishedAt": "2026-12-14T23:57:00.000Z",
+        "description": "Leonard Williams helped highlight a strong day from Seattle’s defensive front in a Week 14 win over the Giants."
       },
       {
-        "title": "Seahawks Dominate For Second Straight Week: 'That's What It's Supposed To Look Like'",
-        "link": "https://www.seahawks.com/news/seahawks-dominate-for-second-straight-week-that-s-what-it-s-supposed-to-look-like",
+        "title": "Jaxon Smith-Njigba Nominated For Air & Ground Player Of Week 14",
+        "link": "https://www.seahawks.com/news/jaxon-smith-njigba-nominated-for-air-ground-player-of-week-14",
         "source": "Seahawks.com",
-        "publishedAt": "2026-12-14T04:49:01.000Z",
-        "description": "The Seahawks played a complete game in all three phases for the second straight week and are heading into the final month of the season with a lot of confidence."
+        "publishedAt": "2026-12-14T22:37:01.000Z",
+        "description": "Receiver Jaxon Smith-Njigba nominated for Air & Ground Player of the Week for his performance in Seattle’s Week 14 win over the New York Giants."
       },
       {
-        "title": "Sam Darnold's 'Remarkable' Five-TD Performance Helps Lead Seahawks To 38-10 Win Over Giants",
-        "link": "https://www.seahawks.com/news/sam-darnold-s-remarkable-five-td-performance-helps-lead-seahawks-to-38-10-win-over-giants",
+        "title": "12 Numbers Of Note From Seahawks' Week 14 Win Over Giants",
+        "link": "https://www.seahawks.com/news/12-numbers-of-note-from-the-seahawks-week-14-win-over-the-giants",
         "source": "Seahawks.com",
-        "publishedAt": "2026-12-14T04:13:55.000Z",
-        "description": "Quarterback Sam Darnold played his best game of the season to help lead the Seahawks to a lopsided win over the New York Giants."
+        "publishedAt": "2026-12-14T22:35:52.000Z",
+        "description": "Twelve numbers that help tell the story of Sunday’s dominant win over the Giants."
       },
       {
-        "title": "'MVP' Chants Echo Inside Lumen Field As Jaxon Smith-Njigba Delivers Another Monster Performance",
-        "link": "https://www.seahawks.com/news/mvp-chants-echo-inside-lumen-field-as-jaxon-smith-njigba-delivers-another-monster-performance",
+        "title": "Seahawks Get Good News On Ty Okada's Knee Injury",
+        "link": "https://www.seahawks.com/news/seahawks-get-good-news-on-ty-okada-s-knee-injury",
         "source": "Seahawks.com",
-        "publishedAt": "2026-12-14T04:13:34.000Z",
-        "description": "Seahawks receiver Jaxon Smith-Njigba had a monstrous second-half performance in Sunday’s win."
+        "publishedAt": "2026-12-14T19:03:16.000Z",
+        "description": "A day after Ty Okada suffered a knee injury in Seattle’s win over the Giants, head coach Mike Macdonald provided a positive update on the starting safety."
       },
       {
-        "title": "Seattle's Special Teams Unit Made 'Big-Time Plays' In Week 14 Victory Over Giants",
-        "link": "https://www.seahawks.com/news/seattle-s-special-teams-unit-made-big-time-plays-in-week-14-victory-over-giants",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-14T03:36:38.000Z",
-        "description": "The Seahawks’ special teams unit made a handful; of plays on Sunday that helped Seattle to a dominant win."
+        "title": "Ty Okada injury update: Seahawks get ‘really great news’ on starting safety",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-injury-report/182329/ty-okada-injury-update-seahawks-starting-safety-return-timeline-nfl-news",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-14T18:49:04.000Z",
+        "description": "The worst case scenario occurred for the Seattle Seahawks when starting safety Ty Okada was forced to leave Sunday’s game against the New York Giants with a lower body injury, although it may not be as severe as initially expected. Okada is expected to miss time with the knee injury he suffered in the Seahawks’ […]"
       },
       {
-        "title": "'Unsung Hero' Ty Okada Injures Knee In Seahawks' Week 14 Win Over Giants",
-        "link": "https://www.seahawks.com/news/unsung-hero-ty-okada-injures-knee-in-seahawks-week-14-win-over-giants",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-14T02:56:51.000Z",
-        "description": "Injury updates from the Seahawks’ Week 14 win over the Giants."
+        "title": "Bobby Wagner joins 2,000-tackle club in Detroit Lions debut, has key tackle on own teammate",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-news/182238/seahawks-legend-bobby-wagner-joins-2000-tackle-club-detroit-lions-debut-tackle-chuck-clark",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-14T17:00:00.000Z",
+        "description": "It took Bobby Wagner a week to get on the field for the Detroit Lions after signing with the team in early December but once he suited up, it didn’t take him long to get in the history books. In Wagner’s Lions debut, he made an immediate impact, notching three tackles across his first five […]"
       }
     ]
   }
