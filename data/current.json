@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 14,
-    "lastUpdated": "2026-12-15T10:50:54.552Z"
+    "lastUpdated": "2026-12-15T15:39:11.737Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-15T10:50:54.423Z",
+    "asOf": "2026-12-15T15:39:11.252Z",
     "entries": [
       {
         "teamId": "25",
@@ -101,7 +101,7 @@
     "weather": null,
     "broadcast": null,
     "odds": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "spread": -9.5,
       "spreadTeam": "SEA",
       "details": "SEA -9.5",
@@ -193,6 +193,33 @@
     "injuries": {
       "sea": [
         {
+          "athleteId": "4567222",
+          "name": "Nehemiah Pritchett",
+          "position": "CB",
+          "status": "Questionable",
+          "bodyPart": "Hamstring",
+          "side": "Not Specified",
+          "returnDate": "2026-12-19"
+        },
+        {
+          "athleteId": "3115312",
+          "name": "Jarran Reed",
+          "position": "DT",
+          "status": "Questionable",
+          "bodyPart": "Toe",
+          "side": "Not Specified",
+          "returnDate": "2026-12-19"
+        },
+        {
+          "athleteId": "4245171",
+          "name": "Abraham Lucas",
+          "position": "OT",
+          "status": "Questionable",
+          "bodyPart": "Ankle",
+          "side": "Not Specified",
+          "returnDate": "2026-12-19"
+        },
+        {
           "athleteId": "4247808",
           "name": "Ty Okada",
           "position": "S",
@@ -202,38 +229,11 @@
           "returnDate": "2026-12-19"
         },
         {
-          "athleteId": "4245171",
-          "name": "Abraham Lucas",
-          "position": "OT",
-          "status": "Out",
-          "bodyPart": "Ankle",
-          "side": "Not Specified",
-          "returnDate": "2026-12-19"
-        },
-        {
-          "athleteId": "4567222",
-          "name": "Nehemiah Pritchett",
-          "position": "CB",
-          "status": "Out",
-          "bodyPart": "Hamstring",
-          "side": "Not Specified",
-          "returnDate": "2026-12-19"
-        },
-        {
           "athleteId": "3929636",
           "name": "Irv Charles",
           "position": "WR",
           "status": "Questionable",
           "bodyPart": "Concussion",
-          "side": "Not Specified",
-          "returnDate": "2026-12-19"
-        },
-        {
-          "athleteId": "3115312",
-          "name": "Jarran Reed",
-          "position": "DT",
-          "status": "Out",
-          "bodyPart": "Toe",
           "side": "Not Specified",
           "returnDate": "2026-12-19"
         }
@@ -348,7 +348,7 @@
         "overUnder": 39.5
       },
       {
-        "capturedAt": "2026-12-15T10:50:54.552Z",
+        "capturedAt": "2026-12-15T15:39:11.737Z",
         "spread": -9.5,
         "spreadTeam": "SEA",
         "overUnder": 39.5
@@ -782,7 +782,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-15T10:50:54.551Z",
+    "asOf": "2026-12-15T15:39:11.737Z",
     "groups": [
       {
         "position": "offense",
@@ -1580,7 +1580,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-15T10:50:54.551Z",
+      "asOf": "2026-12-15T15:39:11.737Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -2028,7 +2028,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-15T10:50:54.936Z",
+    "asOf": "2026-12-15T15:39:12.125Z",
     "source": "sleeper",
     "report": [
       {
@@ -2210,7 +2210,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-15T10:50:56.156Z",
+    "asOf": "2026-12-15T15:39:12.975Z",
     "sgoEventId": "Z71YxYmGfRxijfBdUJWF",
     "espnEventId": "401873121",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2367,8 +2367,22 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-15T10:50:55.638Z",
+    "asOf": "2026-12-15T15:39:12.413Z",
     "items": [
+      {
+        "title": "Snap Reactions: Seahawks rookie Michael Dansby gets first career snaps in blowout vs. Giants",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/182300/snap-reactions-seahawks-rookie-michael-dansby-gets-first-career-snaps-blowout",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-15T15:00:00.000Z",
+        "description": "It took until Week 14, but following the Seattle Seahawks domination of the New York Giants, Mike Macdonald’s team is currently holds the seventh and final playoff spot heading into the final four weeks of the season. With that in mind, Sam Darnold and company may finally have the offense humming, as after scoring a […]"
+      },
+      {
+        "title": "Seahawks News: Mike Morris is emerging finally for Seahawks",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-news/182411/seahawks-news-mike-morris-is-emerging-finally-for-seahawks",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-15T14:20:22.000Z",
+        "description": "In Today’s Links: the Dark Side getting it done without a DPOY, another look back at the Seattle Seahawks resounding victory over the New York Giants, playoff predictors, special teams is shaping up nicely, injury updates and a bit more. It seems as if Mike Morris is finally reaching his potential. Whether injury or performance, […]"
+      },
       {
         "title": "Enemy Reaction 2026: New York Giants (with bonus Packers and Rams meltdowns!)",
         "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/182273/enemy-reaction-2026-new-york-giants-bonus-packers-rams-meltdowns",
@@ -2410,20 +2424,6 @@
         "source": "Seahawks.com",
         "publishedAt": "2026-12-14T19:03:16.000Z",
         "description": "A day after Ty Okada suffered a knee injury in Seattle’s win over the Giants, head coach Mike Macdonald provided a positive update on the starting safety."
-      },
-      {
-        "title": "Ty Okada injury update: Seahawks get ‘really great news’ on starting safety",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-injury-report/182329/ty-okada-injury-update-seahawks-starting-safety-return-timeline-nfl-news",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-14T18:49:04.000Z",
-        "description": "The worst case scenario occurred for the Seattle Seahawks when starting safety Ty Okada was forced to leave Sunday’s game against the New York Giants with a lower body injury, although it may not be as severe as initially expected. Okada is expected to miss time with the knee injury he suffered in the Seahawks’ […]"
-      },
-      {
-        "title": "Bobby Wagner joins 2,000-tackle club in Detroit Lions debut, has key tackle on own teammate",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-news/182238/seahawks-legend-bobby-wagner-joins-2000-tackle-club-detroit-lions-debut-tackle-chuck-clark",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-14T17:00:00.000Z",
-        "description": "It took Bobby Wagner a week to get on the field for the Detroit Lions after signing with the team in early December but once he suited up, it didn’t take him long to get in the history books. In Wagner’s Lions debut, he made an immediate impact, notching three tackles across his first five […]"
       }
     ]
   }
