@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 15,
-    "lastUpdated": "2026-12-16T06:35:27.053Z"
+    "lastUpdated": "2026-12-16T09:36:22.609Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-16T06:35:26.936Z",
+    "asOf": "2026-12-16T09:36:22.487Z",
     "entries": [
       {
         "teamId": "25",
@@ -237,15 +237,15 @@
     },
     "whatToWatch": [
       {
-        "text": "Seattle's defense travels well: holding opponents to just 16.5 points per game and racking up 2.8 sacks a night, this unit heads into Philly ready to make life miserable in a game with a low 39.5 over/under.",
+        "text": "Seattle's defense travels to Philly allowing just 16.5 points per game and racking up 2.8 sacks a game, and with the total set at a low 39.5, this one could be a grind where the pass rush decides it.",
         "blurbSource": "llm"
       },
       {
-        "text": "Vegas believes: the 8-5 Seahawks are 11.5-point favorites on the road, and they face an Eagles defense that's giving up 26.2 points per game, a real chance for the offense to feast.",
+        "text": "The Hawks (8-5, riding a two-game streak) are 11.5-point favorites on the road against an Eagles defense giving up 26.2 points per game, so there's a real chance to put up points and make a statement in Philly.",
         "blurbSource": "llm"
       },
       {
-        "text": "Keep an eye on the injury report: nobody's ruled out, but Abraham Lucas, Jarran Reed and DeMarcus Lawrence are among five questionable, while Philly is sweating Dallas Goedert and Jonathan Jones, so getting the big guys up front healthy could swing this one.",
+        "text": "Keep an eye on the injury report: Abraham Lucas, Jarran Reed and DeMarcus Lawrence are among five Seahawks listed as questionable, while Philly has Dallas Goedert and Jonathan Jones on its report, and whoever gets their guys suited up gains a big edge.",
         "blurbSource": "llm"
       }
     ],
@@ -259,7 +259,7 @@
     },
     "oddsHistory": [
       {
-        "capturedAt": "2026-12-16T06:35:27.053Z",
+        "capturedAt": "2026-12-16T09:36:22.609Z",
         "spread": 11.5,
         "spreadTeam": "SEA",
         "overUnder": 39.5
@@ -693,7 +693,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-16T06:35:27.053Z",
+    "asOf": "2026-12-16T09:36:22.609Z",
     "groups": [
       {
         "position": "offense",
@@ -1491,7 +1491,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-16T06:35:27.053Z",
+      "asOf": "2026-12-16T09:36:22.609Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -1939,7 +1939,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-16T06:35:27.532Z",
+    "asOf": "2026-12-16T09:36:23.099Z",
     "source": "sleeper",
     "report": [
       {
@@ -1954,16 +1954,8 @@
         "playerId": "3220",
         "name": "Jarran Reed",
         "position": "DT",
-        "status": "Out",
+        "status": "Questionable",
         "bodyPart": "Toe",
-        "notes": null
-      },
-      {
-        "playerId": "4464",
-        "name": "Nick Mullens",
-        "position": "QB",
-        "status": "Out",
-        "bodyPart": "Coach's Decision",
         "notes": null
       },
       {
@@ -1986,7 +1978,7 @@
         "playerId": "8457",
         "name": "Abraham Lucas",
         "position": "OL",
-        "status": "Out",
+        "status": "Questionable",
         "bodyPart": "Ankle",
         "notes": "Sprain"
       },
@@ -2050,7 +2042,7 @@
         "playerId": "11753",
         "name": "Nehemiah Pritchett",
         "position": "CB",
-        "status": "Out",
+        "status": "Questionable",
         "bodyPart": "Hamstring",
         "notes": null
       },
@@ -2076,14 +2068,6 @@
         "position": "RB",
         "status": "IR",
         "bodyPart": "Undisclosed",
-        "notes": null
-      },
-      {
-        "playerId": "12686",
-        "name": "Chase Lundt",
-        "position": "OL",
-        "status": "Out",
-        "bodyPart": "Coach's Decision",
         "notes": null
       },
       {
@@ -2133,19 +2117,11 @@
         "status": "IR",
         "bodyPart": "Ankle",
         "notes": "Fracture"
-      },
-      {
-        "playerId": "13563",
-        "name": "Deven Eastern",
-        "position": "DT",
-        "status": "Out",
-        "bodyPart": "Coach's Decision",
-        "notes": null
       }
     ]
   },
   "predictor": {
-    "asOf": "2026-12-16T06:35:29.859Z",
+    "asOf": "2026-12-16T09:36:23.801Z",
     "sgoEventId": "5n6H9sqXEtfkdeYAH8fP",
     "espnEventId": "401873125",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2340,8 +2316,8 @@
         "line": "123.5",
         "openLine": "114.5",
         "bookmaker": "draftkings",
-        "overOdds": "-112",
-        "underOdds": "-115",
+        "overOdds": "-115",
+        "underOdds": "-112",
         "insight": "Sam Darnold's first-half passing yards line has climbed from 114.5 to 123.5 at DraftKings with near-even juice on both sides (-112 over, -115 under), and while Seattle is listed at -11.5 against a Philadelphia defense allowing about 26 points per game in a low 39.5-point total, there's no player trend data here to suggest a real edge either way.",
         "blurbSource": "llm"
       },
@@ -2385,8 +2361,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+106",
-        "underOdds": "-140",
+        "overOdds": "+104",
+        "underOdds": "-138",
         "insight": "FanDuel's line on AJ Barner's 1st-quarter receiving yards sits at 0.5 (unchanged since open), with the under at -140 and the over at +106, so the book leans toward him not recording a first-quarter catch in a low-total (39.5) game against Philadelphia, but there's no player trend data here to show whether that lean is right or wrong.",
         "blurbSource": "llm"
       },
@@ -2457,7 +2433,7 @@
         "betTypeID": "ou",
         "marketName": "Dallas Goedert Receiving Yards",
         "side": "opponent",
-        "line": "23.5",
+        "line": "22.5",
         "openLine": "25.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -2472,11 +2448,11 @@
         "betTypeID": "ou",
         "marketName": "DeVonta Smith 1st Half Receiving Yards",
         "side": "opponent",
-        "line": "22.5",
+        "line": "21.5",
         "openLine": "19.5",
         "bookmaker": "draftkings",
-        "overOdds": "-110",
-        "underOdds": "-118",
+        "overOdds": "-118",
+        "underOdds": "-110",
         "insight": "DeVonta Smith's first-half receiving yards line has climbed from 19.5 to 22.5 on DraftKings (Over -110, Under -118) with the Eagles as 11.5-point underdogs in a low 39.5-point game, but there's no actual trend data on Smith here, so there's no real edge to point to either way.",
         "blurbSource": "llm"
       },
@@ -2532,7 +2508,7 @@
         "betTypeID": "ou",
         "marketName": "Makai Lemon 1st Half Receiving Yards",
         "side": "opponent",
-        "line": "11.5",
+        "line": "10.5",
         "openLine": "11.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -2862,7 +2838,7 @@
         "betTypeID": "ou",
         "marketName": "Emanuel Wilson Receiving Yards",
         "side": "sea",
-        "line": "0.5",
+        "line": "1.5",
         "openLine": "0.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -3338,10 +3314,10 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-16T06:35:27.797Z",
+    "asOf": "2026-12-16T09:36:23.384Z",
     "items": [
       {
-        "title": "Week 15 Injury Report Seahawks at Eagles",
+        "title": "Week 15 Injury Report: Seahawks at Eagles",
         "link": "https://www.seahawks.com/news/week-15-injury-report-seahawks-at-eagles",
         "source": "Seahawks.com",
         "publishedAt": "2026-12-16T02:37:09.000Z",
