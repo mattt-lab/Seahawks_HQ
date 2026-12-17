@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 15,
-    "lastUpdated": "2026-12-16T21:46:37.123Z"
+    "lastUpdated": "2026-12-17T01:53:55.470Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-16T21:46:36.617Z",
+    "asOf": "2026-12-17T01:53:55.047Z",
     "entries": [
       {
         "teamId": "25",
@@ -101,7 +101,7 @@
     "weather": {
       "tempF": 41,
       "precipPercent": 0,
-      "windMph": 4,
+      "windMph": 5,
       "condition": "Overcast",
       "forecastFor": "2026-12-19T17:00"
     },
@@ -113,7 +113,7 @@
       "details": "SEA -11.5",
       "overUnder": 39.5,
       "moneyline": {
-        "sea": -630,
+        "sea": -640,
         "opp": 466
       }
     },
@@ -134,20 +134,11 @@
     "injuries": {
       "sea": [
         {
-          "athleteId": "4245171",
-          "name": "Abraham Lucas",
-          "position": "OT",
+          "athleteId": "3929636",
+          "name": "Irv Charles",
+          "position": "WR",
           "status": "Questionable",
-          "bodyPart": "Ankle",
-          "side": "Not Specified",
-          "returnDate": "2026-12-19"
-        },
-        {
-          "athleteId": "3115312",
-          "name": "Jarran Reed",
-          "position": "DT",
-          "status": "Questionable",
-          "bodyPart": "Toe",
+          "bodyPart": "Concussion",
           "side": "Not Specified",
           "returnDate": "2026-12-19"
         },
@@ -161,15 +152,6 @@
           "returnDate": "2026-12-19"
         },
         {
-          "athleteId": "3929636",
-          "name": "Irv Charles",
-          "position": "WR",
-          "status": "Questionable",
-          "bodyPart": "Concussion",
-          "side": "Not Specified",
-          "returnDate": "2026-12-19"
-        },
-        {
           "athleteId": "3129308",
           "name": "Quenton Nelson",
           "position": "G",
@@ -177,25 +159,34 @@
           "bodyPart": "Knee",
           "side": null,
           "returnDate": "2026-12-19"
+        },
+        {
+          "athleteId": "4247808",
+          "name": "Ty Okada",
+          "position": "S",
+          "status": "Out",
+          "bodyPart": "Knee",
+          "side": "Not Specified",
+          "returnDate": "2026-12-25"
+        },
+        {
+          "athleteId": "4567222",
+          "name": "Nehemiah Pritchett",
+          "position": "CB",
+          "status": "Questionable",
+          "bodyPart": "Hamstring",
+          "side": "Not Specified",
+          "returnDate": "2026-12-19"
         }
       ],
       "opponent": [
         {
-          "athleteId": "3121023",
-          "name": "Dallas Goedert",
-          "position": "TE",
-          "status": "Questionable",
-          "bodyPart": "Shoulder",
-          "side": "Right",
-          "returnDate": "2026-12-19"
-        },
-        {
-          "athleteId": "2971027",
-          "name": "Jonathan Jones",
+          "athleteId": "4245185",
+          "name": "Riq Woolen",
           "position": "CB",
           "status": "Questionable",
-          "bodyPart": "Ankle",
-          "side": "Right",
+          "bodyPart": "Quadriceps",
+          "side": "Not Specified",
           "returnDate": "2026-12-19"
         },
         {
@@ -204,6 +195,15 @@
           "position": "DT",
           "status": "Questionable",
           "bodyPart": "Neck",
+          "side": null,
+          "returnDate": "2026-12-19"
+        },
+        {
+          "athleteId": "4685287",
+          "name": "Jihaad Campbell",
+          "position": "LB",
+          "status": "Questionable",
+          "bodyPart": "Knee",
           "side": null,
           "returnDate": "2026-12-19"
         },
@@ -217,9 +217,9 @@
           "returnDate": "2026-12-19"
         },
         {
-          "athleteId": "4685287",
-          "name": "Jihaad Campbell",
-          "position": "LB",
+          "athleteId": "4715355",
+          "name": "Darius Cooper",
+          "position": "WR",
           "status": "Questionable",
           "bodyPart": "Knee",
           "side": null,
@@ -237,15 +237,15 @@
     },
     "whatToWatch": [
       {
-        "text": "Seattle's defense has allowed just 16.5 points per game and averages 2.8 sacks, so with a 39.5 over/under, expect a low-scoring street fight where this unit can take over in Philly.",
+        "text": "Seattle's defense has been a brick wall, allowing just 16.5 points per game while racking up nearly 2.8 sacks a game. With the total set at a low 39.5, expect a grind in Philly where the pass rush could decide it.",
         "blurbSource": "llm"
       },
       {
-        "text": "The 8-5 Seahawks roll in on a two-game streak as 11.5-point road favorites against an Eagles defense giving up 26.2 points per game, a real chance for the offense to put up points and keep the momentum rolling.",
+        "text": "Vegas has the 8-5 Seahawks as 11.5-point favorites on the road, and it's easy to see why: the Eagles are giving up over 26 points per game. Seattle's offense should have chances to put up points and extend its two-game streak.",
         "blurbSource": "llm"
       },
       {
-        "text": "Watch the injury report: Abraham Lucas, Jarran Reed and DeMarcus Lawrence are among five Seahawks listed questionable, while Philly has Dallas Goedert and Jonathan Jones in the same boat, so who suits up could swing this one.",
+        "text": "Keep an eye on the injury report. Seattle has one player out and four questionable, with Irv Charles, DeMarcus Lawrence and Quenton Nelson among the names listed. Philly has no one ruled out but lists Riq Woolen and Jalen Carter, so who actually suits up could shape the matchups up front and in the secondary.",
         "blurbSource": "llm"
       }
     ],
@@ -260,6 +260,12 @@
     "oddsHistory": [
       {
         "capturedAt": "2026-12-16T21:46:37.123Z",
+        "spread": 11.5,
+        "spreadTeam": "SEA",
+        "overUnder": 39.5
+      },
+      {
+        "capturedAt": "2026-12-17T01:53:55.470Z",
         "spread": 11.5,
         "spreadTeam": "SEA",
         "overUnder": 39.5
@@ -693,7 +699,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-16T21:46:37.123Z",
+    "asOf": "2026-12-17T01:53:55.470Z",
     "groups": [
       {
         "position": "offense",
@@ -1491,7 +1497,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-16T21:46:37.123Z",
+      "asOf": "2026-12-17T01:53:55.470Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -1939,7 +1945,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-16T21:46:37.580Z",
+    "asOf": "2026-12-17T01:53:55.876Z",
     "source": "sleeper",
     "report": [
       {
@@ -1948,14 +1954,6 @@
         "position": "DE",
         "status": "Questionable",
         "bodyPart": "Shoulder",
-        "notes": null
-      },
-      {
-        "playerId": "3220",
-        "name": "Jarran Reed",
-        "position": "DT",
-        "status": "Questionable",
-        "bodyPart": "Toe",
         "notes": null
       },
       {
@@ -1973,22 +1971,6 @@
         "status": "IR",
         "bodyPart": "Elbow",
         "notes": "Tendinitis"
-      },
-      {
-        "playerId": "8457",
-        "name": "Abraham Lucas",
-        "position": "OL",
-        "status": "Questionable",
-        "bodyPart": "Ankle",
-        "notes": "Sprain"
-      },
-      {
-        "playerId": "8676",
-        "name": "Rashid Shaheed",
-        "position": "WR",
-        "status": "Questionable",
-        "bodyPart": "Ankle",
-        "notes": null
       },
       {
         "playerId": "8861",
@@ -2121,7 +2103,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-16T21:46:38.521Z",
+    "asOf": "2026-12-17T01:53:56.707Z",
     "sgoEventId": "5n6H9sqXEtfkdeYAH8fP",
     "espnEventId": "401873125",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2286,8 +2268,8 @@
         "line": "74.5",
         "openLine": "78.5",
         "bookmaker": "draftkings",
-        "overOdds": "-115",
-        "underOdds": "-112",
+        "overOdds": "-112",
+        "underOdds": "-116",
         "insight": "Joe Milton III's first-half passing yards line has dipped from 78.5 to 75.5 at DraftKings with nearly even juice on both sides (-113 over / -114 under), and with no player trend data provided, there's no real edge to point to here, just a market that has moved slightly down in a game with a low 39.5 total and an 11.5-point spread.",
         "blurbSource": "llm"
       },
@@ -2748,11 +2730,11 @@
         "betTypeID": "ou",
         "marketName": "Saquon Barkley 1st Half Rushing Yards",
         "side": "opponent",
-        "line": "28.5",
+        "line": "27.5",
         "openLine": "21.5",
         "bookmaker": "draftkings",
-        "overOdds": "-114",
-        "underOdds": "-113",
+        "overOdds": "-117",
+        "underOdds": "-111",
         "insight": "Saquon Barkley's first-half rushing line has climbed from 21.5 to 28.5 at DraftKings, with the over slightly pricier (-118 vs. -109), but there's no player trend data here to say whether that move is justified; the only context is that the Eagles are 11.5-point underdogs against a Seattle defense allowing about 16.5 points per game.",
         "blurbSource": "llm"
       },
@@ -2853,7 +2835,7 @@
         "betTypeID": "ou",
         "marketName": "Emanuel Wilson 1st Half Rushing Yards",
         "side": "sea",
-        "line": "13.5",
+        "line": "12.5",
         "openLine": "7.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -3438,7 +3420,7 @@
         "betTypeID": "ou",
         "marketName": "Darius Cooper 1st Half Receiving Yards",
         "side": "opponent",
-        "line": "4.5",
+        "line": "5.5",
         "openLine": "4.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -3614,8 +3596,43 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-16T21:46:37.861Z",
+    "asOf": "2026-12-17T01:53:56.299Z",
     "items": [
+      {
+        "title": "Quenton Nelson's Impact Being Felt On Seahawks' Offensive Line After Consecutive Games",
+        "link": "https://www.seahawks.com/news/quenton-nelson-s-impact-being-felt-on-seahawks-offensive-line-after-consecutive-games",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-17T00:56:57.000Z",
+        "description": "Since returning from injury, Seahawks left guard Quenton Nelson has made a “significant contribution” to Seattle’s offensive line play."
+      },
+      {
+        "title": "Seahawks-Eagles Wednesday injury report: Abe Lucas, Jarran Reed take big steps toward return",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-injury-report/182506/seahawks-eagles-wednesday-injury-report-abe-lucas-jarran-reed-big-steps-toward-return",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-17T00:55:53.000Z",
+        "description": "It’s a much better looking Week 15 injury report for the Seattle Seahawks on Wednesday than we saw on Tuesday. Rashid Shaheed, Jarran Reed, and Abe Lucas were all notable full participants after either being limited or non-participants in Tuesday’s walkthrough. Reed and Lucas have both been out for the past three weeks with their […]"
+      },
+      {
+        "title": "Week 15 Injury Report: Seahawks at Eagles",
+        "link": "https://www.seahawks.com/news/week-15-injury-report-seahawks-at-eagles",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-17T00:25:00.000Z",
+        "description": "Official practice designations going into the Seahawks’ Week 15 game at Philadelphia."
+      },
+      {
+        "title": "Seahawks Mailbag: Playoff Picture, Jaxon Smith-Njigba's Record-Pacing Season & More",
+        "link": "https://www.seahawks.com/news/seahawks-mailbag-playoff-picture-jaxon-smith-njigba-s-record-pacing-season-more",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-17T00:06:39.000Z",
+        "description": "You had Seahawks questions; we have answers."
+      },
+      {
+        "title": "Seahawks To Wear White And College Navy Uniform Combination vs. Philadelphia Eagles",
+        "link": "https://www.seahawks.com/news/seahawks-to-wear-white-and-college-navy-uniform-combination-vs-philadelphia-eagles",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-16T22:30:15.000Z",
+        "description": "The Seahawks will wear their white jerseys and college navy pants in Week 15"
+      },
       {
         "title": "The Seahawks offense has turned it around on 3rd down",
         "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/182489/seahawks-offense-has-turned-it-around-3rd-down-nfl-news",
@@ -3636,41 +3653,6 @@
         "source": "Seahawks.com",
         "publishedAt": "2026-12-16T17:53:43.000Z",
         "description": "Time, TV, radio, live stream, and everything else you need to know to follow the Week 15 action vs. the Philadelphia Eagles at Lincoln Financial Field."
-      },
-      {
-        "title": "Seahawks WR Irvin Charles Named NFC Special Teams Player Of The Week",
-        "link": "https://www.seahawks.com/news/seahawks-wr-irvin-charles-named-nfc-special-teams-player-of-the-week",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-16T17:00:01.000Z",
-        "description": "Irvin Charles was named NFC Special Teams Player of the Week after blocking a punt in the Seahawks’ Week 14 win over the Giants."
-      },
-      {
-        "title": "Seahawks Week 15 national power rankings: Seattle becoming the team nobody wants to face",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-power-rankings/182467/seahawks-week-15-national-power-rankings-seattle-becoming-team-nobody-wants-to-face",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-16T15:00:00.000Z",
-        "description": "Entering Week 14, the Seattle Seahawks started to get back into the good graces of the national media. Will those good graces continue after defeating an even stronger New York Giants team in dominant fashion? Let’s take a look at five national media sites (NFL.com, CBS Sports, Bleacher Report (B/R), Pro Football Talk (PFT), and […]"
-      },
-      {
-        "title": "Seahawks News: Devon Witherspoon having himself an All-Pro 2026 season",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-news/182475/seahawks-news-devon-witherspoon-having-himself-an-all-pro-2026-season",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-16T14:18:21.000Z",
-        "description": "In Today’s Links: feeling better about letting Kenneth Walker III go, stats proving this season’s version of the Dark Side is better than last year, injury updates, a look back at last weekend and a look forward to this weekend, and much more from the orbit of our Seattle Seahawks. Once again, Devon Witherspoon is […]"
-      },
-      {
-        "title": "Week 15 Injury Report: Seahawks at Eagles",
-        "link": "https://www.seahawks.com/news/week-15-injury-report-seahawks-at-eagles",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-16T02:37:09.000Z",
-        "description": "Official practice designations going into the Seahawks’ Week 15 game at Philadelphia."
-      },
-      {
-        "title": "Seahawks-Eagles Tuesday injury report: Abraham Lucas limited, Rashid Shaheed sits walkthrough",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-news/182459/seahawks-eagles-tuesday-injury-report-abraham-lucas-limited-rashid-shaheed-sits-nfl-news",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-16T02:36:44.000Z",
-        "description": "The Seattle Seahawks have another short week with a Saturday matchup on the road against the Philadelphia Eagles. With one less day to prepare, the practice schedule is compressed with Tuesday’s practice conducted as a walkthrough. As such, the practice participation designations are an estimation. There was a bit of good news with both Abraham […]"
       }
     ]
   }
