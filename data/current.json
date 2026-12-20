@@ -8,11 +8,11 @@
   },
   "record": {
     "overall": {
-      "wins": 8,
+      "wins": 9,
       "losses": 5,
       "ties": 0,
       "winPercent": 0.6153846,
-      "streak": 2,
+      "streak": 3,
       "pointDifferential": 99,
       "playoffSeed": 7,
       "avgPointsAgainst": 16.538462,
@@ -228,9 +228,9 @@
       ]
     },
     "live": {
-      "status": "in_progress",
-      "awayScore": null,
-      "homeScore": null,
+      "status": "final",
+      "awayScore": 25,
+      "homeScore": 17,
       "period": null,
       "clock": null,
       "winProbability": null
@@ -2573,7 +2573,7 @@
     ],
     "atsRecord": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "pushes": 2
     },
     "atsHistory": [
@@ -2719,6 +2719,17 @@
         "oppScore": 10,
         "result": "cover",
         "detectedAt": "2026-12-14T04:24:52.951Z"
+      },
+      {
+        "eventId": "401873125",
+        "week": 15,
+        "opponent": "PHI",
+        "closingSpread": 11.5,
+        "closingSpreadTeam": "SEA",
+        "seaScore": 25,
+        "oppScore": 17,
+        "result": "no-cover",
+        "detectedAt": "2026-12-20T02:11:29.259Z"
       }
     ]
   },
