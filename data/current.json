@@ -4,19 +4,19 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 15,
-    "lastUpdated": "2026-12-19T23:58:43.847Z"
+    "lastUpdated": "2026-12-20T17:47:52.693Z"
   },
   "record": {
     "overall": {
       "wins": 9,
       "losses": 5,
       "ties": 0,
-      "winPercent": 0.6153846,
+      "winPercent": 0.6428571,
       "streak": 3,
-      "pointDifferential": 99,
+      "pointDifferential": 107,
       "playoffSeed": 7,
-      "avgPointsAgainst": 16.538462,
-      "avgPointsFor": 24.153847
+      "avgPointsAgainst": 16.571428,
+      "avgPointsFor": 24.214285
     },
     "home": {
       "wins": 6,
@@ -24,7 +24,7 @@
       "ties": 0
     },
     "road": {
-      "wins": 2,
+      "wins": 3,
       "losses": 3,
       "ties": 0
     }
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-19T23:58:43.113Z",
+    "asOf": "2026-12-20T17:47:52.489Z",
     "entries": [
       {
         "teamId": "25",
@@ -48,13 +48,13 @@
       {
         "teamId": "26",
         "abbr": "SEA",
-        "wins": 8,
+        "wins": 9,
         "losses": 5,
         "ties": 0,
-        "winPercent": 0.61538464,
-        "gamesBehind": 4.5,
-        "streak": 2,
-        "pointDifferential": 99
+        "winPercent": 0.64285713,
+        "gamesBehind": 4,
+        "streak": 3,
+        "pointDifferential": 107
       },
       {
         "teamId": "14",
@@ -98,16 +98,10 @@
       "surface": null,
       "indoor": false
     },
-    "weather": {
-      "tempF": 37,
-      "precipPercent": 0,
-      "windMph": 4,
-      "condition": "Overcast",
-      "forecastFor": "2026-12-19T17:00"
-    },
+    "weather": null,
     "broadcast": null,
     "odds": {
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "spread": 11.5,
       "spreadTeam": "SEA",
       "details": "SEA -11.5",
@@ -122,23 +116,104 @@
     },
     "defense": {
       "sea": {
-        "avgPointsAgainst": 16.538462,
-        "sacksPerGame": 2.7690000534057617
+        "avgPointsAgainst": 16.571428,
+        "sacksPerGame": 2.8570001125335693
       },
       "opponent": {
-        "avgPointsAgainst": 26.23077,
-        "sacksPerGame": 2.308000087738037
+        "avgPointsAgainst": 26.142857,
+        "sacksPerGame": 2.2860000133514404
       }
     },
-    "gameStory": null,
+    "gameStory": {
+      "turnoversByTeam": {
+        "PHI": 1
+      },
+      "scoringPlays": [
+        {
+          "team": "PHI",
+          "text": "Jake Elliott 29 Yd Field Goal",
+          "period": 1,
+          "awayScore": 0,
+          "homeScore": 3
+        },
+        {
+          "team": "SEA",
+          "text": "Jason Myers 45 Yd Field Goal",
+          "period": 1,
+          "awayScore": 3,
+          "homeScore": 3
+        },
+        {
+          "team": "PHI",
+          "text": "Joe Milton III 16 Yd Rush (Jake Elliott Kick)",
+          "period": 2,
+          "awayScore": 3,
+          "homeScore": 10
+        },
+        {
+          "team": "SEA",
+          "text": "Jason Myers 27 Yd Field Goal",
+          "period": 2,
+          "awayScore": 6,
+          "homeScore": 10
+        },
+        {
+          "team": "SEA",
+          "text": "Jason Myers 44 Yd Field Goal",
+          "period": 3,
+          "awayScore": 9,
+          "homeScore": 10
+        },
+        {
+          "team": "PHI",
+          "text": "DeVonta Smith 73 Yd pass from Joe Milton III (Jake Elliott Kick)",
+          "period": 3,
+          "awayScore": 9,
+          "homeScore": 17
+        },
+        {
+          "team": "SEA",
+          "text": "Jaxon Smith-Njigba 15 Yd pass from Sam Darnold (Two-Point Pass Conversion Failed)",
+          "period": 3,
+          "awayScore": 15,
+          "homeScore": 17
+        },
+        {
+          "team": "SEA",
+          "text": "Cooper Kupp 4 Yd pass from Sam Darnold (Jason Myers Kick)",
+          "period": 4,
+          "awayScore": 22,
+          "homeScore": 17
+        },
+        {
+          "team": "SEA",
+          "text": "Jason Myers 25 Yd Field Goal",
+          "period": 4,
+          "awayScore": 25,
+          "homeScore": 17
+        }
+      ],
+      "articleHeadline": "Seahawks bounce back from allowing big plays to beat the Eagles 25-17 and aid their playoff hopes",
+      "articleDescription": "— It was beyond halftime when Joe Milton connected with DeVonta Smith on a 77-yard touchdown pass, so it was too long to call it just a slow start for the Seattle Seahawks.",
+      "articleStory": "PHILADELPHIA -- — It was beyond halftime when Joe Milton connected with DeVonta Smith on a 77-yard touchdown pass, so it was too long to call it just a slow start for the Seattle Seahawks. \"It wasn’t our best game defensively,\" coach Mike Macdonald said. Offensively, either: The defending Super Bowl champions also didn't reach the end zone in the first half. Then they found their swagger. Sam Darnold threw touchdown passes to Jaxon Smith-Njigba and Cooper Kupp, the defense rebounded from giving up several big plays and the Seahawks rallied to win 25-17 at the Philadelphia Eagles on Saturday, boosting their playoff chances and avoiding what would have been a bad loss. “It does wonders,” said Smith-Njigba, the reigning AP NFL Offensive Player of the Year who with his career-best 14th TD reception broke Doug Baldwin's single-season franchise record. “Nothing’s easy. Nothing’s given in this league. You’ve got to go and take it.\" Seattle (9-5) trailed by eight points after its vaunted defense allowed the Milton-to-Smith catch and run. The only points to show for the first four possessions were the nine from Jason Myers' three field goals. Mixing it up on the ground and in the air, Darnold and running backs Zach Charbonnet and Emanuel Wilson then got going. The Seahawks went on touchdown drives of 60 and 64 yards to take the lead with just over 10 minutes left. “This is who we say we are, who we believe we are,\" Kupp said. “We know who we are. We know what we do — what we do well.”"
+    },
     "injuries": {
       "sea": [
+        {
+          "athleteId": "4686540",
+          "name": "Tyrice Knight",
+          "position": "LB",
+          "status": "Questionable",
+          "bodyPart": "Ankle",
+          "side": "Not Specified",
+          "returnDate": "2026-12-25"
+        },
         {
           "athleteId": "4372020",
           "name": "Josh Jobe",
           "position": "CB",
           "status": "Questionable",
-          "bodyPart": "Knee",
+          "bodyPart": "Knee - MCL",
           "side": "Not Specified",
           "returnDate": "2026-12-25"
         },
@@ -168,24 +243,33 @@
           "bodyPart": "Shoulder",
           "side": "Not Specified",
           "returnDate": "2026-12-25"
-        },
-        {
-          "athleteId": "4427843",
-          "name": "Chase Lundt",
-          "position": "OT",
-          "status": "Out",
-          "bodyPart": "Coach's Decision",
-          "side": "Not Specified",
-          "returnDate": "2026-12-25"
         }
       ],
       "opponent": [
         {
+          "athleteId": "4360698",
+          "name": "Joe Milton III",
+          "position": "QB",
+          "status": "Questionable",
+          "bodyPart": "Ankle",
+          "side": "Left",
+          "returnDate": "2026-12-24"
+        },
+        {
           "athleteId": "3929630",
           "name": "Saquon Barkley",
           "position": "RB",
-          "status": "Out",
+          "status": "Questionable",
           "bodyPart": "Shoulder",
+          "side": "Not Specified",
+          "returnDate": "2026-12-24"
+        },
+        {
+          "athleteId": "4431545",
+          "name": "Will Shipley",
+          "position": "RB",
+          "status": "Questionable",
+          "bodyPart": "Oblique",
           "side": "Not Specified",
           "returnDate": "2026-12-24"
         },
@@ -196,7 +280,7 @@
           "status": "Questionable",
           "bodyPart": "Elbow",
           "side": "Not Specified",
-          "returnDate": "2026-12-19"
+          "returnDate": "2026-12-24"
         },
         {
           "athleteId": "4879250",
@@ -204,24 +288,6 @@
           "position": "QB",
           "status": "Out",
           "bodyPart": "Coach's Decision",
-          "side": "Not Specified",
-          "returnDate": "2026-12-24"
-        },
-        {
-          "athleteId": "4245185",
-          "name": "Riq Woolen",
-          "position": "CB",
-          "status": "Out",
-          "bodyPart": "Quadriceps",
-          "side": "Not Specified",
-          "returnDate": "2026-12-24"
-        },
-        {
-          "athleteId": "4428992",
-          "name": "Kelee Ringo",
-          "position": "CB",
-          "status": "Out",
-          "bodyPart": "Hamstring",
           "side": "Not Specified",
           "returnDate": "2026-12-24"
         }
@@ -250,8 +316,8 @@
       }
     ],
     "recap": {
-      "text": null,
-      "blurbSource": null
+      "text": "Seattle's offense stalled in the red zone for most of the afternoon, and when Joe Milton hit DeVonta Smith for a 73-yard score in the third quarter, the Seahawks were staring at a 17-9 hole with only three Jason Myers field goals to show for their work. Sam Darnold answered by leaning on a balanced attack with Zach Charbonnet and Emanuel Wilson. He found Jaxon Smith-Njigba from 15 yards out, a franchise-record 14th touchdown catch of the season that broke Doug Baldwin's mark. Early in the fourth he hit Cooper Kupp on a 4-yard strike to seize the lead. Myers tacked on his fourth field goal, and Seattle's defense recovered from its early lapses and forced Philadelphia's lone turnover, sealing a 25-17 win that pushed the Seahawks to 9-5 and bolstered their playoff push.",
+      "blurbSource": "llm"
     },
     "newsBlurb": {
       "text": "Seattle squeezes its prep into a compressed short week, running Tuesday's practice as a walkthrough before a Saturday trip to Philadelphia, with Abraham Lucas limited and Rashid Shaheed sitting out. The Eagles are sticking with Joe Milton under center even after a 27-0 shutout loss to the Colts, in which Tanner McKee replaced him late, so Seattle's defense gets a quarterback who looked electric on Thanksgiving against Dallas and lost in Indianapolis. With Ty Okada's knee injury thinning the secondary, the Seahawks brought safety Mark Perry back to the practice squad just days after releasing him.",
@@ -278,6 +344,12 @@
       },
       {
         "capturedAt": "2026-12-19T23:58:43.847Z",
+        "spread": 11.5,
+        "spreadTeam": "SEA",
+        "overUnder": 40.5
+      },
+      {
+        "capturedAt": "2026-12-20T17:47:52.693Z",
         "spread": 11.5,
         "spreadTeam": "SEA",
         "overUnder": 40.5
@@ -481,7 +553,7 @@
       "oppScore": 34,
       "opponentRecord": {
         "wins": 11,
-        "losses": 2,
+        "losses": 3,
         "ties": 0
       }
     },
@@ -626,13 +698,13 @@
       "broadcast": [
         "Fox"
       ],
-      "status": "in_progress",
-      "result": null,
-      "seaScore": null,
-      "oppScore": null,
+      "status": "final",
+      "result": "W",
+      "seaScore": 25,
+      "oppScore": 17,
       "opponentRecord": {
         "wins": 4,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       }
     },
@@ -711,7 +783,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-19T23:58:43.847Z",
+    "asOf": "2026-12-20T17:47:52.693Z",
     "groups": [
       {
         "position": "offense",
@@ -1500,7 +1572,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-19T23:58:43.847Z",
+      "asOf": "2026-12-20T17:47:52.693Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -1948,7 +2020,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-19T23:58:44.155Z",
+    "asOf": "2026-12-20T17:47:53.201Z",
     "source": "sleeper",
     "report": [
       {
@@ -1992,6 +2064,14 @@
         "notes": null
       },
       {
+        "playerId": "9753",
+        "name": "Zach Charbonnet",
+        "position": "RB",
+        "status": "Out",
+        "bodyPart": "Concussion",
+        "notes": null
+      },
+      {
         "playerId": "10867",
         "name": "Jake Bobo",
         "position": "WR",
@@ -2029,6 +2109,14 @@
         "position": "DB",
         "status": "NA",
         "bodyPart": "Undisclosed",
+        "notes": null
+      },
+      {
+        "playerId": "11734",
+        "name": "Tyrice Knight",
+        "position": "LB",
+        "status": "Questionable",
+        "bodyPart": "Ankle",
         "notes": null
       },
       {
@@ -2130,447 +2218,11 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-19T23:58:44.854Z",
+    "asOf": "2026-12-20T17:47:54.063Z",
     "sgoEventId": "5n6H9sqXEtfkdeYAH8fP",
     "espnEventId": "401873125",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
-    "edges": [
-      {
-        "statID": "receiving_yards",
-        "playerId": "DEVONTA_SMITH_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "DeVonta Smith Receiving Yards",
-        "side": "opponent",
-        "line": "95.5",
-        "openLine": "67.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-120",
-        "underOdds": "-110",
-        "insight": "DeVonta Smith's receiving yards line at FanDuel has dropped from 67.5 to 57.5 with even -114 juice on both sides, likely reflecting a low 39.5 total and an Eagles team that's an 11.5-point underdog against a Seattle defense allowing about 16.5 points per game, but there's no player trend data here to suggest the over or under is the better side.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "JAXON_SMITHNJIGBA_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Jaxon Smith-Njigba Receiving Yards",
-        "side": "sea",
-        "line": "93.5",
-        "openLine": "99.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
-        "insight": "FanDuel has Jaxon Smith-Njigba's receiving yards at 102.5 (up from a 99.5 open) with -114 on both sides, a high bar in a game with a low 39.5 total where Seattle is an 11.5-point road favorite, but there's no player trend data here to suggest an edge either way.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "ZACH_CHARBONNET_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Zach Charbonnet Rushing Yards",
-        "side": "sea",
-        "line": "74.5",
-        "openLine": "74.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
-        "insight": "Zach Charbonnet's rushing line sits at 75.5 yards on FanDuel (up a yard from its 74.5 open, -114 both ways), and while Seattle being an 11.5-point road favorite against a Philadelphia defense allowing about 26 points per game is worth noting, there's no actual data here on Charbonnet's own rushing trends, so there's no real edge to point to either way.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "passing_yards",
-        "playerId": "JOE_MILTON_III_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Joe Milton III Passing Yards",
-        "side": "opponent",
-        "line": "244.5",
-        "openLine": "200.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-118",
-        "underOdds": "-112",
-        "insight": "Joe Milton III's passing yards line has dropped from 200.5 to 173.5 at FanDuel with even -114 juice on both sides and a low 39.5 game total, but there's no player trend data here to suggest a real edge either way.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "passing_yards",
-        "playerId": "SAM_DARNOLD_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Sam Darnold Passing Yards",
-        "side": "sea",
-        "line": "225.5",
-        "openLine": "217.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
-        "insight": "Sam Darnold's passing yards line has moved from 217.5 to 221.5 at FanDuel with even -114 juice on both sides, but there's no player trend data here to suggest the over or under has an edge, so treat it as a coin flip in a low-total (39.5) game where Seattle is an 11.5-point road favorite in Philadelphia.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "SAM_DARNOLD_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Sam Darnold Rushing Yards",
-        "side": "sea",
-        "line": "0.5",
-        "openLine": "5.5",
-        "bookmaker": "fanduel",
-        "overOdds": "+188",
-        "underOdds": "-260",
-        "insight": "FanDuel has Sam Darnold's rushing yards at 5.5, unchanged from the open with -114 on both sides, and with no rushing trend data available, there's no real edge to point to, just an evenly priced line in a game where Seattle is listed as an 11.5-point road favorite at Philadelphia with a 39.5 total.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "AJ_BARNER_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "AJ Barner Receiving Yards",
-        "side": "sea",
-        "line": "43.5",
-        "openLine": "22.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-108",
-        "underOdds": "-122",
-        "insight": "AJ Barner's receiving yards line has dropped from 22.5 to 19.5 at FanDuel with even -114 juice on both sides, and while Seattle is listed as an 11.5-point favorite at Philadelphia in a low 39.5-point total, there's no player trend data here to suggest an edge either way.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "COOPER_KUPP_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Cooper Kupp Receiving Yards",
-        "side": "sea",
-        "line": "36.5",
-        "openLine": "22.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-102",
-        "underOdds": "-130",
-        "insight": "Cooper Kupp's receiving line has dropped from 22.5 to 18.5 at FanDuel with even -114 juice on both sides, and while Seattle is an 11.5-point road favorite against an Eagles defense allowing about 26 points per game, there's no player-specific trend data here to show a real edge either way.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "MAKAI_LEMON_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Makai Lemon Receiving Yards",
-        "side": "opponent",
-        "line": "39.5",
-        "openLine": "30.5",
-        "bookmaker": "espnbet",
-        "overOdds": "-120",
-        "underOdds": "-110",
-        "insight": "Makai Lemon's receiving yards line has dipped from 30.5 to 28.5 at even money on both sides ahead of Seattle's road game in Philadelphia (SEA -11.5, total 39.5), but there's no player trend data here to suggest a real edge either way.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "RASHID_SHAHEED_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Rashid Shaheed Receiving Yards",
-        "side": "sea",
-        "line": "0.5",
-        "openLine": "17.5",
-        "bookmaker": "fanduel",
-        "overOdds": "+148",
-        "underOdds": "-200",
-        "insight": "Rashid Shaheed's receiving yards line sits at 17.5 on FanDuel, unchanged since it opened and priced evenly at -114 on both sides, and with no player trend data available there's no real edge to point to beyond the game context of Seattle as an 11.5-point road favorite in a low 39.5-point total.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "ZACH_CHARBONNET_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Zach Charbonnet Receiving Yards",
-        "side": "sea",
-        "line": "7.5",
-        "openLine": "10.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-102",
-        "underOdds": "-130",
-        "insight": "Zach Charbonnet's receiving yards line at FanDuel has moved up from 10.5 to 12.5 with even -114 juice on both sides, but there's no player trend data here to say whether that bump reflects a real edge, so it's best read as a market adjustment rather than a signal.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "JOE_MILTON_III_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Joe Milton III Rushing Yards",
-        "side": "opponent",
-        "line": "38.5",
-        "openLine": "18.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-108",
-        "underOdds": "-122",
-        "insight": "Joe Milton III's rushing yards line sits at 17.5 on FanDuel, down a yard from its 18.5 open, with -114 juice on both sides; there's no player trend data here, so nothing points to an edge either way.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "EMANUEL_WILSON_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Emanuel Wilson Receiving Yards",
-        "side": "sea",
-        "line": "0.5",
-        "openLine": "0.5",
-        "bookmaker": "bovada",
-        "overOdds": "+230",
-        "underOdds": "-500",
-        "insight": "Emanuel Wilson's receiving yards line sits at 0.5 with even +100 odds on both sides and no movement from the open, and since there's no trend or usage data here on his role, all this really asks is whether he catches at least one pass against the Eagles, with no visible edge either way.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "EMANUEL_WILSON_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Emanuel Wilson Rushing Yards",
-        "side": "sea",
-        "line": "9.5",
-        "openLine": "26.5",
-        "bookmaker": "espnbet",
-        "overOdds": "-118",
-        "underOdds": "-155",
-        "insight": "Emanuel Wilson's rushing line has climbed from 26.5 to 32.5 at FanDuel with even -114 juice on both sides, and while a heavy -11.5 spread against a Philadelphia defense allowing about 26 points per game could mean a run-heavy script, there's no player trend data here to say whether the over or under holds any real edge.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "TANK_BIGSBY_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Tank Bigsby Rushing Yards",
-        "side": "opponent",
-        "line": "3.5",
-        "openLine": "10.5",
-        "bookmaker": "fanduel",
-        "overOdds": "-118",
-        "underOdds": "-112",
-        "insight": "FanDuel has Tank Bigsby's rushing yards at 10.5 with even -114 juice on both sides and no movement from the opening number, and since there's no player trend data here, there's no real edge to point to beyond a matchup where Seattle is an 11.5-point favorite in a game with a 39.5 total.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "WILL_SHIPLEY_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Will Shipley Receiving Yards",
-        "side": "opponent",
-        "line": "0.5",
-        "openLine": "0.5",
-        "bookmaker": "bovada",
-        "overOdds": "+110",
-        "underOdds": "-145",
-        "insight": "Will Shipley's receiving yards line sits at 0.5 with even +100 odds on both sides and no movement from the open, and with no player trend or insight data available, there's no real edge to point to here; it's essentially a coin flip on whether he records a single catch for positive yardage.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "ELIJAH_MOORE_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Elijah Moore Receiving Yards",
-        "side": "opponent",
-        "line": "22.5",
-        "openLine": "11.5",
-        "bookmaker": "fanduel",
-        "overOdds": "+198",
-        "underOdds": "-275",
-        "insight": "Elijah Moore's receiving yards line at Caesars has dropped from 11.5 to 8.5, with the over priced slightly heavier (-118 vs. -110) in a low-total (38.5) game, but there's no player trend data here to suggest a real edge either way.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "ELI_STOWERS_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Eli Stowers Receiving Yards",
-        "side": "opponent",
-        "line": "31.5",
-        "openLine": "10.5",
-        "bookmaker": "fanduel",
-        "overOdds": "+102",
-        "underOdds": "-136",
-        "insight": "Eli Stowers' receiving yards line at Caesars has moved up from 10.5 to 12.5 with even -114 juice on both sides, but there's no player trend data here to suggest the over or under has a real edge.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "ZACH_ERTZ_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Zach Ertz Receiving Yards",
-        "side": "opponent",
-        "line": "7.5",
-        "openLine": "8.5",
-        "bookmaker": "bovada",
-        "overOdds": "+220",
-        "underOdds": "-300",
-        "insight": "Zach Ertz's receiving yards line at Caesars has ticked up from 8.5 to 9.5 with near-even juice (over -117, under -112) in a low-total game (38.5), but there's no player trend data here, so there's no real edge to point to either way.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "TORY_HORTON_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Tory Horton Receiving Yards",
-        "side": "sea",
-        "line": "0.5",
-        "openLine": "0.5",
-        "bookmaker": "draftkings",
-        "overOdds": "+350",
-        "underOdds": null,
-        "insight": "With Tory Horton's receiving yards set at just 0.5, this line comes down to whether he catches a single pass against Philadelphia, and the under at -128 shows FanDuel leaning slightly toward him being held without a reception, but there's no trend data on Horton here to say whether that lean is right.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "WILL_SHIPLEY_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Will Shipley Rushing Yards",
-        "side": "opponent",
-        "line": "28.5",
-        "openLine": "4.5",
-        "bookmaker": "bovada",
-        "overOdds": "-115",
-        "underOdds": "-115",
-        "insight": "Will Shipley's rushing line has jumped from 4.5 at open to 28.5 at Bovada (-115 both ways), likely tied to Saquon Barkley appearing on Philadelphia's injury list, but there's no actual trend data here on Shipley himself, so there's no real edge to point to on either side.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "VELUS_JONES_JR_1_NFL",
-        "periodID": "game",
-        "betTypeID": "ou",
-        "marketName": "Velus Jones Jr. Rushing Yards",
-        "side": "sea",
-        "line": "9.5",
-        "openLine": "4.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "Velus Jones Jr.'s rushing line has jumped from 4.5 to 9.5 yards at even +100 odds on both sides, with Seattle favored by 11.5 at Philadelphia, but there's no player trend data here to show a real edge either way.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "passing_yards",
-        "playerId": "JOE_MILTON_III_1_NFL",
-        "periodID": "4q",
-        "betTypeID": "ou",
-        "marketName": "Joe Milton III 4th Quarter Passing Yards",
-        "side": "opponent",
-        "line": "37.5",
-        "openLine": "40.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "Joe Milton III's 4th-quarter passing yards line has dropped from 40.5 to 37.5 at even money (+100) on both sides, but there's no player trend data here to explain the move or show an edge either way, so treat it as a coin-flip line rather than a signal.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "passing_yards",
-        "playerId": "SAM_DARNOLD_1_NFL",
-        "periodID": "4q",
-        "betTypeID": "ou",
-        "marketName": "Sam Darnold 4th Quarter Passing Yards",
-        "side": "sea",
-        "line": "64.5",
-        "openLine": "55.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "Sam Darnold's 4th-quarter passing yards line has climbed from 55.5 to 64.5 at even money on both sides, but there's no player trend data here to say whether that's too high or too low, so there's no clear edge to point to.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "DEVONTA_SMITH_1_NFL",
-        "periodID": "4q",
-        "betTypeID": "ou",
-        "marketName": "DeVonta Smith 4th Quarter Receiving Yards",
-        "side": "opponent",
-        "line": "10.5",
-        "openLine": "11.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "DeVonta Smith's 4th-quarter receiving yards line has dipped from 11.5 to 10.5 at even +100 odds on both sides, and with no player trend data available, the only context is that the Eagles are 11.5-point underdogs in a 40.5-total game with Saquon Barkley out, so there's no clear edge here either way.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "JAXON_SMITHNJIGBA_1_NFL",
-        "periodID": "4q",
-        "betTypeID": "ou",
-        "marketName": "Jaxon Smith-Njigba 4th Quarter Receiving Yards",
-        "side": "sea",
-        "line": "27.5",
-        "openLine": "25.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "Jaxon Smith-Njigba's 4th-quarter receiving yards line has moved up from 25.5 to 27.5 at even +100 odds on both sides, but with no player trend data available, there's no real edge to point to here, just a coin-flip price.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "receiving_yards",
-        "playerId": "MAKAI_LEMON_1_NFL",
-        "periodID": "4q",
-        "betTypeID": "ou",
-        "marketName": "Makai Lemon 4th Quarter Receiving Yards",
-        "side": "opponent",
-        "line": "6.5",
-        "openLine": "6.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "Makai Lemon's 4th-quarter receiving yards line sits at 6.5 with even +100 odds on both sides and no movement from open, and with no player trend data available, there's no real edge to point to here; the book is pricing it as a coin flip.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "JOE_MILTON_III_1_NFL",
-        "periodID": "4q",
-        "betTypeID": "ou",
-        "marketName": "Joe Milton III 4th Quarter Rushing Yards",
-        "side": "opponent",
-        "line": "2.5",
-        "openLine": "2.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "Joe Milton III's 4th-quarter rushing line sits at 2.5 yards with even +100 odds on both sides and no movement from the open, and with no player trend data available there's no real edge to point to, so it's essentially a coin flip.",
-        "blurbSource": "llm"
-      },
-      {
-        "statID": "rushing_yards",
-        "playerId": "ZACH_CHARBONNET_1_NFL",
-        "periodID": "4q",
-        "betTypeID": "ou",
-        "marketName": "Zach Charbonnet 4th Quarter Rushing Yards",
-        "side": "sea",
-        "line": "14.5",
-        "openLine": "16.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
-        "insight": "Charbonnet's 4th-quarter rushing line has dipped from 16.5 to 14.5 at even +100 odds on both sides, and with Seattle an 11.5-point road favorite in Philadelphia there's some game-script context, but there's no player trend data here to suggest a real edge either way.",
-        "blurbSource": "llm"
-      }
-    ],
+    "edges": [],
     "atsRecord": {
       "wins": 6,
       "losses": 6,
@@ -2734,63 +2386,63 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-19T23:58:44.291Z",
+    "asOf": "2026-12-20T17:47:53.427Z",
     "items": [
       {
-        "title": "Injury update: Seahawks cornerback Josh Jobe ruled out of Eagles game",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-injury-report/182779/injury-update-seahawks-josh-jobe-ruled-out-eagles-game",
+        "title": "NFL Week 15 Sunday games open thread, Seahawks playoff rooting guide",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/182872/nfl-week-15-sunday-games-open-thread-seahawks-playoff-rooting-guide",
         "source": "Field Gulls",
-        "publishedAt": "2026-12-19T23:48:25.000Z",
-        "description": "With their playoff hopes on the line, the Seattle Seahawks will be attempting a comeback effort in Philadelphia without their starting cornerback. Seahawks’ Josh Jobe was ruled out of the game with a knee injury he suffered earlier in the game. Jobe has been the team’s starting cornerback all season and was primarily matched up […]"
+        "publishedAt": "2026-12-20T17:15:00.000Z",
+        "description": "The Seattle Seahawks handled business on Saturday against the Philadelphia Eagles, which means we get a relaxing Sunday of NFL football! But we also have a playoff rooting guide for Seahawks fans as we look for paths for Seattle to clinch a Wild Card spot as soon as possible. First off, let’s look at the […]"
       },
       {
-        "title": "Seahawks at Eagles In-Game Injury Updates: Josh Jobe Out With A Knee Injury",
-        "link": "https://www.seahawks.com/news/2026-week-15-seahawks-at-eagles-in-game-injury-updates",
+        "title": "3 Seahawks fined following win over the Giants; Derick Hall filing appeal",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-news/182766/3-seahawks-fined-giants-derick-hall-filing-appeal",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-20T16:00:00.000Z",
+        "description": "The Seattle Seahawks are coming off a closer than expected over to the Philadelphia Eagles on Saturday, which just so happens to be when the NFL announces fines from the previous week’s games. For Seattle’s 38-10 win over the New York Giants, the only downside for the Seahawks was multiple players getting docked some money […]"
+      },
+      {
+        "title": "Seahawks Droppings: Seattle makes Joe Milton look like a star, still find a way to win",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/182814/seahawks-droppings-seattle-makes-joe-milton-look-like-a-star-still-win-nfl-analysis",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-20T15:00:00.000Z",
+        "description": "After two weeks of relatively stress-free games for the Seattle Seahawks, the cardiac crew made a triumphant comeback as they needed a second half surge and last second interception to down the Philadelphia Eagles 25-17. They say that history repeats itself, and we had that on Saturday with a little twist. Nearly three years ago […]"
+      },
+      {
+        "title": "Seahawks News: Seahawks chisel out another victory in Philadelphia",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-news/182878/seahawks-news-seahawks-chisel-out-another-victory-in-philadelphia",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-20T14:47:14.000Z",
+        "description": "First things first, it was not pretty. Our Seattle Seahawks are in the midst of consecutive short weeks, and turned in a somewhat expected and uneven performance. Tho the Dark Side struggled to put the clamps on Joe Milton and the Philadelphia Eagles, tbey eventually figured things out (mostly). The offense was lead by a […]"
+      },
+      {
+        "title": "Seahawks injury update: Josh Jobe has suspected MCL sprain",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-injury-report/182867/seahawks-injury-update-josh-jobe-suspected-mcl-sprain",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-20T06:36:43.000Z",
+        "description": "Seattle Seahawks cornerback Josh Jobe’s return to Philadelphia to face his former team ended in victory, but unfortunately he wasn’t a part of the proceedings for the majority of the contest. Jobe left Seattle’s 25-17 win over the Eagles with what was only described as a knee injury, leaving an already undermanned Seahawks cornerback room […]"
+      },
+      {
+        "title": "Words of Prey, Seahawks-Eagles: Seattle workin’ 9-5",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/182775/nfl-analysis-words-of-prey-seahawks-eagles-seattle-workin-9-5",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-20T05:47:52.000Z",
+        "description": "Sit with me for a sec in this moment of discomfort (and mild annoyance, honestly). It’s okay, we won’t stay long. Not nearly as long as the first three quarters of Friday’s victory felt. The Philadelphia Eagles have fourth down and half a yard to go. The first half’s about to breathe its final minute. […]"
+      },
+      {
+        "title": "Jaxon Smith-Njigba Surpasses Doug Baldwin's Single-Season Touchdown Record",
+        "link": "https://www.seahawks.com/news/jaxon-smith-njigba-surpasses-doug-baldwin-s-single-season-touchdown-record",
         "source": "Seahawks.com",
-        "publishedAt": "2026-12-19T23:28:11.000Z",
-        "description": "In-Game Injury News From The Week 15 Matchup Between Seattle and Philadelphia"
+        "publishedAt": "2026-12-20T05:41:55.000Z",
+        "description": "Receiver Jaxon Smith-Njigba broke Doug Baldwin’s single-season touchdown record and notched 100 receptions on the season on Saturday."
       },
       {
-        "title": "Seahawks vs. Eagles, NFL Week 15 live discussion and game thread",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/182698/seahawks-vs-eagles-nfl-week-15-live-discussion-game-thread",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-19T21:15:00.000Z",
-        "description": "The Seattle Seahawks are in the final stage of their three-game stretch against NFC East opposition. They handled the Dallas Cowboys and New York Giants at home, but how will they deal with the Philadelphia Eagles on the road? Philadelphia won the Super Bowl two seasons ago, but that seems like two decades ago with […]"
-      },
-      {
-        "title": "Seahawks RT Abe Lucas returns as DeMarcus Lawrence and Ty Okada are inactive vs Eagles",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-news/182760/seahawks-rt-abe-lucas-returns-as-demarcus-lawrence-and-ty-okada-inactive-v-eagles",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-19T20:36:42.000Z",
-        "description": "It’s Week 15 and the defending Super Bowl champion Seattle Seahawks are on the road as they look to notch a fourth win in a row and keep a stranglehold on the seventh and final playoff spot in the NFC. Injuries have hit the Seahawks roster hard for much of the 2026 campaign, but Mike […]"
-      },
-      {
-        "title": "Zach Charbonnet & Jarran Reed Active For Seahawks' Week 15 Game at Philadelphia",
-        "link": "https://www.seahawks.com/news/zach-charbonnet-jarran-reed-active-for-seahawks-week-15-game-at-philadelphia",
+        "title": "Cooper Kupp Shows 'He Can Still Ball' In Seahawks' Week 15 Win Over Eagles",
+        "link": "https://www.seahawks.com/news/cooper-kupp-shows-he-can-still-ball-in-seahawks-week-15-win-over-eagles",
         "source": "Seahawks.com",
-        "publishedAt": "2026-12-19T20:31:37.000Z",
-        "description": "A look at the inactive lists for the Seahawks’ Week 15 game at Philadelphia."
-      },
-      {
-        "title": "5Qs, 5As: Seahawks fans wouldn’t be surprised by Riq Woolen’s performance for Eagles",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-news/182753/5qs-5as-seatttle-seahawks-fans-wouldnt-be-surprised-by-riq-woolens-performance-for-eagles",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-19T17:42:22.000Z",
-        "description": "It’s Week 15, and with just four games left in the regular season the defending Super Bowl champion Seattle Seahawks currently hold the seventh seed in the NFC. As Mike Macdonald and company look to hold onto that seventh seed they are on the road to face off against a Philadelphia Eagles squad for whom […]"
-      },
-      {
-        "title": "Seahawks All-22 review: The good and bad from a dominant win over the Giants",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/182695/seahawks-all-22-review-the-good-and-bad-from-dominant-win-giants",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-19T16:00:00.000Z",
-        "description": "The Seattle Seahawks took care of business against the New York Giants, delivering a dominant 38-10 victory at Lumen Field. Seattle controlled the game on both sides of the ball, with Sam Darnold delivering five touchdown passes and Jaxon Smith-Njigba putting together another spectacular performance. The defense also came up with six sacks and two […]"
-      },
-      {
-        "title": "How To Watch, Listen And Follow Seahawks at Eagles In Week 15 on Saturday, December 19",
-        "link": "https://www.seahawks.com/news/how-to-watch-listen-and-follow-seahawks-at-eagles-in-week-15-on-saturday-december-19",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-19T15:05:00.000Z",
-        "description": "Time, TV, radio, live stream, and everything else you need to know to follow the Week 15 action vs. the Philadelphia Eagles at Lincoln Financial Field."
+        "publishedAt": "2026-12-20T05:34:10.000Z",
+        "description": "With six catches and a touchdown, Cooper Kupp played a big role in Seattle’s offensive success during Saturday night’s win over the Eagles."
       }
     ]
   }
