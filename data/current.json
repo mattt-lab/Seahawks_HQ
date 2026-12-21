@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 15,
-    "lastUpdated": "2026-12-20T17:47:52.693Z"
+    "lastUpdated": "2026-12-21T00:40:02.748Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-20T17:47:52.489Z",
+    "asOf": "2026-12-21T00:40:02.191Z",
     "entries": [
       {
         "teamId": "25",
@@ -59,24 +59,24 @@
       {
         "teamId": "14",
         "abbr": "LAR",
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
         "ties": 0,
-        "winPercent": 0.53846157,
-        "gamesBehind": 5.5,
-        "streak": -2,
-        "pointDifferential": 52
+        "winPercent": 0.5714286,
+        "gamesBehind": 5,
+        "streak": 1,
+        "pointDifferential": 59
       },
       {
         "teamId": "22",
         "abbr": "ARI",
         "wins": 4,
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
-        "winPercent": 0.30769232,
-        "gamesBehind": 8.5,
-        "streak": 1,
-        "pointDifferential": -141
+        "winPercent": 0.2857143,
+        "gamesBehind": 9,
+        "streak": -1,
+        "pointDifferential": -162
       }
     ]
   },
@@ -101,7 +101,7 @@
     "weather": null,
     "broadcast": null,
     "odds": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "spread": 11.5,
       "spreadTeam": "SEA",
       "details": "SEA -11.5",
@@ -250,7 +250,7 @@
           "athleteId": "4360698",
           "name": "Joe Milton III",
           "position": "QB",
-          "status": "Questionable",
+          "status": "Doubtful",
           "bodyPart": "Ankle",
           "side": "Left",
           "returnDate": "2026-12-24"
@@ -353,6 +353,12 @@
         "spread": 11.5,
         "spreadTeam": "SEA",
         "overUnder": 40.5
+      },
+      {
+        "capturedAt": "2026-12-21T00:40:02.748Z",
+        "spread": 11.5,
+        "spreadTeam": "SEA",
+        "overUnder": 40.5
       }
     ]
   },
@@ -403,7 +409,7 @@
       "oppScore": 7,
       "opponentRecord": {
         "wins": 4,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       }
     },
@@ -428,7 +434,7 @@
       "oppScore": 33,
       "opponentRecord": {
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "ties": 1
       }
     },
@@ -502,7 +508,7 @@
       "seaScore": 14,
       "oppScore": 17,
       "opponentRecord": {
-        "wins": 10,
+        "wins": 11,
         "losses": 3,
         "ties": 0
       }
@@ -578,7 +584,7 @@
       "oppScore": 3,
       "opponentRecord": {
         "wins": 4,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       }
     },
@@ -603,7 +609,7 @@
       "oppScore": 13,
       "opponentRecord": {
         "wins": 5,
-        "losses": 8,
+        "losses": 9,
         "ties": 0
       }
     },
@@ -654,7 +660,7 @@
       "oppScore": 10,
       "opponentRecord": {
         "wins": 5,
-        "losses": 8,
+        "losses": 9,
         "ties": 0
       }
     },
@@ -678,7 +684,7 @@
       "seaScore": 38,
       "oppScore": 10,
       "opponentRecord": {
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "ties": 1
       }
@@ -728,7 +734,7 @@
       "seaScore": null,
       "oppScore": null,
       "opponentRecord": {
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
         "ties": 0
       }
@@ -753,7 +759,7 @@
       "seaScore": null,
       "oppScore": null,
       "opponentRecord": {
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
         "ties": 0
       }
@@ -776,14 +782,14 @@
       "seaScore": null,
       "oppScore": null,
       "opponentRecord": {
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
         "ties": 0
       }
     }
   ],
   "roster": {
-    "asOf": "2026-12-20T17:47:52.693Z",
+    "asOf": "2026-12-21T00:40:02.748Z",
     "groups": [
       {
         "position": "offense",
@@ -1572,7 +1578,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-20T17:47:52.693Z",
+      "asOf": "2026-12-21T00:40:02.748Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -2020,7 +2026,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-20T17:47:53.201Z",
+    "asOf": "2026-12-21T00:40:03.096Z",
     "source": "sleeper",
     "report": [
       {
@@ -2218,7 +2224,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-20T17:47:54.063Z",
+    "asOf": "2026-12-21T00:40:05.291Z",
     "sgoEventId": "5n6H9sqXEtfkdeYAH8fP",
     "espnEventId": "401873125",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2386,8 +2392,15 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-20T17:47:53.427Z",
+    "asOf": "2026-12-21T00:40:03.247Z",
     "items": [
+      {
+        "title": "Full Highlights: Seahawks at Eagles | 2026 Week 15",
+        "link": "https://www.seahawks.com/news/2026-week-15-seahawks-at-eagles-full-highlights",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-20T18:05:00.000Z",
+        "description": "Watch The Top Plays From Seattle's Week 15 Win Over The Philadelphia Eagles"
+      },
       {
         "title": "NFL Week 15 Sunday games open thread, Seahawks playoff rooting guide",
         "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/182872/nfl-week-15-sunday-games-open-thread-seahawks-playoff-rooting-guide",
@@ -2429,13 +2442,6 @@
         "source": "Field Gulls",
         "publishedAt": "2026-12-20T05:47:52.000Z",
         "description": "Sit with me for a sec in this moment of discomfort (and mild annoyance, honestly). It’s okay, we won’t stay long. Not nearly as long as the first three quarters of Friday’s victory felt. The Philadelphia Eagles have fourth down and half a yard to go. The first half’s about to breathe its final minute. […]"
-      },
-      {
-        "title": "Jaxon Smith-Njigba Surpasses Doug Baldwin's Single-Season Touchdown Record",
-        "link": "https://www.seahawks.com/news/jaxon-smith-njigba-surpasses-doug-baldwin-s-single-season-touchdown-record",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-20T05:41:55.000Z",
-        "description": "Receiver Jaxon Smith-Njigba broke Doug Baldwin’s single-season touchdown record and notched 100 receptions on the season on Saturday."
       },
       {
         "title": "Cooper Kupp Shows 'He Can Still Ball' In Seahawks' Week 15 Win Over Eagles",
