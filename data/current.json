@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 15,
-    "lastUpdated": "2026-12-21T00:40:02.748Z"
+    "lastUpdated": "2026-12-21T21:41:29.832Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-21T00:40:02.191Z",
+    "asOf": "2026-12-21T21:41:29.582Z",
     "entries": [
       {
         "teamId": "25",
@@ -200,29 +200,11 @@
     "injuries": {
       "sea": [
         {
-          "athleteId": "4686540",
-          "name": "Tyrice Knight",
-          "position": "LB",
-          "status": "Questionable",
-          "bodyPart": "Ankle",
-          "side": "Not Specified",
-          "returnDate": "2026-12-25"
-        },
-        {
-          "athleteId": "4372020",
-          "name": "Josh Jobe",
-          "position": "CB",
-          "status": "Questionable",
-          "bodyPart": "Knee - MCL",
-          "side": "Not Specified",
-          "returnDate": "2026-12-25"
-        },
-        {
-          "athleteId": "3059989",
-          "name": "Nick Mullens",
-          "position": "QB",
+          "athleteId": "4247808",
+          "name": "Ty Okada",
+          "position": "S",
           "status": "Out",
-          "bodyPart": "Coach's Decision",
+          "bodyPart": "Knee",
           "side": "Not Specified",
           "returnDate": "2026-12-25"
         },
@@ -243,9 +225,63 @@
           "bodyPart": "Shoulder",
           "side": "Not Specified",
           "returnDate": "2026-12-25"
+        },
+        {
+          "athleteId": "4686540",
+          "name": "Tyrice Knight",
+          "position": "LB",
+          "status": "Questionable",
+          "bodyPart": "Ankle",
+          "side": "Not Specified",
+          "returnDate": "2026-12-25"
+        },
+        {
+          "athleteId": "4372020",
+          "name": "Josh Jobe",
+          "position": "CB",
+          "status": "Questionable",
+          "bodyPart": "Knee - MCL",
+          "side": "Not Specified",
+          "returnDate": "2026-12-25"
         }
       ],
       "opponent": [
+        {
+          "athleteId": "4245185",
+          "name": "Riq Woolen",
+          "position": "CB",
+          "status": "Out",
+          "bodyPart": "Quadriceps",
+          "side": "Not Specified",
+          "returnDate": "2026-12-24"
+        },
+        {
+          "athleteId": "4428992",
+          "name": "Kelee Ringo",
+          "position": "CB",
+          "status": "Out",
+          "bodyPart": "Hamstring",
+          "side": "Not Specified",
+          "returnDate": "2026-12-24"
+        },
+        {
+          "athleteId": "3121023",
+          "name": "Dallas Goedert",
+          "position": "TE",
+          "status": "Out",
+          "bodyPart": "Shoulder",
+          "side": "Right",
+          "returnDate": "2026-12-24"
+        },
+        {
+          "athleteId": "4715355",
+          "name": "Darius Cooper",
+          "position": "WR",
+          "status": "Out",
+          "bodyPart": "Knee",
+          "side": "Not Specified",
+          "returnDate": "2026-12-24"
+        },
         {
           "athleteId": "4360698",
           "name": "Joe Milton III",
@@ -253,42 +289,6 @@
           "status": "Doubtful",
           "bodyPart": "Ankle",
           "side": "Left",
-          "returnDate": "2026-12-24"
-        },
-        {
-          "athleteId": "3929630",
-          "name": "Saquon Barkley",
-          "position": "RB",
-          "status": "Questionable",
-          "bodyPart": "Shoulder",
-          "side": "Not Specified",
-          "returnDate": "2026-12-24"
-        },
-        {
-          "athleteId": "4431545",
-          "name": "Will Shipley",
-          "position": "RB",
-          "status": "Questionable",
-          "bodyPart": "Oblique",
-          "side": "Not Specified",
-          "returnDate": "2026-12-24"
-        },
-        {
-          "athleteId": "4426331",
-          "name": "Nolan Smith Jr.",
-          "position": "LB",
-          "status": "Questionable",
-          "bodyPart": "Elbow",
-          "side": "Not Specified",
-          "returnDate": "2026-12-24"
-        },
-        {
-          "athleteId": "4879250",
-          "name": "Cole Payton",
-          "position": "QB",
-          "status": "Out",
-          "bodyPart": "Coach's Decision",
-          "side": "Not Specified",
           "returnDate": "2026-12-24"
         }
       ]
@@ -355,7 +355,7 @@
         "overUnder": 40.5
       },
       {
-        "capturedAt": "2026-12-21T00:40:02.748Z",
+        "capturedAt": "2026-12-21T21:41:29.832Z",
         "spread": 11.5,
         "spreadTeam": "SEA",
         "overUnder": 40.5
@@ -789,7 +789,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-21T00:40:02.748Z",
+    "asOf": "2026-12-21T21:41:29.832Z",
     "groups": [
       {
         "position": "offense",
@@ -1578,7 +1578,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-21T00:40:02.748Z",
+      "asOf": "2026-12-21T21:41:29.832Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -2026,7 +2026,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-21T00:40:03.096Z",
+    "asOf": "2026-12-21T21:41:30.291Z",
     "source": "sleeper",
     "report": [
       {
@@ -2224,7 +2224,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-21T00:40:05.291Z",
+    "asOf": "2026-12-21T21:41:31.139Z",
     "sgoEventId": "5n6H9sqXEtfkdeYAH8fP",
     "espnEventId": "401873125",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2392,63 +2392,63 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-21T00:40:03.247Z",
+    "asOf": "2026-12-21T21:41:30.508Z",
     "items": [
       {
-        "title": "Full Highlights: Seahawks at Eagles | 2026 Week 15",
-        "link": "https://www.seahawks.com/news/2026-week-15-seahawks-at-eagles-full-highlights",
+        "title": "Next Gen Stat Of The Week: Pass Protection Helps Sam Darnold & Seahawks Offense Thrive",
+        "link": "https://www.seahawks.com/news/next-gen-stat-of-the-week-pass-protection-helps-sam-darnold-seahawks-offense-thrive",
         "source": "Seahawks.com",
-        "publishedAt": "2026-12-20T18:05:00.000Z",
-        "description": "Watch The Top Plays From Seattle's Week 15 Win Over The Philadelphia Eagles"
+        "publishedAt": "2026-12-21T19:59:04.000Z",
+        "description": "The Seahawks protected Sam Darnold well in their Week 15 win over the Eagles."
       },
       {
-        "title": "NFL Week 15 Sunday games open thread, Seahawks playoff rooting guide",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/182872/nfl-week-15-sunday-games-open-thread-seahawks-playoff-rooting-guide",
+        "title": "Seahawks All-22 review: The good and bad from another win over the Eagles",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/182929/seahawks-all-22-review-good-and-bad-film-vs-eagles-nfl-analysis",
         "source": "Field Gulls",
-        "publishedAt": "2026-12-20T17:15:00.000Z",
-        "description": "The Seattle Seahawks handled business on Saturday against the Philadelphia Eagles, which means we get a relaxing Sunday of NFL football! But we also have a playoff rooting guide for Seahawks fans as we look for paths for Seattle to clinch a Wild Card spot as soon as possible. First off, let’s look at the […]"
+        "publishedAt": "2026-12-21T19:58:13.000Z",
+        "description": "The Seattle Seahawks defense did everything it possibly could to give the game away against the Philadelphia Eagles. What should have been a relatively comfortable victory turned into a much tougher afternoon than anyone expected. Still, the Seahawks found a way to get it done, and at this point in the season, a win is […]"
       },
       {
-        "title": "3 Seahawks fined following win over the Giants; Derick Hall filing appeal",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-news/182766/3-seahawks-fined-giants-derick-hall-filing-appeal",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-20T16:00:00.000Z",
-        "description": "The Seattle Seahawks are coming off a closer than expected over to the Philadelphia Eagles on Saturday, which just so happens to be when the NFL announces fines from the previous week’s games. For Seattle’s 38-10 win over the New York Giants, the only downside for the Seahawks was multiple players getting docked some money […]"
-      },
-      {
-        "title": "Seahawks Droppings: Seattle makes Joe Milton look like a star, still find a way to win",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/182814/seahawks-droppings-seattle-makes-joe-milton-look-like-a-star-still-win-nfl-analysis",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-20T15:00:00.000Z",
-        "description": "After two weeks of relatively stress-free games for the Seattle Seahawks, the cardiac crew made a triumphant comeback as they needed a second half surge and last second interception to down the Philadelphia Eagles 25-17. They say that history repeats itself, and we had that on Saturday with a little twist. Nearly three years ago […]"
-      },
-      {
-        "title": "Seahawks News: Seahawks chisel out another victory in Philadelphia",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-news/182878/seahawks-news-seahawks-chisel-out-another-victory-in-philadelphia",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-20T14:47:14.000Z",
-        "description": "First things first, it was not pretty. Our Seattle Seahawks are in the midst of consecutive short weeks, and turned in a somewhat expected and uneven performance. Tho the Dark Side struggled to put the clamps on Joe Milton and the Philadelphia Eagles, tbey eventually figured things out (mostly). The offense was lead by a […]"
-      },
-      {
-        "title": "Seahawks injury update: Josh Jobe has suspected MCL sprain",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-injury-report/182867/seahawks-injury-update-josh-jobe-suspected-mcl-sprain",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-20T06:36:43.000Z",
-        "description": "Seattle Seahawks cornerback Josh Jobe’s return to Philadelphia to face his former team ended in victory, but unfortunately he wasn’t a part of the proceedings for the majority of the contest. Jobe left Seattle’s 25-17 win over the Eagles with what was only described as a knee injury, leaving an already undermanned Seahawks cornerback room […]"
-      },
-      {
-        "title": "Words of Prey, Seahawks-Eagles: Seattle workin’ 9-5",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/182775/nfl-analysis-words-of-prey-seahawks-eagles-seattle-workin-9-5",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-20T05:47:52.000Z",
-        "description": "Sit with me for a sec in this moment of discomfort (and mild annoyance, honestly). It’s okay, we won’t stay long. Not nearly as long as the first three quarters of Friday’s victory felt. The Philadelphia Eagles have fourth down and half a yard to go. The first half’s about to breathe its final minute. […]"
-      },
-      {
-        "title": "Cooper Kupp Shows 'He Can Still Ball' In Seahawks' Week 15 Win Over Eagles",
-        "link": "https://www.seahawks.com/news/cooper-kupp-shows-he-can-still-ball-in-seahawks-week-15-win-over-eagles",
+        "title": "12 Numbers Of Note From The Seahawks' Week 15 Win In Philadelphia",
+        "link": "https://www.seahawks.com/news/12-numbers-of-note-from-the-seahawks-week-15-win-in-philadelphia",
         "source": "Seahawks.com",
-        "publishedAt": "2026-12-20T05:34:10.000Z",
-        "description": "With six catches and a touchdown, Cooper Kupp played a big role in Seattle’s offensive success during Saturday night’s win over the Eagles."
+        "publishedAt": "2026-12-21T19:50:15.000Z",
+        "description": "Twelve numbers that help tell the story of the Seahawks’ Week 15 win over the Eagles."
+      },
+      {
+        "title": "Rams open Davante Adams’ practice window, targeting return vs. Seahawks",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-news/182925/davante-adams-practice-window-rams-return-vs-seahawks",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-21T17:33:16.000Z",
+        "description": "As the Seattle Seahawks and Los Angeles Rams have jostled for position behind the San Francisco 49ers in the NFC West, they’ve done so while navigating a litany of injuries to contributors. On the Rams’ side, they appear set to get a major boost ahead of the teams’ first meeting of the season. Speaking to […]"
+      },
+      {
+        "title": "Seahawks Drive Of The Game: Seahawks Offense Finds Success On Third Downs",
+        "link": "https://www.seahawks.com/news/seahawks-drive-of-the-game-seahawks-offense-finds-success-on-third-downs",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-21T16:44:36.000Z",
+        "description": "Seattle’s offense went 60 yards, on 10 plays in 5:45 during the third quarter."
+      },
+      {
+        "title": "Seahawks vs. Rams odds: Opening lines for Week 16 matchup",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-betting-odds-spreads-picks/182876/seahawks-vs-rams-odds-opening-lines-for-week-16-matchup",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-21T15:00:00.000Z",
+        "description": "A short week, a divisional rivalry and a playoff spot on the line are a part of a recipe that should produce a tight matchup between the Seattle Seahawks and Los Angeles Rams on Christmas night, and oddsmakers agree. The Seahawks opened as -5.5 point favorites on FanDuel SportsBook for their first game against the […]"
+      },
+      {
+        "title": "Seahawks News: Seahawks have real shot at the 6-seed",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-news/182917/seahawks-news-seahawks-have-real-shot-at-the-6-seed",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-21T14:07:20.000Z",
+        "description": "In Today’s Links: playoff updates, injury updates, position group grades, multiple reviews of this past Saturday’s Seattle Seahawks victory over the Philadelphia Eagles, Xmas wishes with the Sea Hawkers Pod, and more. It’s a short week and the news and prep will come fast and fleurious. But for now, it’s a chill Monday morning and […]"
+      },
+      {
+        "title": "Seahawks playoff picture: Seattle doesn’t get much help, can’t clinch in Week 16",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-nfl-playoffs/182630/seahawks-playoff-picture-nfc-wild-card-standings-after-week-15-sunday",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-21T00:51:14.000Z",
+        "description": "The Seattle Seahawks controlled what they can control, which is defeating the Philadelphia Eagles to stay in the seventh and final playoff spot. Unfortunately, the help they needed to potentially get a “win-and-in” Wild Card situation in Week 16 did not materialized. As expected, the Green Bay Packers easily dispatched the Miami Dolphins, which in […]"
       }
     ]
   }
