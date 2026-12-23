@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 16,
-    "lastUpdated": "2026-12-22T19:55:52.621Z"
+    "lastUpdated": "2026-12-23T01:41:32.016Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-22T19:55:52.369Z",
+    "asOf": "2026-12-23T01:41:31.826Z",
     "entries": [
       {
         "teamId": "25",
@@ -100,14 +100,14 @@
     },
     "weather": {
       "tempF": 42,
-      "precipPercent": 14,
-      "windMph": 3,
-      "condition": "Overcast",
+      "precipPercent": 12,
+      "windMph": 5,
+      "condition": "Partly cloudy",
       "forecastFor": "2026-12-25T17:00"
     },
     "broadcast": null,
     "odds": {
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "spread": -3.5,
       "spreadTeam": "SEA",
       "details": "SEA -3.5",
@@ -134,21 +134,21 @@
     "injuries": {
       "sea": [
         {
-          "athleteId": "4567222",
-          "name": "Nehemiah Pritchett",
-          "position": "CB",
+          "athleteId": "4426385",
+          "name": "Zach Charbonnet",
+          "position": "RB",
           "status": "Questionable",
-          "bodyPart": "Hamstring",
+          "bodyPart": "Concussion",
           "side": "Not Specified",
           "returnDate": "2026-12-25"
         },
         {
-          "athleteId": "16802",
-          "name": "DeMarcus Lawrence",
-          "position": "LB",
+          "athleteId": "3129308",
+          "name": "Quenton Nelson",
+          "position": "G",
           "status": "Questionable",
-          "bodyPart": "Shoulder",
-          "side": "Not Specified",
+          "bodyPart": "Knee",
+          "side": null,
           "returnDate": "2026-12-25"
         },
         {
@@ -170,16 +170,43 @@
           "returnDate": "2027-01-03"
         },
         {
-          "athleteId": "4247808",
-          "name": "Ty Okada",
-          "position": "S",
-          "status": "Out",
-          "bodyPart": "Knee",
+          "athleteId": "4372020",
+          "name": "Josh Jobe",
+          "position": "CB",
+          "status": "Questionable",
+          "bodyPart": "Knee - MCL",
           "side": "Not Specified",
           "returnDate": "2026-12-25"
         }
       ],
       "opponent": [
+        {
+          "athleteId": "4875196",
+          "name": "Byron Young",
+          "position": "LB",
+          "status": "Questionable",
+          "bodyPart": "Thigh",
+          "side": null,
+          "returnDate": "2026-12-25"
+        },
+        {
+          "athleteId": "3122132",
+          "name": "Myles Garrett",
+          "position": "DE",
+          "status": "Questionable",
+          "bodyPart": "Knee",
+          "side": null,
+          "returnDate": "2026-12-25"
+        },
+        {
+          "athleteId": "16800",
+          "name": "Davante Adams",
+          "position": "WR",
+          "status": "Injured Reserve",
+          "bodyPart": "Hamstring",
+          "side": "Left",
+          "returnDate": "2026-12-25"
+        },
         {
           "athleteId": "4572371",
           "name": "Josh Wallace",
@@ -197,33 +224,6 @@
           "bodyPart": "Knee - MCL",
           "side": "Not Specified",
           "returnDate": "2026-12-25"
-        },
-        {
-          "athleteId": "16800",
-          "name": "Davante Adams",
-          "position": "WR",
-          "status": "Injured Reserve",
-          "bodyPart": "Hamstring",
-          "side": "Left",
-          "returnDate": "2026-12-25"
-        },
-        {
-          "athleteId": "4426512",
-          "name": "Warren McClendon Jr.",
-          "position": "OT",
-          "status": "Injured Reserve",
-          "bodyPart": "Triceps",
-          "side": "Not Specified",
-          "returnDate": "2027-02-15"
-        },
-        {
-          "athleteId": "4426515",
-          "name": "Puka Nacua",
-          "position": "WR",
-          "status": "Injured Reserve",
-          "bodyPart": "Knee - MCL",
-          "side": "Right",
-          "returnDate": "2027-02-15"
         }
       ]
     },
@@ -237,15 +237,15 @@
     },
     "whatToWatch": [
       {
-        "text": "Defense on display at home: Seattle has allowed just 16.6 points per game across 14 games, and with the total set at 40.5, expect a gritty, low-scoring slugfest where every stop counts.",
+        "text": "Riding a three-game win streak at 9-5, the Seahawks come home as 3.5-point favorites to keep the momentum rolling against the division-rival Rams.",
         "blurbSource": "llm"
       },
       {
-        "text": "Pressure is the edge: the Seahawks are averaging nearly 2.9 sacks per game to the Rams' 1.9, so watch the pass rush try to turn this rivalry game into a long afternoon for LA's offense.",
+        "text": "A defense allowing just 16.6 points per game, with nearly three sacks a game, faces a low 40.5 over/under. This one could be a slugfest, and that's right in Seattle's wheelhouse.",
         "blurbSource": "llm"
       },
       {
-        "text": "Depth gets tested on both sides: Seattle (9-5, three-game streak, favored by 3.5) has 3 players out and 2 questionable, with Nehemiah Pritchett, DeMarcus Lawrence and Julian Neal among the names to monitor, while the Rams also have 3 out, including Josh Wallace and Omar Speights.",
+        "text": "Watch the injury report: Seattle has 2 players out and 3 questionable (Zach Charbonnet among the names to monitor), while the Rams have 1 out. Depth could swing this game, and the 12s will need to be loud from the opening snap.",
         "blurbSource": "llm"
       }
     ],
@@ -260,6 +260,12 @@
     "oddsHistory": [
       {
         "capturedAt": "2026-12-22T19:55:52.621Z",
+        "spread": -3.5,
+        "spreadTeam": "SEA",
+        "overUnder": 40.5
+      },
+      {
+        "capturedAt": "2026-12-23T01:41:32.016Z",
         "spread": -3.5,
         "spreadTeam": "SEA",
         "overUnder": 40.5
@@ -693,7 +699,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-22T19:55:52.621Z",
+    "asOf": "2026-12-23T01:41:32.016Z",
     "groups": [
       {
         "position": "offense",
@@ -1482,7 +1488,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-22T19:55:52.621Z",
+      "asOf": "2026-12-23T01:41:32.016Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -1930,7 +1936,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-22T19:55:53.060Z",
+    "asOf": "2026-12-23T01:41:32.424Z",
     "source": "sleeper",
     "report": [
       {
@@ -1955,6 +1961,14 @@
         "position": "QB",
         "status": "Out",
         "bodyPart": "Coach's Decision",
+        "notes": null
+      },
+      {
+        "playerId": "4970",
+        "name": "Quenton Nelson",
+        "position": "OL",
+        "status": "Questionable",
+        "bodyPart": "Knee",
         "notes": null
       },
       {
@@ -2128,7 +2142,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-22T19:55:53.728Z",
+    "asOf": "2026-12-23T01:41:33.173Z",
     "sgoEventId": "va4Hsydebkct3gXJMFoo",
     "espnEventId": "401873143",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2248,8 +2262,8 @@
         "line": "10.5",
         "openLine": "13.5",
         "bookmaker": "draftkings",
-        "overOdds": "-109",
-        "underOdds": "-115",
+        "overOdds": "-113",
+        "underOdds": "-111",
         "insight": "Blake Corum's receiving yards line has dropped from 13.5 to 10.5 at DraftKings, with the over at -110 and the under at -114, but there's no player trend data here to show whether that move reflects a real edge, so it's just a low number in a game projected for 40.5 total points.",
         "blurbSource": "llm"
       },
@@ -2428,8 +2442,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+118",
-        "underOdds": "-158",
+        "overOdds": "+128",
+        "underOdds": "-172",
         "insight": "FanDuel has Cooper Kupp's 1st-quarter receiving yards at 0.5, unchanged since open, with the under (-154, about 61% implied) favored over the over (+116, about 46%), meaning the book leans toward him not catching a pass in the first quarter against the Rams, but there's no player trend data here to suggest the line is off in either direction.",
         "blurbSource": "llm"
       },
@@ -2440,10 +2454,10 @@
         "betTypeID": "ou",
         "marketName": "Cooper Kupp 2nd Quarter Receiving Yards",
         "side": "sea",
-        "line": "1.5",
+        "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
+        "overOdds": "-110",
         "underOdds": "-118",
         "insight": "Cooper Kupp's 2nd-quarter receiving yards line on FanDuel has ticked up from 0.5 to 1.5 (Over -118, Under -112) for Seattle's home game against the Rams (SEA -3.5, total 40.5), but there's no player trend data here to suggest an edge either way.",
         "blurbSource": "llm"
@@ -2458,8 +2472,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+122",
-        "underOdds": "-162",
+        "overOdds": "+130",
+        "underOdds": "-174",
         "insight": "FanDuel has Cooper Kupp's 3rd-quarter receiving yards at 0.5, unchanged since open, with the under favored at -154 (over +116), so the market expects him to more likely be held without a catch that quarter in a low-total (40.5) Rams game, but there's no player trend data here to suggest the line is off either way.",
         "blurbSource": "llm"
       },
@@ -2473,8 +2487,8 @@
         "line": "20.5",
         "openLine": "21.5",
         "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
+        "overOdds": "-118",
+        "underOdds": "-112",
         "insight": "Jaxon Smith-Njigba's first-quarter receiving yards line has dipped from 21.5 to 20.5 at FanDuel with both sides priced at -114, but there's no player trend data here to suggest an edge either way, and the low 40.5 game total against the Rams is the only context on offer.",
         "blurbSource": "llm"
       },
@@ -2533,8 +2547,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+136",
-        "underOdds": "-182",
+        "overOdds": "+140",
+        "underOdds": "-188",
         "insight": "FanDuel's line on Rashid Shaheed's 2nd-quarter receiving yards is 0.5 (unchanged from open), with the under at -188 implying the book sees him going catchless in that quarter as the more likely outcome in a low-total (40.5) Seahawks-Rams game, but there's no player trend data here to suggest either side has a real edge.",
         "blurbSource": "llm"
       },
@@ -2563,8 +2577,8 @@
         "line": "18.5",
         "openLine": "19.5",
         "bookmaker": "fanduel",
-        "overOdds": "-108",
-        "underOdds": "-122",
+        "overOdds": "-110",
+        "underOdds": "-120",
         "insight": "Blake Corum's 1st-quarter rushing line on FanDuel has dipped from 19.5 to 18.5 (over -118, under -112) for a low-scoring projected game (total 40.5, Seattle -3.5), but there's no player trend data here to suggest a real edge either way.",
         "blurbSource": "llm"
       },
@@ -2578,8 +2592,8 @@
         "line": "17.5",
         "openLine": "17.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-110",
+        "underOdds": "-120",
         "insight": "Blake Corum's 2nd-quarter rushing line has ticked up from 17.5 to 18.5 with the under slightly pricier (-120 vs. -110 over) in a low-total (40.5) Rams-at-Seahawks game, but there's no player trend data here to suggest a real edge either way.",
         "blurbSource": "llm"
       },
@@ -2593,8 +2607,8 @@
         "line": "15.5",
         "openLine": "15.5",
         "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
+        "overOdds": "-118",
+        "underOdds": "-112",
         "insight": "Blake Corum's 3rd-quarter rushing line sits at 15.5 on FanDuel, unchanged since open, with the over slightly pricier at -120 versus -110 on the under; there's no player trend data here to suggest an edge, only a low 40.5 total against a Seattle defense allowing about 16.6 points per game.",
         "blurbSource": "llm"
       },
@@ -2638,8 +2652,8 @@
         "line": "4.5",
         "openLine": "3.5",
         "bookmaker": "fanduel",
-        "overOdds": "-104",
-        "underOdds": "-128",
+        "overOdds": "-102",
+        "underOdds": "-130",
         "insight": "Kyren Williams' 3rd-quarter rushing line has moved up from 3.5 to 4.5 at FanDuel with the under priced at -128 versus -104 for the over, and in a low-total (40.5) game against a Seattle defense allowing about 16.6 points per game, but there's no player trend data here, so there's no real edge to point to either way.",
         "blurbSource": "llm"
       },
@@ -2698,8 +2712,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+158",
-        "underOdds": "-215",
+        "overOdds": "+146",
+        "underOdds": "-198",
         "insight": "FanDuel has Blake Corum's 2nd-quarter receiving yards at 0.5 (unchanged since open), with the under at -225 implying roughly a 69% chance he doesn't record a catch for positive yards in that quarter against Seattle, but there's no player trend data here to suggest the market is off in either direction.",
         "blurbSource": "llm"
       },
@@ -2758,8 +2772,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+194",
-        "underOdds": "-270",
+        "overOdds": "+182",
+        "underOdds": "-250",
         "insight": "FanDuel has Blake Corum's 3rd-quarter receiving yards for the Rams at Seattle at 0.5, unchanged since open, with the under at -270 (about a 73% implied chance he gets no catch yardage that quarter) versus +194 on the over, but there's no trend data here to suggest any real edge either way.",
         "blurbSource": "llm"
       },
@@ -2802,9 +2816,9 @@
         "side": "sea",
         "line": "9.5",
         "openLine": "8.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
+        "bookmaker": "draftkings",
+        "overOdds": "-109",
+        "underOdds": "-119",
         "insight": "AJ Barner's first-half receiving yards line sits at 8.5 with even +100 odds on both sides and no movement since open, and with no player trend data available, the only context is a low-scoring projection (40.5 total, SEA -3.5 at home vs. the Rams), so there's no clear edge either way.",
         "blurbSource": "llm"
       },
@@ -2815,11 +2829,11 @@
         "betTypeID": "ou",
         "marketName": "Kyren Williams 1st Half Receiving Yards",
         "side": "opponent",
-        "line": "6.5",
+        "line": "5.5",
         "openLine": "6.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
+        "bookmaker": "draftkings",
+        "overOdds": "-119",
+        "underOdds": "-109",
         "insight": "Kyren Williams' first-half receiving yards line has dipped from 6.5 to 5.5 with even +100 odds on both sides, but there's no player trend data here to suggest an edge either way, so the only real context is a low-scoring 40.5 total in a game where Seattle is favored by 3.5 at home.",
         "blurbSource": "llm"
       },
@@ -2830,11 +2844,11 @@
         "betTypeID": "ou",
         "marketName": "Kyren Williams 1st Half Rushing Yards",
         "side": "opponent",
-        "line": "10.5",
+        "line": "9.5",
         "openLine": "11.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
+        "bookmaker": "draftkings",
+        "overOdds": "-107",
+        "underOdds": "-121",
         "insight": "Kyren Williams' first-half rushing line has dipped from 11.5 to 10.5 at even money on both sides, and in a low-total (40.5) game against a Seattle defense allowing about 16.6 points per game, that's the only context available, since there's no player trend data to suggest a real edge either way.",
         "blurbSource": "llm"
       },
@@ -2905,7 +2919,7 @@
         "betTypeID": "ou",
         "marketName": "Colby Parkinson Receiving Yards",
         "side": "opponent",
-        "line": "33.5",
+        "line": "32.5",
         "openLine": "34.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -2920,11 +2934,11 @@
         "betTypeID": "ou",
         "marketName": "Blake Corum 1st Half Receiving Yards",
         "side": "opponent",
-        "line": "2.5",
+        "line": "3.5",
         "openLine": "1.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
+        "bookmaker": "draftkings",
+        "overOdds": "-113",
+        "underOdds": "-115",
         "insight": "Blake Corum's first-half receiving yards line sits at 1.5 with even +100 odds on both sides and hasn't moved from its opening number, and with no player trend data provided there's no real edge to point to either way.",
         "blurbSource": "llm"
       },
@@ -2938,8 +2952,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+188",
-        "underOdds": "-250",
+        "overOdds": "+174",
+        "underOdds": "-240",
         "insight": "FanDuel's line on Blake Corum's 1st-quarter receiving yards sits at 0.5 (unchanged since open), with the under at -270 (about 73% implied) and the over at +194 (about 34%), so the book expects him not to record a first-quarter catch, though there's no player trend data here to suggest an edge either way.",
         "blurbSource": "llm"
       },
@@ -2950,7 +2964,7 @@
         "betTypeID": "ou",
         "marketName": "Colby Parkinson 1st Half Receiving Yards",
         "side": "opponent",
-        "line": "14.5",
+        "line": "13.5",
         "openLine": "14.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -2965,7 +2979,7 @@
         "betTypeID": "ou",
         "marketName": "Colby Parkinson 1st Quarter Receiving Yards",
         "side": "opponent",
-        "line": "4.5",
+        "line": "3.5",
         "openLine": "3.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
@@ -2980,11 +2994,11 @@
         "betTypeID": "ou",
         "marketName": "Cooper Kupp 1st Half Receiving Yards",
         "side": "sea",
-        "line": "9.5",
+        "line": "10.5",
         "openLine": "10.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
+        "bookmaker": "draftkings",
+        "overOdds": "-111",
+        "underOdds": "-117",
         "insight": "Cooper Kupp's first-half receiving line has slipped from 10.5 to 9.5 yards at even +100 odds on both sides, and with no player trend data provided, the only context is a low 40.5 total in Seattle's home game against the Rams, so there's no clear edge either way.",
         "blurbSource": "llm"
       },
@@ -2995,11 +3009,11 @@
         "betTypeID": "ou",
         "marketName": "Jaxon Smith-Njigba 1st Half Receiving Yards",
         "side": "sea",
-        "line": "46.5",
+        "line": "50.5",
         "openLine": "47.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
+        "bookmaker": "draftkings",
+        "overOdds": "-114",
+        "underOdds": "-113",
         "insight": "Jaxon Smith-Njigba's first-half receiving line has dipped from 47.5 to 46.5 at even money on both sides, in a low-total (40.5) home game with Seattle favored by 3.5 over the Rams, but there's no player trend data here to suggest a real edge either way.",
         "blurbSource": "llm"
       },
@@ -3012,9 +3026,9 @@
         "side": "sea",
         "line": "6.5",
         "openLine": "6.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
+        "bookmaker": "draftkings",
+        "overOdds": "-118",
+        "underOdds": "-110",
         "insight": "Rashid Shaheed's first-half receiving yards line sits at a low 6.5 with even +100 odds on both sides and no movement from the open, and with no player trend data available here, beyond a home game against the Rams with Seattle favored by 3.5 and a modest 40.5 total, there's no real edge to point to either way.",
         "blurbSource": "llm"
       },
@@ -3100,12 +3114,57 @@
         "betTypeID": "ou",
         "marketName": "Blake Corum 1st Half Rushing Yards",
         "side": "opponent",
-        "line": "37.5",
+        "line": "38.5",
         "openLine": "37.5",
+        "bookmaker": "draftkings",
+        "overOdds": "-110",
+        "underOdds": "-118",
+        "insight": "Blake Corum's first-half rushing line has ticked up from 37.5 to 38.5 with even +100 odds on both sides, and while Seattle comes in as a 3.5-point home favorite allowing just 16.6 points per game, there's no player trend data here to suggest a real edge either way.",
+        "blurbSource": "llm"
+      },
+      {
+        "statID": "receiving_yards",
+        "playerId": "DAVANTE_ADAMS_1_NFL",
+        "periodID": "game",
+        "betTypeID": "ou",
+        "marketName": "Davante Adams Receiving Yards",
+        "side": "opponent",
+        "line": "43.5",
+        "openLine": "49.5",
+        "bookmaker": "fanduel",
+        "overOdds": "-114",
+        "underOdds": "-114",
+        "insight": "Davante Adams' receiving yards line has dropped from 49.5 to 43.5 at FanDuel with -114 on both sides, in a game with a modest 40.5 total, but there's no player trend data here to say whether that move creates any real edge either way.",
+        "blurbSource": "llm"
+      },
+      {
+        "statID": "receiving_yards",
+        "playerId": "DAVANTE_ADAMS_1_NFL",
+        "periodID": "1q",
+        "betTypeID": "ou",
+        "marketName": "Davante Adams 1st Quarter Receiving Yards",
+        "side": "opponent",
+        "line": "3.5",
+        "openLine": "5.5",
+        "bookmaker": "fanduel",
+        "overOdds": "-118",
+        "underOdds": "-112",
+        "insight": "FanDuel has dropped Davante Adams' 1st-quarter receiving yards line from 5.5 to 3.5 (over -118, under -112) in a low-total (40.5) game against Seattle, but there's no player trend data here to say whether that move creates any real edge either way.",
+        "blurbSource": "llm"
+      },
+      {
+        "statID": "receiving_yards",
+        "playerId": "DAVANTE_ADAMS_1_NFL",
+        "periodID": "1h",
+        "betTypeID": "ou",
+        "marketName": "Davante Adams 1st Half Receiving Yards",
+        "side": "opponent",
+        "line": "16.5",
+        "openLine": "18.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
         "underOdds": "+100",
-        "insight": "Blake Corum's first-half rushing line has ticked up from 37.5 to 38.5 with even +100 odds on both sides, and while Seattle comes in as a 3.5-point home favorite allowing just 16.6 points per game, there's no player trend data here to suggest a real edge either way.",
+        "insight": "Davante Adams' first-half receiving yards line has dropped from 18.5 to 16.5 at even money on both sides in a low-total (40.5) Rams game, but there's no player trend data here to suggest an edge either way.",
         "blurbSource": "llm"
       }
     ],
@@ -3272,8 +3331,36 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-22T19:55:53.306Z",
+    "asOf": "2026-12-23T01:41:32.670Z",
     "items": [
+      {
+        "title": "Byron Murphy II's Consistency Of Play Has Helped Him To An Impressive Season Thus Far",
+        "link": "https://www.seahawks.com/news/byron-murphy-ii-s-consistency-of-play-has-helped-him-to-an-impressive-season-thus-far",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-23T01:26:32.000Z",
+        "description": "Seahawks defensive tackle Byron Murphy II is playing at a dominant level in his third year."
+      },
+      {
+        "title": "Seahawks Mailbag: Recognition For Byron Murphy II, Sam Darnold Heating Up & More",
+        "link": "https://www.seahawks.com/news/seahawks-mailbag-recognition-for-byron-murphy-ii-sam-darnold-heating-up-more",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-23T01:24:18.000Z",
+        "description": "You had Seahawks questions; we have answers."
+      },
+      {
+        "title": "Seahawks To Wear Rivalries Uniforms Against Rams During First Head-To-Head Rivalries Game In Week 16",
+        "link": "https://www.seahawks.com/news/seahawks-to-wear-rivalries-uniforms-against-rams-during-first-head-to-head-rivalries-game-in-week-16",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-22T22:00:00.000Z",
+        "description": "The Seahawks will wear their Rivalries uniforms in Week 16 against the Rams."
+      },
+      {
+        "title": "Seahawks playoff picture: How Seattle can clinch a Wild Card (or be eliminated) in Week 17",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-nfl-playoffs/183056/seahawks-playoff-picture-clinch-elimination-scenarios-week-17",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-22T19:28:30.000Z",
+        "description": "The Seattle Seahawks currently sit in the last NFC Wild Card spot entering Christmas week. While it would’ve been nice for the Seahawks to be in a “win-and-in” situation against the Los Angeles Rams, results elsewhere in Week 15 didn’t break Seattle’s way. Seattle nevertheless still controls its fate, and winning out would guarantee a […]"
+      },
       {
         "title": "Jaxon Smith-Njigba Leads All Receivers In Pro Bowl Voting, Five Other Seahawks Among Top 10 In Position Groups",
         "link": "https://www.seahawks.com/news/jaxon-smith-njigba-leads-all-receivers-in-pro-bowl-voting-four-others-among-top-10-in-position-groups",
@@ -3289,46 +3376,18 @@
         "description": "Time, TV, radio, live stream, and everything else you need to know to follow the Week 16 action vs. the Los Angeles Rams at Lumen Field."
       },
       {
+        "title": "NFL flexes Seahawks vs. Panthers to lead game status on CBS",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-game-information/183069/nfl-flexes-seahawks-vs-panthers-cbs-week-17",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-22T17:17:44.000Z",
+        "description": "The NFL has made several changes to its Week 17 schedule, and while the Seattle Seahawks and Carolina Panthers will not make its way onto Sunday Night Football, it will likely gain more visibility thanks to a network switch. Originally slated for FOX, the Seahawks and Panthers has been shifted over to CBS, with the […]"
+      },
+      {
         "title": "Seahawks News: Seahawks getting help from reinforcements",
         "link": "https://www.fieldgulls.com/seattle-seahawks-news/183062/seahawks-news-seahawks-getting-help-from-reinforcements",
         "source": "Field Gulls",
         "publishedAt": "2026-12-22T14:00:00.000Z",
         "description": "In Today’s Links: another look at Jaxon Smith-Njigba and his gaudy numbers, Seattle Seahawks players who are flying under the radar (as they say), a Coach Macdonald presser, previews for Friday’s inter-divisional match-up against the Los Angeles Rams, injury updates, reviews of last weekend’s game, and much more. How are you feeling about Friday’s game? […]"
-      },
-      {
-        "title": "Seahawks fan chat: Chiefs host Patriots on ‘Monday Night Football’",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/183042/seahawks-fan-chat-chiefs-host-patriots-monday-night-football",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-22T01:01:46.000Z",
-        "description": "The Seattle Seahawks hold wins over both the Kansas City Chiefs and New England Patriots, which impacted both teams in their respective AFC playoff standings. Kansas City is a game back of the Denver Broncos for the top spot in the AFC West, while the Patriots are just trying to get into the playoffs. Their […]"
-      },
-      {
-        "title": "Enemy Reaction 2026: Philadelphia Eagles",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/182893/enemy-reaction-2026-nfl-season-philadelphia-eagles-fans",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-22T00:44:47.000Z",
-        "description": "The Seattle Seahawks had it easy at home against the Dallas Cowboys and New York Giants, but it was anything but easy against the lowly Philadelphia Eagles. For much of Saturday evening, the Seahawks were trailing in Philadelphia, but the Super Bowl champs dug deep for a pivotal 25-17 win to stay in playoff position […]"
-      },
-      {
-        "title": "Seahawks Prepare For Third Straight Game On Short Rest: 'We're Going To Have A Good Plan'",
-        "link": "https://www.seahawks.com/news/seahawks-prepare-for-third-straight-game-on-short-rest-we-re-going-to-have-a-good-plan",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-22T00:04:05.000Z",
-        "description": "The Seahawks are preparing to play a third straight game on short rest, but players and head coach Mike Macdonald are confident in the plan in place for this week."
-      },
-      {
-        "title": "Seahawks open Julian Neal’s practice window, could return vs. Rams",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-roster/182982/seahawks-open-julian-neal-practice-window-could-return-vs-rams",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-21T23:29:23.000Z",
-        "description": "Although the Seattle Seahawks’ cornerback room could remain thin for another week, they’re set to regain some secondary depth in the near future — potentially as soon as their Christmas Day clash. The Seahawks are opening rookie CB Julian Neal’s (hamstring) 21-day practice window with the hope he can suit up on Friday against the […]"
-      },
-      {
-        "title": "CB Julian Neal Designated For Return To Practice",
-        "link": "https://www.seahawks.com/news/cb-julian-neal-designated-for-return-to-practice",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-21T22:34:03.000Z",
-        "description": "Rookie cornerback Julian Neal was designated for return to practice on Monday."
       }
     ]
   }
