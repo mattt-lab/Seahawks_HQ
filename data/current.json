@@ -8,11 +8,11 @@
   },
   "record": {
     "overall": {
-      "wins": 9,
+      "wins": 10,
       "losses": 5,
       "ties": 0,
       "winPercent": 0.6428571,
-      "streak": 3,
+      "streak": 4,
       "pointDifferential": 107,
       "playoffSeed": 7,
       "avgPointsAgainst": 16.571428,
@@ -228,12 +228,12 @@
       ]
     },
     "live": {
-      "status": "in_progress",
-      "awayScore": 7,
-      "homeScore": 3,
-      "period": 2,
-      "clock": "2:00",
-      "winProbability": 56.8
+      "status": "final",
+      "awayScore": 13,
+      "homeScore": 20,
+      "period": null,
+      "clock": null,
+      "winProbability": null
     },
     "whatToWatch": [
       {
@@ -2765,7 +2765,7 @@
       }
     ],
     "atsRecord": {
-      "wins": 6,
+      "wins": 7,
       "losses": 6,
       "pushes": 2
     },
@@ -2923,6 +2923,17 @@
         "oppScore": 17,
         "result": "no-cover",
         "detectedAt": "2026-12-20T02:11:29.259Z"
+      },
+      {
+        "eventId": "401873143",
+        "week": 16,
+        "opponent": "LAR",
+        "closingSpread": -3.5,
+        "closingSpreadTeam": "SEA",
+        "seaScore": 20,
+        "oppScore": 13,
+        "result": "cover",
+        "detectedAt": "2026-12-26T08:55:29.977Z"
       }
     ]
   },
