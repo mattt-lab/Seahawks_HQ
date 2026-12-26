@@ -229,11 +229,11 @@
     },
     "live": {
       "status": "in_progress",
-      "awayScore": null,
-      "homeScore": null,
-      "period": null,
-      "clock": null,
-      "winProbability": null
+      "awayScore": 7,
+      "homeScore": 3,
+      "period": 2,
+      "clock": "2:00",
+      "winProbability": 56.8
     },
     "whatToWatch": [
       {
