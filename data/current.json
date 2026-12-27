@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 16,
-    "lastUpdated": "2026-12-26T18:07:56.046Z"
+    "lastUpdated": "2026-12-27T01:00:16.745Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-26T18:07:55.599Z",
+    "asOf": "2026-12-27T01:00:16.171Z",
     "entries": [
       {
         "teamId": "25",
@@ -101,7 +101,7 @@
     "weather": null,
     "broadcast": null,
     "odds": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "spread": -3.5,
       "spreadTeam": "SEA",
       "details": "SEA -3.5",
@@ -336,6 +336,12 @@
       },
       {
         "capturedAt": "2026-12-26T18:07:56.046Z",
+        "spread": -3.5,
+        "spreadTeam": "SEA",
+        "overUnder": 37.5
+      },
+      {
+        "capturedAt": "2026-12-27T01:00:16.745Z",
         "spread": -3.5,
         "spreadTeam": "SEA",
         "overUnder": 37.5
@@ -769,7 +775,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-26T18:07:56.045Z",
+    "asOf": "2026-12-27T01:00:16.745Z",
     "groups": [
       {
         "position": "offense",
@@ -910,15 +916,6 @@
             "starter": false
           },
           {
-            "id": "3116385",
-            "name": "Joe Mixon",
-            "pos": "RB",
-            "jersey": "25",
-            "age": 30,
-            "experience": 10,
-            "starter": false
-          },
-          {
             "id": "3059989",
             "name": "Nick Mullens",
             "pos": "QB",
@@ -1029,15 +1026,6 @@
             "jersey": "17",
             "age": 23,
             "experience": 4,
-            "starter": false
-          },
-          {
-            "id": "2094390",
-            "name": "Michael Dansby",
-            "pos": "CB",
-            "jersey": "37",
-            "age": 22,
-            "experience": 0,
             "starter": false
           },
           {
@@ -1429,6 +1417,15 @@
             "starter": false
           },
           {
+            "id": "2094390",
+            "name": "Michael Dansby",
+            "pos": "CB",
+            "jersey": "37",
+            "age": 22,
+            "experience": 0,
+            "starter": false
+          },
+          {
             "id": "5155179",
             "name": "Jacob De Jesus",
             "pos": "WR",
@@ -1492,6 +1489,15 @@
             "starter": false
           },
           {
+            "id": "3116385",
+            "name": "Joe Mixon",
+            "pos": "RB",
+            "jersey": "25",
+            "age": 30,
+            "experience": 10,
+            "starter": false
+          },
+          {
             "id": "5081916",
             "name": "Uso Seumalo",
             "pos": "DT",
@@ -1549,7 +1555,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-26T18:07:56.046Z",
+      "asOf": "2026-12-27T01:00:16.745Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -1997,7 +2003,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-26T18:07:56.482Z",
+    "asOf": "2026-12-27T01:00:17.053Z",
     "source": "sleeper",
     "report": [
       {
@@ -2171,7 +2177,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-26T18:07:57.336Z",
+    "asOf": "2026-12-27T01:00:18.079Z",
     "sgoEventId": "va4Hsydebkct3gXJMFoo",
     "espnEventId": "401873143",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2350,8 +2356,36 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-26T18:07:56.729Z",
+    "asOf": "2026-12-27T01:00:17.224Z",
     "items": [
+      {
+        "title": "Post-game show: More thoughts on the Seahawks’ priceless win over the Rams",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/183421/post-game-show-more-thoughts-seahawks-vs-rams-nfl-analysis",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-26T21:54:02.000Z",
+        "description": "The Seattle Seahawks are getting hot at the right time, and they find themselves within a win of the postseason after their Christmas dispatching of the Los Angeles Rams. At the end of November, the Seahawks were looking like they would miss the playoffs for the third time in four seasons. As the calendar soon […]"
+      },
+      {
+        "title": "Seahawks Next Gen Stat Of The Week: Jaxon Smith-Njigba & Sam Darnold Shine In Week 16 Win Over Rams",
+        "link": "https://www.seahawks.com/news/seahawks-next-gen-stat-of-the-week-jaxon-smith-njigba-sam-darnold-shine-in-week-16-win-over-rams",
+        "source": "Seahawks.com",
+        "publishedAt": "2026-12-26T21:44:25.000Z",
+        "description": "Jaxon Smith-Njigba and Sam Darnold both turned in impressive performances in Seattle’s Week 16 win over the Rams."
+      },
+      {
+        "title": "Seahawks fan chat: Bengals-Colts and Commanders-Vikings doubleheader",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/183307/seahawks-fan-chat-bengals-colts-and-commanders-vikings-doubleheader",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-26T20:55:00.000Z",
+        "description": "That’s right! More NFL football! Saturday gives us two games with playoff implications, one of which loosely affects the Seattle Seahawks. The first game is the AFC North leading Cincinnati Bengals against the already eliminated Indianapolis Colts. Cincy would take a giant step towards a return to the playoffs with a win over Indy and […]"
+      },
+      {
+        "title": "Words of Prey, Seahawks-Rams: There’s only room for one superteam in this rivalry",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/183348/words-of-prey-seahawks-rams-theres-only-room-for-one-superteam-rivalry",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-26T19:01:45.000Z",
+        "description": "A game this complex or a season this long doesn’t turn on a single play, or a ten-second sequence of successive plays. But if it did… …if it did, it would be Jarran Reed and Byron Murphy stopping Matthew Stafford on a quarterback sneak, followed immediately by the eventual game-winning touchdown. Which eventual game-winning touchdown? […]"
+      },
       {
         "title": "Seahawks Droppings: Joy to the world… the Seahawks beat the Rams again!",
         "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/183349/seahawks-droppings-joy-to-the-world-seahawks-win-rams-christmas-nfl-analysis",
@@ -2379,34 +2413,6 @@
         "source": "Seahawks.com",
         "publishedAt": "2026-12-26T08:14:45.000Z",
         "description": "The Seattle Seahawks completed their regular-season home schedule with a critical win over the Rams on Christmas Day."
-      },
-      {
-        "title": "Jaxon Smith-Njigba Once Again Shines In Seahawks' Win Over Rams: 'We need to get the MVP going'",
-        "link": "https://www.seahawks.com/news/remarkable-mvp-best-in-the-world-jaxon-smith-njigba-once-again-shines-in-the-seahawks-week-16-win-over-the-rams",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-26T08:03:55.000Z",
-        "description": "Jaxon Smith-Njigba added another superlative performance to a season full of them to help the Seahawks to a 20-13 win over the Rams."
-      },
-      {
-        "title": "Emanuel Wilson's Career-Best Rushing Performance Sets Tone For Seahawks Offense",
-        "link": "https://www.seahawks.com/news/emanuel-wilson-s-career-best-rushing-performance-sets-tone-for-seahawks-offense",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-26T07:57:26.000Z",
-        "description": "Seattle’s run game thrived behind Emanuel Wilson's career-best performance in Friday’s 20-13 win over the Rams."
-      },
-      {
-        "title": "Jaxon Smith-Njigba made more NFL history against the Rams",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/183382/seahawks-jaxon-smith-njigba-made-more-nfl-history-vs-rams",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-26T07:35:15.000Z",
-        "description": "The push for Seattle Seahawks receiver Jaxon Smith-Njigba to surpass Calvin Johnson’s all-time single season mark for receiving yards will come down to the wire, but that doesn’t mean JSN hasn’t done things that no other receiver has ever done. With his 9 catches for 121 yards and touchdown against the Los Angeles Rams, JSN […]"
-      },
-      {
-        "title": "Seahawks Show 'Competitive Stamina' On Way To Their Fourth Straight Win",
-        "link": "https://www.seahawks.com/news/seahawks-show-competitive-stamina-on-the-way-to-their-fourth-straight-win",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-26T07:35:07.000Z",
-        "description": "The Seahawks won their fourth consecutive game, and third straight on short rest, to bolster their playoff chances."
       }
     ]
   }
