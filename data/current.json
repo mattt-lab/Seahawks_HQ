@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 16,
-    "lastUpdated": "2026-12-27T01:00:16.745Z"
+    "lastUpdated": "2026-12-27T18:29:25.312Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-27T01:00:16.171Z",
+    "asOf": "2026-12-27T18:29:24.940Z",
     "entries": [
       {
         "teamId": "25",
@@ -101,7 +101,7 @@
     "weather": null,
     "broadcast": null,
     "odds": {
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "spread": -3.5,
       "spreadTeam": "SEA",
       "details": "SEA -3.5",
@@ -341,7 +341,7 @@
         "overUnder": 37.5
       },
       {
-        "capturedAt": "2026-12-27T01:00:16.745Z",
+        "capturedAt": "2026-12-27T18:29:25.312Z",
         "spread": -3.5,
         "spreadTeam": "SEA",
         "overUnder": 37.5
@@ -419,7 +419,7 @@
       "seaScore": 31,
       "oppScore": 33,
       "opponentRecord": {
-        "wins": 6,
+        "wins": 7,
         "losses": 7,
         "ties": 1
       }
@@ -775,7 +775,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-27T01:00:16.745Z",
+    "asOf": "2026-12-27T18:29:25.311Z",
     "groups": [
       {
         "position": "offense",
@@ -1555,7 +1555,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-27T01:00:16.745Z",
+      "asOf": "2026-12-27T18:29:25.312Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -2003,7 +2003,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-27T01:00:17.053Z",
+    "asOf": "2026-12-27T18:29:25.786Z",
     "source": "sleeper",
     "report": [
       {
@@ -2177,7 +2177,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-27T01:00:18.079Z",
+    "asOf": "2026-12-27T18:29:26.667Z",
     "sgoEventId": "va4Hsydebkct3gXJMFoo",
     "espnEventId": "401873143",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2356,8 +2356,36 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-27T01:00:17.224Z",
+    "asOf": "2026-12-27T18:29:26.037Z",
     "items": [
+      {
+        "title": "Seahawks fan chat: NFL Week 16 Sunday games open thread",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/183458/seahawks-fan-chat-nfl-week-16-sunday-games-open-thread",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-27T17:15:00.000Z",
+        "description": "The Seattle Seahawks won on Christmas and are inching closer to the playoffs, and we get to have a stress-free Sunday! There’s not a single game on the Week 16 Sunday slate that affects Seattle’s playoff odds, although there’s one game in which I know there will be partisan cheering. First off, let’s put our […]"
+      },
+      {
+        "title": "Enemy Reaction 2026: Los Angeles Rams",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/183429/enemy-reaction-2026-los-angeles-rams-fan-meltdown-nfl-christmas",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-27T15:00:00.000Z",
+        "description": "The Seattle Seahawks made sure Christmas would be very merry, knocking off the Los Angeles Rams in their home finale. While the final score was 20-13, the game really wasn’t as close as suggested, and Seattle thoroughly deserved the victory. It doesn’t quite clinch the playoffs for the Seahawks, but they’re a win or a […]"
+      },
+      {
+        "title": "Seahawks News: After rough start, Seahawks smelling playoffs",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-news/183462/seahawks-news-after-rough-start-seahawks-smelling-playoffs",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-27T14:00:00.000Z",
+        "description": "In Today’s Links: a look at the Quenton Nelson trade and it’s impact on the Seattle Seahawks’ recent success. four wins in 19 days is something to be proud of, several looks back at Friday’s win over the Los Angeles Rams, how the refs did us dirty, checking in with Jaxon Smit-Njigba’s numbers, and more. […]"
+      },
+      {
+        "title": "Seahawks playoff picture: Stunning Vikings loss impacts Seahawks’ No. 6 seed odds",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-nfl-playoffs/183435/seahawks-playoff-picture-nfc-wild-card-seeding-vikings-lions",
+        "source": "Field Gulls",
+        "publishedAt": "2026-12-27T04:39:49.000Z",
+        "description": "The Seattle Seahawks are on the verge of clinching a Wild Card spot in the NFC after beating the Los Angeles Rams, but perhaps the idea of them being the inevitable No. 7 seed has to be changed. After being up 10-0 early, the Minnesota Vikings collapsed at home and lost 17-10 to the Washington […]"
+      },
       {
         "title": "Post-game show: More thoughts on the Seahawks’ priceless win over the Rams",
         "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/183421/post-game-show-more-thoughts-seahawks-vs-rams-nfl-analysis",
@@ -2385,34 +2413,6 @@
         "source": "Field Gulls",
         "publishedAt": "2026-12-26T19:01:45.000Z",
         "description": "A game this complex or a season this long doesn’t turn on a single play, or a ten-second sequence of successive plays. But if it did… …if it did, it would be Jarran Reed and Byron Murphy stopping Matthew Stafford on a quarterback sneak, followed immediately by the eventual game-winning touchdown. Which eventual game-winning touchdown? […]"
-      },
-      {
-        "title": "Seahawks Droppings: Joy to the world… the Seahawks beat the Rams again!",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/183349/seahawks-droppings-joy-to-the-world-seahawks-win-rams-christmas-nfl-analysis",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-26T15:00:00.000Z",
-        "description": "Merry Christmas everyone!! What a perfect capper to a wonderful Christmas holiday, as the Seattle Seahawks stuffed the Los Angeles Rams stockings full of coal on their way to an extremely satisfying 20-13 victory. This win brings the Seahawks ever closer to clinching a playoff spot and essentially eliminates the “Preseason Super Bowl Champion” Rams. […]"
-      },
-      {
-        "title": "Seahawks News: Seahawks, 12s shackle the Rams in last home game of 2026",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-news/183404/seahawks-news-seahawks-12s-shackle-the-rams-in-last-home-game-of-2026",
-        "source": "Field Gulls",
-        "publishedAt": "2026-12-26T14:04:05.000Z",
-        "description": "Our Seattle Seahawks are playing their best football of the season. Yesterday’s victory against the Los Angeles Rams was further evidence to the point. Sam Darnold looked in control and decisive, the run game was brutal and efficient, and the Dark Side was … dark. Oh, and JSN. There is much more information than that […]"
-      },
-      {
-        "title": "Sam Darnold Leads Seahawks Offense To Another Efficient, Turnover-Free Outing In Week 16",
-        "link": "https://www.seahawks.com/news/sam-darnold-leads-seahawks-offense-to-another-efficient-turnover-free-performance-in-week-16",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-26T08:33:58.000Z",
-        "description": "Sam Darnold and the offense played turnover-free football for the fourth straight week to help the Seahawks to a 20-13 win over the Rams."
-      },
-      {
-        "title": "Seahawks Appreciate 'Incredible Atmosphere' In Franchise's First-Ever Game On Christmas",
-        "link": "https://www.seahawks.com/news/seahawks-appreciate-incredible-atmosphere-in-franchise-s-first-ever-game-on-christmas",
-        "source": "Seahawks.com",
-        "publishedAt": "2026-12-26T08:14:45.000Z",
-        "description": "The Seattle Seahawks completed their regular-season home schedule with a critical win over the Rams on Christmas Day."
       }
     ]
   }
