@@ -3,8 +3,8 @@
     "teamId": "26",
     "season": 2026,
     "seasonType": "REG",
-    "week": 16,
-    "lastUpdated": "2026-12-27T18:29:25.312Z"
+    "week": 17,
+    "lastUpdated": "2026-12-28T01:36:12.594Z"
   },
   "record": {
     "overall": {
@@ -32,18 +32,18 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2026-12-27T18:29:24.940Z",
+    "asOf": "2026-12-28T01:36:12.242Z",
     "entries": [
       {
         "teamId": "25",
         "abbr": "SF",
         "wins": 13,
-        "losses": 1,
+        "losses": 2,
         "ties": 0,
-        "winPercent": 0.9285714,
+        "winPercent": 0.8666667,
         "gamesBehind": 0,
-        "streak": 7,
-        "pointDifferential": 148
+        "streak": -1,
+        "pointDifferential": 137
       },
       {
         "teamId": "26",
@@ -52,7 +52,7 @@
         "losses": 5,
         "ties": 0,
         "winPercent": 0.6666667,
-        "gamesBehind": 3.5,
+        "gamesBehind": 3,
         "streak": 4,
         "pointDifferential": 114
       },
@@ -63,7 +63,7 @@
         "losses": 7,
         "ties": 0,
         "winPercent": 0.53333336,
-        "gamesBehind": 5.5,
+        "gamesBehind": 5,
         "streak": -1,
         "pointDifferential": 52
       },
@@ -71,44 +71,50 @@
         "teamId": "22",
         "abbr": "ARI",
         "wins": 4,
-        "losses": 10,
+        "losses": 11,
         "ties": 0,
-        "winPercent": 0.2857143,
+        "winPercent": 0.26666668,
         "gamesBehind": 9,
-        "streak": -1,
-        "pointDifferential": -162
+        "streak": -2,
+        "pointDifferential": -187
       }
     ]
   },
   "nextGame": {
-    "eventId": "401873143",
-    "week": 16,
+    "eventId": "401873167",
+    "week": 17,
     "seasonType": "REG",
-    "date": "2026-12-26T01:15Z",
-    "homeAway": "home",
+    "date": "2027-01-03T18:00Z",
+    "homeAway": "away",
     "opponent": {
-      "id": "14",
-      "abbr": "LAR",
-      "name": "Los Angeles Rams"
+      "id": "29",
+      "abbr": "CAR",
+      "name": "Carolina Panthers"
     },
     "venue": {
-      "name": "Lumen Field",
-      "city": "Seattle",
-      "state": "WA",
+      "name": "Bank of America Stadium",
+      "city": "Charlotte",
+      "state": "NC",
       "surface": null,
       "indoor": false
     },
-    "weather": null,
+    "weather": {
+      "tempF": 59,
+      "precipPercent": 0,
+      "windMph": 5,
+      "condition": "Overcast",
+      "forecastFor": "2027-01-03T13:00"
+    },
     "broadcast": null,
     "odds": {
       "provider": "DraftKings",
-      "spread": -3.5,
+      "spread": 3.5,
       "spreadTeam": "SEA",
       "details": "SEA -3.5",
-      "overUnder": 37.5,
+      "overUnder": 46.5,
       "moneyline": {
-        "sea": -201,
-        "opp": 168
+        "sea": -194,
+        "opp": 162
       }
     },
     "seriesHistory": {
@@ -120,69 +126,11 @@
         "sacksPerGame": 2.6670000553131104
       },
       "opponent": {
-        "avgPointsAgainst": 19.133333,
-        "sacksPerGame": 1.7999999523162842
+        "avgPointsAgainst": 25.333334,
+        "sacksPerGame": 1.9329999685287476
       }
     },
-    "gameStory": {
-      "turnoversByTeam": {
-        "LAR": 2
-      },
-      "scoringPlays": [
-        {
-          "team": "LAR",
-          "text": "Blake Corum 1 Yd Rush (Brandon McManus Kick)",
-          "period": 1,
-          "awayScore": 7,
-          "homeScore": 0
-        },
-        {
-          "team": "SEA",
-          "text": "Jason Myers 57 Yd Field Goal",
-          "period": 1,
-          "awayScore": 7,
-          "homeScore": 3
-        },
-        {
-          "team": "SEA",
-          "text": "AJ Barner 1 Yd Rush (Jason Myers Kick) (Jason Myers Kick)",
-          "period": 2,
-          "awayScore": 7,
-          "homeScore": 10
-        },
-        {
-          "team": "LAR",
-          "text": "Brandon McManus 31 Yd Field Goal",
-          "period": 2,
-          "awayScore": 10,
-          "homeScore": 10
-        },
-        {
-          "team": "SEA",
-          "text": "Jaxon Smith-Njigba 29 Yd pass from Sam Darnold (Jason Myers Kick)",
-          "period": 4,
-          "awayScore": 10,
-          "homeScore": 17
-        },
-        {
-          "team": "SEA",
-          "text": "Jason Myers 39 Yd Field Goal ",
-          "period": 4,
-          "awayScore": 10,
-          "homeScore": 20
-        },
-        {
-          "team": "LAR",
-          "text": "Brandon McManus 51 Yd Field Goal",
-          "period": 4,
-          "awayScore": 13,
-          "homeScore": 20
-        }
-      ],
-      "articleHeadline": "Seahawks capitalize on Rams' costly fourth-down gamble to strengthen playoff position",
-      "articleDescription": "— Jarran Reed and Byron Murphy II stuffed Matthew Stafford on a fourth-down quarterback sneak, and Sam Darnold connected with Jaxon Smith-Njigba for the go-ahead touchdown on the next play as the Seattle Seahawks defeated the Los Angeles Rams 20-13 on...",
-      "articleStory": "SEATTLE -- — Jarran Reed and Byron Murphy II stuffed Matthew Stafford on a fourth-down quarterback sneak, and Sam Darnold connected with Jaxon Smith-Njigba for the go-ahead touchdown on the next play as the Seattle Seahawks defeated the Los Angeles Rams 20-13 on Friday night. With the game tied 10-10 early in the fourth quarter, Rams coach Sean McVay elected to go for it on fourth-and-1 from his own 29-yard line. Reed and Murphy stopped Stafford for no gain, giving Seattle possession deep in Rams territory. “This one is on me,” McVay said. “There’s no excuse for it. I didn’t see the front structure. It’s terrible, and it’s hard to overcome bad coaching and that one that really cost us. So, I got to live with that one.” Murphy was surprised he was left unguarded on the play and made immediate contact with the Rams quarterback. “That was a bad idea,” Murphy said. Seahawks defensive players weren't surprised McVay went for it. “He’s (McVay) very aggressive, especially in them situations like fourth and one, anything fourth to short. So I was already expecting it,” Murphy said. They were surprised by the play call sneaking Stafford. \"I thought they were going to fake it, but he quick snapped,” Reed said. “I saw him keep the ball and (I) dove in there.” Darnold threw a 29-yard touchdown pass to Smith-Njigba on the next play to give Seattle a 17-10 lead. It was Smith-Njigba’s 16th touchdown reception of the season, and he finished with 121 receiving yards. “I love that. Just take a"
-    },
+    "gameStory": null,
     "injuries": {
       "sea": [
         {
@@ -233,26 +181,26 @@
       ],
       "opponent": [
         {
-          "athleteId": "16800",
-          "name": "Davante Adams",
-          "position": "WR",
-          "status": "Injured Reserve",
-          "bodyPart": "Hamstring",
-          "side": "Left",
-          "returnDate": "2027-01-03"
-        },
-        {
-          "athleteId": "4429767",
-          "name": "Emmanuel Forbes Jr.",
-          "position": "CB",
+          "athleteId": "4362647",
+          "name": "Damien Lewis",
+          "position": "G",
           "status": "Questionable",
-          "bodyPart": "Elbow",
-          "side": "Not Specified",
+          "bodyPart": "Knee",
+          "side": "Right",
           "returnDate": "2027-01-03"
         },
         {
-          "athleteId": "4685522",
-          "name": "Ty Simpson",
+          "athleteId": "4427132",
+          "name": "Ikem Ekwonu",
+          "position": "OT",
+          "status": "Out",
+          "bodyPart": "Knee",
+          "side": "Right",
+          "returnDate": "2027-01-03"
+        },
+        {
+          "athleteId": "4428993",
+          "name": "Haynes King",
           "position": "QB",
           "status": "Out",
           "bodyPart": "Coach's Decision",
@@ -260,91 +208,61 @@
           "returnDate": "2027-01-03"
         },
         {
-          "athleteId": "4431342",
-          "name": "Brennan Presley",
-          "position": "WR",
+          "athleteId": "2576925",
+          "name": "Darren Waller",
+          "position": "TE",
           "status": "Out",
-          "bodyPart": "Coach's Decision",
+          "bodyPart": "Knee",
           "side": "Not Specified",
           "returnDate": "2027-01-03"
         },
         {
-          "athleteId": "5082391",
-          "name": "Maximus Pulley",
-          "position": "S",
+          "athleteId": "4036063",
+          "name": "Patrick Jones II",
+          "position": "LB",
           "status": "Out",
-          "bodyPart": "Coach's Decision",
+          "bodyPart": "Ankle",
           "side": "Not Specified",
           "returnDate": "2027-01-03"
         }
       ]
     },
     "live": {
-      "status": "final",
-      "awayScore": 13,
-      "homeScore": 20,
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
       "period": null,
       "clock": null,
       "winProbability": null
     },
     "whatToWatch": [
       {
-        "text": "Seattle comes home at 9-5 riding a three-game streak and favored by 3.5 over the Rams, so the 12s have every reason to bring the noise and keep this run rolling.",
+        "text": "Riding a four-game streak at 10-5, Seattle heads to Carolina as a 3.5-point road favorite and has a real chance to keep this run rolling.",
         "blurbSource": "llm"
       },
       {
-        "text": "With a 37.5 over/under, expect a grinder, and that suits a Seahawks defense allowing just 16.6 points per game and averaging nearly 2.9 sacks, a full sack more than the Rams' 1.9.",
+        "text": "The Seahawks' defense is allowing just 16.3 points per game and averaging 2.7 sacks, while Carolina is giving up 25.3 points per game, so there's a clear edge to exploit if Seattle plays its game.",
         "blurbSource": "llm"
       },
       {
-        "text": "Both teams have five players out (Irv Charles, Nick Mullens and Chase Lundt for Seattle; Ty Simpson and Brennan Presley among the Rams' absences), so depth gets tested and whoever's next man up delivers could swing it.",
+        "text": "Both sides are banged up, with Seattle missing five players (including Irv Charles, Nick Mullens, and Chase Lundt) and Carolina without four (including Damien Lewis and Ikem Ekwonu), which makes depth and next-man-up execution worth watching against a 46.5 total.",
         "blurbSource": "llm"
       }
     ],
     "recap": {
-      "text": "Sean McVay rolled the dice on fourth-and-1 from his own 29 with the score knotted at 10 early in the fourth, and Jarran Reed and Byron Murphy II smothered Matthew Stafford's sneak before he could budge. Sam Darnold made the Rams pay immediately, lofting a 29-yard strike to Jaxon Smith-Njigba, who piled up 121 yards and hauled in his 16th touchdown of the season. Jason Myers, who had already drilled a 57-yarder in the first quarter, tacked on a 39-yard field goal to put Seattle up two scores. A late Brandon McManus kick only trimmed the margin, and two Rams turnovers helped the Seahawks close out a 20-13 win at home.",
-      "blurbSource": "llm"
+      "text": null,
+      "blurbSource": null
     },
     "newsBlurb": {
-      "text": "Seattle hosts Los Angeles at Lumen Field on Christmas night for a Week 16 NFC West clash, and Jaxon Smith-Njigba brings his gaudy numbers into a divisional fight. The Seahawks are also getting help from returning reinforcements, giving Mike Macdonald's roster a timely boost against a familiar rival.",
+      "text": "Fresh off a win over the Rams, the Seahawks head to Carolina with a Wild Card berth within reach. Minnesota's home collapse against Washington, where the Vikings blew a 10-0 lead and fell 17-10, cracked open a path to the No. 6 seed, so Seattle is no longer staring at the No. 7 spot as a foregone conclusion. A road win would keep that pressure on.",
       "blurbSource": "llm"
     },
     "oddsHistory": [
       {
-        "capturedAt": "2026-12-22T19:55:52.621Z",
-        "spread": -3.5,
+        "capturedAt": "2026-12-28T01:36:12.594Z",
+        "spread": 3.5,
         "spreadTeam": "SEA",
-        "overUnder": 40.5
-      },
-      {
-        "capturedAt": "2026-12-23T19:37:01.273Z",
-        "spread": -3.5,
-        "spreadTeam": "SEA",
-        "overUnder": 40.5
-      },
-      {
-        "capturedAt": "2026-12-24T19:32:21.582Z",
-        "spread": -3.5,
-        "spreadTeam": "SEA",
-        "overUnder": 38.5
-      },
-      {
-        "capturedAt": "2026-12-25T19:20:18.646Z",
-        "spread": -3.5,
-        "spreadTeam": "SEA",
-        "overUnder": 37.5
-      },
-      {
-        "capturedAt": "2026-12-26T18:07:56.046Z",
-        "spread": -3.5,
-        "spreadTeam": "SEA",
-        "overUnder": 37.5
-      },
-      {
-        "capturedAt": "2026-12-27T18:29:25.312Z",
-        "spread": -3.5,
-        "spreadTeam": "SEA",
-        "overUnder": 37.5
+        "overUnder": 46.5
       }
     ]
   },
@@ -370,7 +288,7 @@
       "oppScore": 10,
       "opponentRecord": {
         "wins": 8,
-        "losses": 6,
+        "losses": 7,
         "ties": 0
       }
     },
@@ -395,7 +313,7 @@
       "oppScore": 7,
       "opponentRecord": {
         "wins": 4,
-        "losses": 10,
+        "losses": 11,
         "ties": 0
       }
     },
@@ -444,7 +362,7 @@
       "seaScore": 30,
       "oppScore": 23,
       "opponentRecord": {
-        "wins": 2,
+        "wins": 3,
         "losses": 12,
         "ties": 0
       }
@@ -470,7 +388,7 @@
       "oppScore": 32,
       "opponentRecord": {
         "wins": 13,
-        "losses": 1,
+        "losses": 2,
         "ties": 0
       }
     },
@@ -519,7 +437,7 @@
       "seaScore": 20,
       "oppScore": 3,
       "opponentRecord": {
-        "wins": 9,
+        "wins": 10,
         "losses": 5,
         "ties": 0
       }
@@ -570,7 +488,7 @@
       "oppScore": 3,
       "opponentRecord": {
         "wins": 4,
-        "losses": 10,
+        "losses": 11,
         "ties": 0
       }
     },
@@ -594,7 +512,7 @@
       "seaScore": 21,
       "oppScore": 13,
       "opponentRecord": {
-        "wins": 5,
+        "wins": 6,
         "losses": 9,
         "ties": 0
       }
@@ -620,7 +538,7 @@
       "oppScore": 20,
       "opponentRecord": {
         "wins": 13,
-        "losses": 1,
+        "losses": 2,
         "ties": 0
       }
     },
@@ -745,7 +663,7 @@
       "seaScore": null,
       "oppScore": null,
       "opponentRecord": {
-        "wins": 8,
+        "wins": 9,
         "losses": 6,
         "ties": 0
       }
@@ -775,7 +693,7 @@
     }
   ],
   "roster": {
-    "asOf": "2026-12-27T18:29:25.311Z",
+    "asOf": "2026-12-28T01:36:12.594Z",
     "groups": [
       {
         "position": "offense",
@@ -1555,7 +1473,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2026-12-27T18:29:25.312Z",
+      "asOf": "2026-12-28T01:36:12.594Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -2003,7 +1921,7 @@
     ]
   },
   "injuries": {
-    "asOf": "2026-12-27T18:29:25.786Z",
+    "asOf": "2026-12-28T01:36:13.023Z",
     "source": "sleeper",
     "report": [
       {
@@ -2177,9 +2095,9 @@
     ]
   },
   "predictor": {
-    "asOf": "2026-12-27T18:29:26.667Z",
-    "sgoEventId": "va4Hsydebkct3gXJMFoo",
-    "espnEventId": "401873143",
+    "asOf": "2026-12-28T01:36:13.573Z",
+    "sgoEventId": "uW9EzGmwQxqJr8DOBxXT",
+    "espnEventId": "401873167",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
     "edges": [],
     "atsRecord": {
@@ -2356,7 +2274,7 @@
     ]
   },
   "news": {
-    "asOf": "2026-12-27T18:29:26.037Z",
+    "asOf": "2026-12-28T01:36:13.226Z",
     "items": [
       {
         "title": "Seahawks fan chat: NFL Week 16 Sunday games open thread",
