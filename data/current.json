@@ -4,7 +4,7 @@
     "season": 2026,
     "seasonType": "REG",
     "week": 17,
-    "lastUpdated": "2027-01-01T20:52:59.620Z"
+    "lastUpdated": "2027-01-02T02:10:23.093Z"
   },
   "record": {
     "overall": {
@@ -32,7 +32,7 @@
   "standings": {
     "division": "NFC West",
     "groupId": "3",
-    "asOf": "2027-01-01T20:52:59.489Z",
+    "asOf": "2027-01-02T02:10:23.008Z",
     "entries": [
       {
         "teamId": "25",
@@ -107,14 +107,14 @@
     },
     "broadcast": null,
     "odds": {
-      "provider": "Draft Kings",
+      "provider": "DraftKings",
       "spread": 3.5,
       "spreadTeam": "SEA",
       "details": "SEA -3.5",
       "overUnder": 45.5,
       "moneyline": {
-        "sea": -200,
-        "opp": 167
+        "sea": -198,
+        "opp": 166
       }
     },
     "seriesHistory": {
@@ -134,38 +134,20 @@
     "injuries": {
       "sea": [
         {
-          "athleteId": "4426385",
-          "name": "Zach Charbonnet",
-          "position": "RB",
-          "status": "Questionable",
-          "bodyPart": "Concussion",
-          "side": "Not Specified",
-          "returnDate": "2027-01-03"
-        },
-        {
           "athleteId": "4429835",
           "name": "George Holani",
           "position": "RB",
           "status": "Injured Reserve",
           "bodyPart": "Knee - MCL",
           "side": "Not Specified",
-          "returnDate": "2027-01-03"
+          "returnDate": "2027-01-10"
         },
         {
-          "athleteId": "3129308",
-          "name": "Quenton Nelson",
-          "position": "G",
+          "athleteId": "4432734",
+          "name": "Jalen Milroe",
+          "position": "QB",
           "status": "Questionable",
-          "bodyPart": "Knee",
-          "side": "Not Specified",
-          "returnDate": "2027-01-03"
-        },
-        {
-          "athleteId": "4245171",
-          "name": "Abraham Lucas",
-          "position": "OT",
-          "status": "Questionable",
-          "bodyPart": "Knee",
+          "bodyPart": "Oblique",
           "side": "Not Specified",
           "returnDate": "2027-01-03"
         },
@@ -173,49 +155,31 @@
           "athleteId": "16802",
           "name": "DeMarcus Lawrence",
           "position": "LB",
-          "status": "Questionable",
+          "status": "Out",
           "bodyPart": "Shoulder",
+          "side": "Not Specified",
+          "returnDate": "2027-01-10"
+        },
+        {
+          "athleteId": "4372020",
+          "name": "Josh Jobe",
+          "position": "CB",
+          "status": "Out",
+          "bodyPart": "Knee - MCL",
+          "side": "Not Specified",
+          "returnDate": "2027-01-10"
+        },
+        {
+          "athleteId": "4259606",
+          "name": "Chris Stoll",
+          "position": "LS",
+          "status": "Injured Reserve",
+          "bodyPart": "Neck",
           "side": "Not Specified",
           "returnDate": "2027-01-03"
         }
       ],
       "opponent": [
-        {
-          "athleteId": "2576925",
-          "name": "Darren Waller",
-          "position": "TE",
-          "status": "Questionable",
-          "bodyPart": "Knee",
-          "side": "Not Specified",
-          "returnDate": "2027-01-03"
-        },
-        {
-          "athleteId": "4696902",
-          "name": "Torricelli Simpkins III",
-          "position": "G",
-          "status": "Questionable",
-          "bodyPart": "Ankle",
-          "side": "Not Specified",
-          "returnDate": "2027-01-03"
-        },
-        {
-          "athleteId": "4036063",
-          "name": "Patrick Jones II",
-          "position": "LB",
-          "status": "Questionable",
-          "bodyPart": "Ankle",
-          "side": "Not Specified",
-          "returnDate": "2027-01-03"
-        },
-        {
-          "athleteId": "4362647",
-          "name": "Damien Lewis",
-          "position": "G",
-          "status": "Doubtful",
-          "bodyPart": "Knee - MCL",
-          "side": "Right",
-          "returnDate": "2027-01-03"
-        },
         {
           "athleteId": "4362847",
           "name": "Jaycee Horn",
@@ -224,6 +188,42 @@
           "bodyPart": "Quadriceps",
           "side": "Not Specified",
           "returnDate": "2027-01-03"
+        },
+        {
+          "athleteId": "2576925",
+          "name": "Darren Waller",
+          "position": "TE",
+          "status": "Out",
+          "bodyPart": "Knee",
+          "side": "Not Specified",
+          "returnDate": "2027-01-10"
+        },
+        {
+          "athleteId": "4696902",
+          "name": "Torricelli Simpkins III",
+          "position": "G",
+          "status": "Out",
+          "bodyPart": "Ankle",
+          "side": "Not Specified",
+          "returnDate": "2027-01-10"
+        },
+        {
+          "athleteId": "4362647",
+          "name": "Damien Lewis",
+          "position": "G",
+          "status": "Out",
+          "bodyPart": "Knee - MCL",
+          "side": "Right",
+          "returnDate": "2027-01-10"
+        },
+        {
+          "athleteId": "4034948",
+          "name": "Feleipe Franks",
+          "position": "TE",
+          "status": "Injured Reserve",
+          "bodyPart": "Wrist",
+          "side": "Not Specified",
+          "returnDate": "2027-01-16"
         }
       ]
     },
@@ -237,15 +237,15 @@
     },
     "whatToWatch": [
       {
-        "text": "Riding a 4-game win streak at 10-5, the Seahawks head to Carolina as 3.5-point favorites. Can they keep the heater rolling on the road?",
+        "text": "Riding a 4-game win streak at 10-5, the Seahawks head to Carolina as 3.5-point road favorites, and a fifth straight win would be a big late-season statement.",
         "blurbSource": "llm"
       },
       {
-        "text": "A defense giving up just 16.3 points per game and averaging 2.7 sacks meets a Panthers line that's managing only 1.9 sacks per game. Watch for the pass rush to set the tone early.",
+        "text": "The Seattle defense is allowing just 16.3 points and piling up 2.7 sacks per game, while Carolina gives up 25.3 points a night, so the Hawks have the edge on both sides of the ball if they play to form.",
         "blurbSource": "llm"
       },
       {
-        "text": "Carolina is allowing 25.3 points per game, so there's room to put up points. Keep an eye on the injury report, though: Zach Charbonnet, George Holani and Quenton Nelson are among the names Seattle is sweating.",
+        "text": "Both injury reports matter: Seattle has 4 out and 1 questionable, with George Holani, Jalen Milroe and DeMarcus Lawrence among the names to monitor, while Carolina has 5 out, with Jaycee Horn and Darren Waller headlining its list.",
         "blurbSource": "llm"
       }
     ],
@@ -284,6 +284,12 @@
       },
       {
         "capturedAt": "2027-01-01T20:52:59.619Z",
+        "spread": 3.5,
+        "spreadTeam": "SEA",
+        "overUnder": 45.5
+      },
+      {
+        "capturedAt": "2027-01-02T02:10:23.093Z",
         "spread": 3.5,
         "spreadTeam": "SEA",
         "overUnder": 45.5
@@ -717,7 +723,7 @@
     }
   ],
   "roster": {
-    "asOf": "2027-01-01T20:52:59.619Z",
+    "asOf": "2027-01-02T02:10:23.093Z",
     "groups": [
       {
         "position": "offense",
@@ -1497,7 +1503,7 @@
       }
     ],
     "depthChart": {
-      "asOf": "2027-01-01T20:52:59.619Z",
+      "asOf": "2027-01-02T02:10:23.093Z",
       "slots": [
         {
           "group": "Base 3-4 D",
@@ -1945,23 +1951,15 @@
     ]
   },
   "injuries": {
-    "asOf": "2027-01-01T20:52:59.985Z",
+    "asOf": "2027-01-02T02:10:23.516Z",
     "source": "sleeper",
     "report": [
       {
         "playerId": "2064",
         "name": "DeMarcus Lawrence",
         "position": "DE",
-        "status": "Questionable",
+        "status": "Out",
         "bodyPart": "Shoulder",
-        "notes": null
-      },
-      {
-        "playerId": "4970",
-        "name": "Quenton Nelson",
-        "position": "OL",
-        "status": "Questionable",
-        "bodyPart": "Knee",
         "notes": null
       },
       {
@@ -1976,17 +1974,9 @@
         "playerId": "8275",
         "name": "Josh Jobe",
         "position": "DB",
-        "status": "Questionable",
+        "status": "Out",
         "bodyPart": "Knee - MCL",
         "notes": "Sprain"
-      },
-      {
-        "playerId": "8457",
-        "name": "Abraham Lucas",
-        "position": "OL",
-        "status": "Questionable",
-        "bodyPart": "Knee",
-        "notes": null
       },
       {
         "playerId": "8861",
@@ -1994,14 +1984,6 @@
         "position": "WR",
         "status": "Questionable",
         "bodyPart": "Ribs",
-        "notes": null
-      },
-      {
-        "playerId": "9753",
-        "name": "Zach Charbonnet",
-        "position": "RB",
-        "status": "Questionable",
-        "bodyPart": "Concussion",
         "notes": null
       },
       {
@@ -2043,6 +2025,14 @@
         "status": "IR",
         "bodyPart": "Knee - MCL",
         "notes": "Sprain"
+      },
+      {
+        "playerId": "12510",
+        "name": "Jalen Milroe",
+        "position": "QB",
+        "status": "Questionable",
+        "bodyPart": "Oblique",
+        "notes": null
       },
       {
         "playerId": "12521",
@@ -2111,7 +2101,7 @@
     ]
   },
   "predictor": {
-    "asOf": "2027-01-01T20:53:00.772Z",
+    "asOf": "2027-01-02T02:10:24.198Z",
     "sgoEventId": "uW9EzGmwQxqJr8DOBxXT",
     "espnEventId": "401873167",
     "disclaimer": "For entertainment/informational purposes only — not betting advice.",
@@ -2216,8 +2206,8 @@
         "line": "19.5",
         "openLine": "19.5",
         "bookmaker": "fanduel",
-        "overOdds": "+108",
-        "underOdds": "-140",
+        "overOdds": "-114",
+        "underOdds": "-114",
         "insight": "Chuba Hubbard's receiving yards line sits at 19.5 on FanDuel with both sides priced evenly at -114 and no movement from the open, so the market sees it as a coin flip, and with no player trend data available here, there's no real edge to point to either way.",
         "blurbSource": "llm"
       },
@@ -2288,7 +2278,7 @@
         "betTypeID": "ou",
         "marketName": "Zach Charbonnet Rushing Yards",
         "side": "sea",
-        "line": "67.5",
+        "line": "70.5",
         "openLine": "67.5",
         "bookmaker": "fanduel",
         "overOdds": "-114",
@@ -2366,8 +2356,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+100",
-        "underOdds": "-132",
+        "overOdds": "-110",
+        "underOdds": "-120",
         "insight": "Chuba Hubbard's 1st-quarter receiving yards line sits at 0.5 on FanDuel (over -110, under -120, unchanged since open), but there's no trend or insight data here to suggest an edge either way.",
         "blurbSource": "llm"
       },
@@ -2381,8 +2371,8 @@
         "line": "4.5",
         "openLine": "5.5",
         "bookmaker": "fanduel",
-        "overOdds": "-120",
-        "underOdds": "-110",
+        "overOdds": "-112",
+        "underOdds": "-118",
         "insight": "Jalen Coker's first-quarter receiving yards line sits at 5.5 on FanDuel, unchanged since it opened, with the under slightly juiced at -120 against -110 on the over, and since we have no player trend data beyond Seattle's defense allowing just 16.3 points per game, there's no real edge to point to here.",
         "blurbSource": "llm"
       },
@@ -2411,8 +2401,8 @@
         "line": "12.5",
         "openLine": "13.5",
         "bookmaker": "fanduel",
-        "overOdds": "-118",
-        "underOdds": "-112",
+        "overOdds": "-114",
+        "underOdds": "-114",
         "insight": "Tetairoa McMillan's first-quarter receiving yards line sits at 13.5 on FanDuel, unchanged since it opened, with the under priced slightly higher (-118 vs. -112 on the over); there's no player trend data here to suggest the number is off in either direction.",
         "blurbSource": "llm"
       },
@@ -2453,11 +2443,11 @@
         "betTypeID": "ou",
         "marketName": "Zach Charbonnet 1st Quarter Rushing Yards",
         "side": "sea",
-        "line": "16.5",
+        "line": "17.5",
         "openLine": "16.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-110",
+        "underOdds": "-120",
         "insight": "Zach Charbonnet's 1st-quarter rushing line sits at 16.5, unchanged from open, with the under slightly juiced (-120 vs. -110 over), but there's no trend data here to suggest an edge, and he appears on Seattle's injury list (which shows five players out and none questionable), so confirm his status before reading anything into this line.",
         "blurbSource": "llm"
       },
@@ -2573,11 +2563,11 @@
         "betTypeID": "ou",
         "marketName": "Chuba Hubbard 2nd Quarter Receiving Yards",
         "side": "opponent",
-        "line": "1.5",
+        "line": "2.5",
         "openLine": "2.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-110",
+        "underOdds": "-120",
         "insight": "Chuba Hubbard's 2nd-quarter receiving yards line sits at 2.5 on FanDuel, unchanged from open, with nearly even juice (-112 over, -118 under), and since no trend data on Hubbard is available, there's no real edge to point to here.",
         "blurbSource": "llm"
       },
@@ -2591,8 +2581,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+124",
-        "underOdds": "-166",
+        "overOdds": "+112",
+        "underOdds": "-148",
         "insight": "FanDuel's line on Chuba Hubbard's 3rd-quarter receiving yards sits at 0.5 (unchanged since open), with the under at -146 and the over at +110, so the book leans toward him not catching a ball that quarter, but there's no player trend data here to say whether that's right or whether either side has an edge.",
         "blurbSource": "llm"
       },
@@ -2667,7 +2657,7 @@
         "openLine": "5.5",
         "bookmaker": "fanduel",
         "overOdds": "-118",
-        "underOdds": "-114",
+        "underOdds": "-110",
         "insight": "Jalen Coker's 3rd-quarter receiving yards line sits at 5.5 (unchanged since open, Over -118 / Under -112), and with no player trend data provided, the only context is that Seattle's defense allows just 16.3 points per game, so there's no clear edge here either way.",
         "blurbSource": "llm"
       },
@@ -2741,8 +2731,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+174",
-        "underOdds": "-240",
+        "overOdds": "+178",
+        "underOdds": "-245",
         "insight": "FanDuel's -230 under (about 70% implied) at 0.5 says the market expects Rashid Shaheed more likely than not to go without a third-quarter catch for Seattle at Carolina, and since no player trend data is available here, there's nothing to show whether that price is off in either direction.",
         "blurbSource": "llm"
       },
@@ -2756,8 +2746,8 @@
         "line": "14.5",
         "openLine": "14.5",
         "bookmaker": "fanduel",
-        "overOdds": "-110",
-        "underOdds": "-120",
+        "overOdds": "-114",
+        "underOdds": "-114",
         "insight": "Tetairoa McMillan's 2nd-quarter receiving yards line sits at 14.5, unchanged since it opened, with FanDuel pricing the under slightly shorter (-118 vs. -112 on the over) and his Panthers facing a Seattle defense allowing about 16.3 points per game, but there's no player trend data here to suggest a real edge either way.",
         "blurbSource": "llm"
       },
@@ -2816,8 +2806,8 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "fanduel",
-        "overOdds": "+174",
-        "underOdds": "-240",
+        "overOdds": "+172",
+        "underOdds": "-235",
         "insight": "Zach Charbonnet's 3rd-quarter receiving yards line sits at 0.5 on FanDuel (over +178, under -245, unchanged from open), but he's listed among Seattle's injured players, so check his status before reading anything into it, and there's no trend data here to suggest an edge either way.",
         "blurbSource": "llm"
       },
@@ -2873,11 +2863,11 @@
         "betTypeID": "ou",
         "marketName": "Zach Charbonnet 2nd Quarter Rushing Yards",
         "side": "sea",
-        "line": "12.5",
+        "line": "13.5",
         "openLine": "12.5",
         "bookmaker": "fanduel",
-        "overOdds": "-112",
-        "underOdds": "-118",
+        "overOdds": "-108",
+        "underOdds": "-122",
         "insight": "Zach Charbonnet's 2nd-quarter rushing line sits at 12.5 at FanDuel, unchanged since open, with the under slightly favored (-118 vs. -112). There's no trend data here to suggest an edge either way, and he appears on Seattle's injury list (which shows five players out and none questionable), so check his status before reading anything into this number.",
         "blurbSource": "llm"
       },
@@ -2888,11 +2878,11 @@
         "betTypeID": "ou",
         "marketName": "Zach Charbonnet 3rd Quarter Rushing Yards",
         "side": "sea",
-        "line": "15.5",
+        "line": "16.5",
         "openLine": "15.5",
         "bookmaker": "fanduel",
-        "overOdds": "-114",
-        "underOdds": "-114",
+        "overOdds": "-112",
+        "underOdds": "-118",
         "insight": "Zach Charbonnet's 3rd-quarter rushing line sits at 15.5 on FanDuel, unchanged since open with near-even odds (-112 over, -118 under), but there's no player trend data here to suggest an edge either way, and he's listed among Seattle's injuries (the team has five players out and none questionable), so check his status before reading anything into this number.",
         "blurbSource": "llm"
       },
@@ -2918,11 +2908,11 @@
         "betTypeID": "ou",
         "marketName": "Chuba Hubbard 1st Half Receiving Yards",
         "side": "opponent",
-        "line": "6.5",
+        "line": "7.5",
         "openLine": "7.5",
         "bookmaker": "draftkings",
-        "overOdds": "-124",
-        "underOdds": "-105",
+        "overOdds": "-114",
+        "underOdds": "-114",
         "insight": "Chuba Hubbard's 1st-half receiving yards line sits at 7.5 on DraftKings, unchanged since open, with the under slightly juiced at -123 against -105 on the over, but there's no player trend data here to suggest a real edge either way.",
         "blurbSource": "llm"
       },
@@ -2936,8 +2926,8 @@
         "line": "18.5",
         "openLine": "18.5",
         "bookmaker": "draftkings",
-        "overOdds": "-116",
-        "underOdds": "-112",
+        "overOdds": "-112",
+        "underOdds": "-116",
         "insight": "Jalen Coker's first-half receiving yards line sits at 18.5 on DraftKings with matching -114 odds on both sides and no movement from the open, and with no player trend data available, there's no real edge to point to beyond noting that he faces a Seattle defense allowing just 16.3 points per game.",
         "blurbSource": "llm"
       },
@@ -3053,11 +3043,11 @@
         "betTypeID": "ou",
         "marketName": "Zach Charbonnet 1st Half Rushing Yards",
         "side": "sea",
-        "line": "33.5",
+        "line": "34.5",
         "openLine": "34.5",
         "bookmaker": "draftkings",
-        "overOdds": "-117",
-        "underOdds": "-110",
+        "overOdds": "-115",
+        "underOdds": "-112",
         "insight": "Zach Charbonnet's 1st-half rushing line sits at 35.5 (up from a 34.5 open) with nearly even juice on both sides (-112 over / -115 under), but there's no trend data here to suggest an edge, and he appears on Seattle's injury list (which shows five players out and none questionable), so check his status before reading anything into this line.",
         "blurbSource": "llm"
       },
@@ -3071,8 +3061,8 @@
         "line": "108.5",
         "openLine": "114.5",
         "bookmaker": "draftkings",
-        "overOdds": "-115",
-        "underOdds": "-112",
+        "overOdds": "-112",
+        "underOdds": "-116",
         "insight": "Bryce Young's first-half passing line sits at 114.5 yards, unchanged since it opened, with nearly even juice (-112 over, -115 under), and since there's no player trend data here, the only real context is that he faces a Seattle defense allowing about 16.3 points and recording about 2.7 sacks per game, which isn't enough to point to an edge either way.",
         "blurbSource": "llm"
       },
@@ -3173,10 +3163,10 @@
         "betTypeID": "ou",
         "marketName": "Jonathon Brooks 1st Half Rushing Yards",
         "side": "opponent",
-        "line": "5.5",
+        "line": "2.5",
         "openLine": "6.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
+        "bookmaker": "draftkings",
+        "overOdds": "+300",
         "underOdds": "+100",
         "insight": "Jonathon Brooks' first-half rushing line sits at a low 6.5 yards with even +100 odds on both sides and no movement since it opened, and since there's no player trend data here beyond the fact that Carolina faces a Seattle defense allowing about 16.3 points per game, there's no real edge to point to either way.",
         "blurbSource": "llm"
@@ -3188,11 +3178,11 @@
         "betTypeID": "ou",
         "marketName": "Jonathon Brooks 1st Quarter Rushing Yards",
         "side": "opponent",
-        "line": "1.5",
+        "line": "0.5",
         "openLine": "1.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
+        "bookmaker": "fanduel",
+        "overOdds": "+158",
+        "underOdds": "-215",
         "insight": "Jonathon Brooks' first-quarter rushing line sits at a low 1.5 yards with even +100 odds on both sides and no movement from the open, and since there's no player trend data here, there's no real edge to point to beyond the context that he faces a Seattle defense allowing about 16.3 points per game.",
         "blurbSource": "llm"
       },
@@ -3233,7 +3223,7 @@
         "betTypeID": "ou",
         "marketName": "Emanuel Wilson Rushing Yards",
         "side": "sea",
-        "line": "32.5",
+        "line": "30.5",
         "openLine": "39.5",
         "bookmaker": "fanduel",
         "overOdds": "-114",
@@ -3248,11 +3238,11 @@
         "betTypeID": "ou",
         "marketName": "Emanuel Wilson 1st Half Rushing Yards",
         "side": "sea",
-        "line": "14.5",
+        "line": "12.5",
         "openLine": "15.5",
         "bookmaker": "draftkings",
-        "overOdds": "-110",
-        "underOdds": "-118",
+        "overOdds": "-121",
+        "underOdds": "-107",
         "insight": "Emanuel Wilson's first-half rushing line has dipped from 15.5 to 14.5 at DraftKings with nearly even juice (over -116, under -111), and since there's no player trend data here to suggest an edge either way, this one looks like a coin flip on paper.",
         "blurbSource": "llm"
       },
@@ -3266,8 +3256,8 @@
         "line": "5.5",
         "openLine": "7.5",
         "bookmaker": "draftkings",
-        "overOdds": "-121",
-        "underOdds": "-107",
+        "overOdds": "-111",
+        "underOdds": "-116",
         "insight": "There's no player trend data here to support either side: DraftKings has moved Emanuel Wilson's 1st-quarter rushing line from 7.5 to 6.5, with the under priced slightly heavier (-117 vs. -110), and while Zach Charbonnet and George Holani appear among Seattle's listed injuries, their exact statuses aren't given, so there's no clear edge to read into it.",
         "blurbSource": "llm"
       },
@@ -3280,9 +3270,9 @@
         "side": "sea",
         "line": "5.5",
         "openLine": "4.5",
-        "bookmaker": "draftkings",
-        "overOdds": "-112",
-        "underOdds": "-112",
+        "bookmaker": "fanduel",
+        "overOdds": "-114",
+        "underOdds": "-114",
         "insight": "Emanuel Wilson's receiving yards line has ticked up from 4.5 to 5.5 at DraftKings with even -112 juice on both sides, and with Zach Charbonnet and George Holani on Seattle's injury list there may be more backfield work available, but there's no actual trend data here to say whether that adds up to an edge either way.",
         "blurbSource": "llm"
       },
@@ -3293,11 +3283,11 @@
         "betTypeID": "ou",
         "marketName": "John Metchie III Receiving Yards",
         "side": "opponent",
-        "line": "6.5",
+        "line": "7.5",
         "openLine": "6.5",
         "bookmaker": "fanduel",
-        "overOdds": "-120",
-        "underOdds": "-108",
+        "overOdds": "-125",
+        "underOdds": "-114",
         "insight": "John Metchie III's receiving yards line sits at a low 6.5 on FanDuel, unchanged since open, with the over slightly pricier (-120 vs. -108 under), but there's no player trend or insight data here to suggest an edge either way.",
         "blurbSource": "llm"
       },
@@ -3338,11 +3328,11 @@
         "betTypeID": "ou",
         "marketName": "Tommy Tremble Receiving Yards",
         "side": "opponent",
-        "line": "38.5",
+        "line": "39.5",
         "openLine": "36.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
+        "bookmaker": "fanduel",
+        "overOdds": "-114",
+        "underOdds": "-114",
         "insight": "Tommy Tremble's receiving yards line has moved up from 36.5 to 38.5 with even +100 odds on both sides, but there's no player trend data here to suggest an edge either way, so treat it as a coin flip on the numbers we have.",
         "blurbSource": "llm"
       },
@@ -3356,7 +3346,7 @@
         "line": "3.5",
         "openLine": "3.5",
         "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
+        "overOdds": "+300",
         "underOdds": "+100",
         "insight": "Mitchell Evans' 1st-half receiving yards line sits at a low 3.5 with even +100 odds on both sides and no movement from the open, and with no player trend data available here, there's no clear edge to point to either way.",
         "blurbSource": "llm"
@@ -3371,7 +3361,7 @@
         "line": "0.5",
         "openLine": "0.5",
         "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
+        "overOdds": "+260",
         "underOdds": "+100",
         "insight": "Mitchell Evans' first-quarter receiving yards line sits at 0.5 with even +100 odds on both sides and no movement from the open, and with no player trend data available, there's no real edge to point to here; it's essentially a coin flip on whether the Panthers look his way early.",
         "blurbSource": "llm"
@@ -3383,11 +3373,11 @@
         "betTypeID": "ou",
         "marketName": "Mitchell Evans Receiving Yards",
         "side": "opponent",
-        "line": "12.5",
+        "line": "10.5",
         "openLine": "12.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
+        "bookmaker": "fanduel",
+        "overOdds": "-114",
+        "underOdds": "-114",
         "insight": "Mitchell Evans' receiving yards line sits at 12.5 with even +100 odds on both sides and no movement from the open, and with no player trend data provided, there's no real basis here to call an edge either way.",
         "blurbSource": "llm"
       },
@@ -3400,9 +3390,9 @@
         "side": "opponent",
         "line": "15.5",
         "openLine": "15.5",
-        "bookmaker": "sportsgameodds",
-        "overOdds": "+100",
-        "underOdds": "+100",
+        "bookmaker": "draftkings",
+        "overOdds": "-135",
+        "underOdds": "-114",
         "insight": "Tommy Tremble's first-half receiving yards line sits at 15.5 with even +100 odds on both sides and no movement from the open, and with no player trend data available there's no clear edge to point to, only the context that he faces a Seattle defense allowing about 16.3 points per game.",
         "blurbSource": "llm"
       },
@@ -3415,10 +3405,145 @@
         "side": "opponent",
         "line": "4.5",
         "openLine": "4.5",
+        "bookmaker": "fanduel",
+        "overOdds": "-122",
+        "underOdds": "-108",
+        "insight": "Tommy Tremble's first-quarter receiving yards line sits at 4.5 with even +100 odds on both sides and no movement from the open, and with no player trend data available there's no real edge to point to, just a coin-flip market against a Seattle defense allowing about 16.3 points per game.",
+        "blurbSource": "llm"
+      },
+      {
+        "statID": "receiving_yards",
+        "playerId": "EMANUEL_WILSON_1_NFL",
+        "periodID": "1h",
+        "betTypeID": "ou",
+        "marketName": "Emanuel Wilson 1st Half Receiving Yards",
+        "side": "sea",
+        "line": "0.5",
+        "openLine": "0.5",
         "bookmaker": "sportsgameodds",
         "overOdds": "+100",
         "underOdds": "+100",
-        "insight": "Tommy Tremble's first-quarter receiving yards line sits at 4.5 with even +100 odds on both sides and no movement from the open, and with no player trend data available there's no real edge to point to, just a coin-flip market against a Seattle defense allowing about 16.3 points per game.",
+        "insight": "Emanuel Wilson's first-half receiving yards line sits at 0.5 with even +100 odds on both sides and no movement from the open, and with no player trend or insight data provided, there's no real edge to point to, just a coin-flip market on whether he catches a pass before halftime in Seattle's game at Carolina (SEA -3.5).",
+        "blurbSource": "llm"
+      },
+      {
+        "statID": "receiving_yards",
+        "playerId": "EMANUEL_WILSON_1_NFL",
+        "periodID": "1q",
+        "betTypeID": "ou",
+        "marketName": "Emanuel Wilson 1st Quarter Receiving Yards",
+        "side": "sea",
+        "line": "0.5",
+        "openLine": "0.5",
+        "bookmaker": "sportsgameodds",
+        "overOdds": "+100",
+        "underOdds": "+100",
+        "insight": "Emanuel Wilson's first-quarter receiving yards line sits at 0.5 with even +100 odds on both sides and hasn't moved from its opening number, and there's no trend or usage data here on Wilson to suggest either side has an edge, so this looks like a coin flip.",
+        "blurbSource": "llm"
+      },
+      {
+        "statID": "receiving_yards",
+        "playerId": "MITCHELL_EVANS_1_NFL",
+        "periodID": "2q",
+        "betTypeID": "ou",
+        "marketName": "Mitchell Evans 2nd Quarter Receiving Yards",
+        "side": "opponent",
+        "line": "0.5",
+        "openLine": "0.5",
+        "bookmaker": "fanduel",
+        "overOdds": "+188",
+        "underOdds": "-260",
+        "insight": "FanDuel's line on Mitchell Evans getting any 2nd-quarter receiving yards (over/under 0.5) hasn't moved since it opened, and at +188 over and -260 under the book is pricing him as more likely than not to be held without a catch in that quarter, but with no player trend data here there's no real basis for seeing an edge either way.",
+        "blurbSource": "llm"
+      },
+      {
+        "statID": "receiving_yards",
+        "playerId": "TOMMY_TREMBLE_1_NFL",
+        "periodID": "2q",
+        "betTypeID": "ou",
+        "marketName": "Tommy Tremble 2nd Quarter Receiving Yards",
+        "side": "opponent",
+        "line": "8.5",
+        "openLine": "8.5",
+        "bookmaker": "fanduel",
+        "overOdds": "-114",
+        "underOdds": "-114",
+        "insight": "Tommy Tremble's 2nd-quarter receiving yards line sits at 8.5 with even -114 juice on both sides and no movement from the open, and with no player trend data available and only Seattle's stingy 16.3 points-allowed average as context, there's no clear edge to point to here.",
+        "blurbSource": "llm"
+      },
+      {
+        "statID": "receiving_yards",
+        "playerId": "TOMMY_TREMBLE_1_NFL",
+        "periodID": "3q",
+        "betTypeID": "ou",
+        "marketName": "Tommy Tremble 3rd Quarter Receiving Yards",
+        "side": "opponent",
+        "line": "4.5",
+        "openLine": "4.5",
+        "bookmaker": "fanduel",
+        "overOdds": "-122",
+        "underOdds": "-108",
+        "insight": "Tommy Tremble's third-quarter receiving yards line sits at 4.5 on FanDuel, unchanged since open, with the over priced slightly heavier (-122 vs. -108 on the under), but there's no player trend data here to say whether that tilt means anything, so this is a coin-flip-style prop without a clear edge either way.",
+        "blurbSource": "llm"
+      },
+      {
+        "statID": "rushing_yards",
+        "playerId": "EMANUEL_WILSON_1_NFL",
+        "periodID": "2q",
+        "betTypeID": "ou",
+        "marketName": "Emanuel Wilson 2nd Quarter Rushing Yards",
+        "side": "sea",
+        "line": "5.5",
+        "openLine": "5.5",
+        "bookmaker": "fanduel",
+        "overOdds": "-118",
+        "underOdds": "-112",
+        "insight": "Emanuel Wilson's 2nd-quarter rushing line sits at 5.5, unchanged since open, with near-even odds (-118 over, -112 under) on FanDuel, and while Seattle is a 3.5-point road favorite against a Carolina defense allowing 25.3 points per game, there's no player trend data here to suggest either side has a real edge.",
+        "blurbSource": "llm"
+      },
+      {
+        "statID": "rushing_yards",
+        "playerId": "EMANUEL_WILSON_1_NFL",
+        "periodID": "3q",
+        "betTypeID": "ou",
+        "marketName": "Emanuel Wilson 3rd Quarter Rushing Yards",
+        "side": "sea",
+        "line": "4.5",
+        "openLine": "4.5",
+        "bookmaker": "fanduel",
+        "overOdds": "-130",
+        "underOdds": "-102",
+        "insight": "Emanuel Wilson's 3rd-quarter rushing line sits at 4.5 yards (unchanged from open) with FanDuel shading the over at -130 versus -102 on the under, but there's no player trend data here to say whether that lean is justified, so any real edge is unknown.",
+        "blurbSource": "llm"
+      },
+      {
+        "statID": "rushing_yards",
+        "playerId": "JONATHON_BROOKS_1_NFL",
+        "periodID": "2q",
+        "betTypeID": "ou",
+        "marketName": "Jonathon Brooks 2nd Quarter Rushing Yards",
+        "side": "opponent",
+        "line": "0.5",
+        "openLine": "0.5",
+        "bookmaker": "fanduel",
+        "overOdds": "-125",
+        "underOdds": "-106",
+        "insight": "Jonathon Brooks' 2nd-quarter rushing line sits at 0.5 yards on FanDuel (over -125, under -106) and hasn't moved since open; with no player trend data to go on beyond Seattle's stingy 16.3 points allowed per game, there's no clear edge here either way.",
+        "blurbSource": "llm"
+      },
+      {
+        "statID": "rushing_yards",
+        "playerId": "JONATHON_BROOKS_1_NFL",
+        "periodID": "3q",
+        "betTypeID": "ou",
+        "marketName": "Jonathon Brooks 3rd Quarter Rushing Yards",
+        "side": "opponent",
+        "line": "0.5",
+        "openLine": "0.5",
+        "bookmaker": "fanduel",
+        "overOdds": "+108",
+        "underOdds": "-144",
+        "insight": "FanDuel has Jonathon Brooks' 3rd-quarter rushing yards at just 0.5 with the under favored (-144 vs. +108 on the over), so the book expects a real chance he doesn't log a positive carry that quarter against a Seattle defense allowing only 16.3 points per game, but there's no player trend data here to say whether that price is off.",
         "blurbSource": "llm"
       }
     ],
@@ -3596,63 +3721,63 @@
     ]
   },
   "news": {
-    "asOf": "2027-01-01T20:53:00.238Z",
+    "asOf": "2027-01-02T02:10:23.760Z",
     "items": [
+      {
+        "title": "Seahawks waive pair of players ahead of game vs. Panthers",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-roster/183857/seahawks-waive-pair-of-players-ahead-of-game-vs-panthers",
+        "source": "Field Gulls",
+        "publishedAt": "2027-01-01T23:50:36.000Z",
+        "description": "With a chance to clinch the playoffs in Week 17, the Seattle Seahawks made a pair of roster moves ahead of their pivotal matchup against the Carolina Panthers on Sunday. The Seahawks waived rookie nose tackle Deven Eastern and long snapper Jacob Bobenmoyer, the team announced on Friday. Following the transactions, Seattle now has two […]"
+      },
+      {
+        "title": "What To Watch In Seahawks' Week 17 Game At Carolina",
+        "link": "https://www.seahawks.com/news/what-to-watch-in-seahawks-week-17-game-at-carolina",
+        "source": "Seahawks.com",
+        "publishedAt": "2027-01-01T23:18:22.000Z",
+        "description": "Players, matchups and storylines to watch when the Seahawks face the Panthers on Sunday."
+      },
+      {
+        "title": "Week 17 Injury Report: Seahawks at Panthers",
+        "link": "https://www.seahawks.com/news/week-17-injury-report-seahawks-at-panthers-x1658",
+        "source": "Seahawks.com",
+        "publishedAt": "2027-01-01T23:00:00.000Z",
+        "description": "Official practice reports and game status designations heading into the Seahawks’ Week 17 games against the Panthers."
+      },
+      {
+        "title": "Zach Charbonnet Is Back; DeMarcus Lawrence, Josh Jobe Ruled Out For Seahawks' Week 17 Game at Carolina",
+        "link": "https://www.seahawks.com/news/zach-charbonnet-is-back-demarcus-lawrence-josh-jobe-ruled-out-for-seahawks-week-17-game-at-carolina",
+        "source": "Seahawks.com",
+        "publishedAt": "2027-01-01T22:36:36.000Z",
+        "description": "Injury updates from Seahawks coach Mike Macdonald ahead of his team’s Week 17 game at Carolina."
+      },
+      {
+        "title": "Seahawks Waive Two Players Ahead Of Week 17 Game At Carolina",
+        "link": "https://www.seahawks.com/news/seahawks-waive-two-players-ahead-of-week-17-game-at-carolina",
+        "source": "Seahawks.com",
+        "publishedAt": "2027-01-01T22:18:59.000Z",
+        "description": "The Seahawks waived long snapper Jacob Bobenmoyer and nose tackle Deven Eastern prior to their trip to Carolina for a Week 17 game against the Panthers."
+      },
+      {
+        "title": "Seahawks rule out DeMarcus Lawrence, Josh Jobe for Panthers game",
+        "link": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183843/seahawks-rule-out-demarcus-lawrence-josh-jobe-panthers-game-nfl-news",
+        "source": "Field Gulls",
+        "publishedAt": "2027-01-01T21:45:52.000Z",
+        "description": "The Seattle Seahawks will once again be down a couple of key defensive players for their “win-and-in” Week 17 game against the Carolina Panthers. Defensive lineman DeMarcus Lawrence is out with a shoulder injury, which Mike Macdonald indicated was the same issue that kept him out of the Week 15 game against the Philadelphia Eagles. […]"
+      },
+      {
+        "title": "Picks And Predictions For Week 17 vs. Carolina Panthers",
+        "link": "https://www.seahawks.com/news/picks-and-predictions-for-week-17-vs-the-carolina-panthers-x9221",
+        "source": "Seahawks.com",
+        "publishedAt": "2027-01-01T21:05:59.000Z",
+        "description": "The Seattle Seahawks take on the Carolina Panthers in Week 17 at Bank of America Stadium."
+      },
       {
         "title": "Seahawks Announce Week 17 Captains vs. Carolina Panthers",
         "link": "https://www.seahawks.com/news/seahawks-announce-week-17-captains-vs-carolina-panthers",
         "source": "Seahawks.com",
         "publishedAt": "2027-01-01T20:34:01.000Z",
         "description": "The Seahawks announced four players as Week 17 captains ahead of their matchup against the Carolina Panthers."
-      },
-      {
-        "title": "Week 17 Fantasy Football Start 'Em Picks: Your Fantasy Football Super Bowl Guide",
-        "link": "https://www.seahawks.com/news/week-17-fantasy-football-start-em-picks-your-fantasy-football-super-bowl-guide",
-        "source": "Seahawks.com",
-        "publishedAt": "2027-01-01T19:54:00.000Z",
-        "description": "Seahawks fantasy insider Scott Engel gets you ready for your fantasy football Super Bowl with lineup tips."
-      },
-      {
-        "title": "Seahawks personnel don’t need an advanced stat to speak to their growth",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/183587/seahawks-personnel-dont-need-advanced-stat-speak-to-their-growth",
-        "source": "Field Gulls",
-        "publishedAt": "2027-01-01T19:11:38.000Z",
-        "description": "As January arrives in all of its fury and glory, it’s a good time to assess how teams look as of now. Lots has happened this season, but what matters now is the current state of affairs for each franchise. I’m sure Aaron Rodgers and Mike McCarthy had the greatest of hopes in what could […]"
-      },
-      {
-        "title": "Behind Enemy Lines: Can the Seahawks lock up a playoff spot vs. Panthers?",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/183679/behind-enemy-lines-seahawks-vs-panthers-week-17-nfl-preview",
-        "source": "Field Gulls",
-        "publishedAt": "2027-01-01T16:00:00.000Z",
-        "description": "There was a time when matchups between the Seattle Seahawks and Carolina Panthers were among the most familiar and anticipated games in the NFC. During the Russell Wilson and Cam Newton era, the two teams met regularly, producing several memorable battles, including playoff encounters that helped shape the rivalry between the franchises. Seattle has historically […]"
-      },
-      {
-        "title": "Seahawks Reacts survey results: Most Seahawks fans predict 6-seed finish",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-discussion/183769/seahawks-fan-survey-results-most-predict-6-seed-finish",
-        "source": "Field Gulls",
-        "publishedAt": "2027-01-01T15:00:00.000Z",
-        "description": "Welcome to SB Nation Reacts, a survey of fans across the NFL. Each week we ask questions of the most plugged-in Seattle Seahawks fans and fans across the country. We’re coming down the final stretch of the 2026 regular season, and the Seattle Seahawks are on a heater once again. Unlike last year, however, there […]"
-      },
-      {
-        "title": "Seahawks News: The impact of the Quenton Nelson acquisition",
-        "link": "https://www.fieldgulls.com/seattle-seahawks-news/183800/seahawks-news-the-impact-of-the-quenton-nelson-acquisition",
-        "source": "Field Gulls",
-        "publishedAt": "2027-01-01T14:00:00.000Z",
-        "description": "In Today’s Links: Jaxon Smith-Njigba’s numbers are making a case, the Byron Murphy II Pro Bowl snub, a John Boyle mailbag, previews for Sunday’s game against the Carolina Panthers, and more. It’s the new year. Let’s manifest something positive in the comments below. And after that, dive into the links and explore the published world […]"
-      },
-      {
-        "title": "Seahawks DT Byron Murphy II 'Mad As Hell' And Motivated By Pro Bowl Snub",
-        "link": "https://www.seahawks.com/news/seahawks-dt-byron-murphy-ii-mad-as-hell-and-motivated-by-pro-bowl-snub",
-        "source": "Seahawks.com",
-        "publishedAt": "2027-01-01T04:08:31.000Z",
-        "description": "Byron Murphy II was left off the Pro Bowl roster despite a standout season, but his teammates and coaches appreciate what he means to the team."
-      },
-      {
-        "title": "Devon Witherspoon and Nick Emmanwori, Seattle's 'Swiss Army Knives,' Earn Pro Bowl Honors",
-        "link": "https://www.seahawks.com/news/devon-witherspoon-and-nick-emmanwori-seattle-s-swiss-army-knives-earn-pro-bowl-honors",
-        "source": "Seahawks.com",
-        "publishedAt": "2027-01-01T01:04:34.000Z",
-        "description": "The Seahawks’ versatile defensive backs Nick Emmanwori and Devon Witherspoon were named as Pro Bowlers."
       }
     ]
   }
